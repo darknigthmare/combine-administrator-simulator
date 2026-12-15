@@ -673,8 +673,11 @@
       "source": "Blue Shift",
       "category": "stage",
       "name": "Focal Point",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_BS_XEN_RELAY",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1589,8 +1592,11 @@
       "source": "Half-Life Alyx",
       "category": "stage",
       "name": "The Northern Star — sous-sol",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_HLA_NORTHERN_STAR",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1622,8 +1628,11 @@
       "source": "Half-Life Alyx",
       "category": "stage",
       "name": "Captivity — zoo",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_HLA_ZOO",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1785,8 +1794,11 @@
       "source": "Portal",
       "category": "stage",
       "name": "Chambres 00",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL1_RELAXATION",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1995,8 +2007,11 @@
       "source": "Portal",
       "category": "stage",
       "name": "Escape — conduits",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL1_MAINTENANCE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2005,8 +2020,11 @@
       "source": "Portal",
       "category": "stage",
       "name": "Escape — bureaux",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL1_MAINTENANCE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2118,8 +2136,11 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "The Courtesy Call",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_RELAXATION",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2208,8 +2229,11 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "Ancien Aperture 1950",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2218,8 +2242,11 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "Ancien Aperture 1970",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2228,8 +2255,11 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "Ancien Aperture 1980",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2298,8 +2328,11 @@
       "source": "Portal 2 Coop",
       "category": "stage",
       "name": "Calibration Course",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_COOP_HUB",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2448,8 +2481,11 @@
       "source": "Aperture Desk Job",
       "category": "stage",
       "name": "Chaîne de montage",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_DESKJOB_FACTORY",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2468,8 +2504,11 @@
       "source": "Aperture Desk Job",
       "category": "stage",
       "name": "Salle de réunion",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_DESKJOB_OFFICE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3578,8 +3617,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Barney HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3588,8 +3630,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Scientifique Glasses HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "costume_scientist_glasses_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3598,8 +3643,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Scientifique Einstein HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "costume_scientist_einstein_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3608,8 +3656,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Scientifique Luther HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "costume_scientist_luther_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3618,8 +3669,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Scientifique Slick HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3628,8 +3682,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "HECU HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3638,8 +3695,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Black Ops HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "black_ops_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3648,8 +3708,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Alien Grunt HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "alien_grunt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3658,8 +3721,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Vortigaunt HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3668,8 +3734,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Headcrab HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3688,8 +3757,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Bullsquid HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "bullsquid_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3698,8 +3770,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Houndeye HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "houndeye_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3708,8 +3783,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Gina PS2",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gina_decay",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3718,8 +3796,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Colette PS2",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "colette_decay",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3728,8 +3809,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Gordon PS2",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3738,8 +3822,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Barney PS2",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3748,8 +3835,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Gordon HEV",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -3764,8 +3854,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Barney",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -3800,8 +3893,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Eli",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "eli_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3810,8 +3906,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Kleiner",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "kleiner_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3820,8 +3919,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "G-Man",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gman_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3830,8 +3932,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "HECU",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -3846,8 +3951,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Black Ops",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "black_ops_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3856,8 +3964,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Vortigaunt",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -3872,8 +3983,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Alien Grunt",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "alien_grunt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3882,8 +3996,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Alien Controller",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "alien_controller_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3892,8 +4009,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Headcrab",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -3925,8 +4045,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Bullsquid",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "bullsquid_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3935,8 +4058,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Houndeye",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "houndeye_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4007,8 +4133,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "Gargantua",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gargantua_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4023,8 +4152,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "Gonarch",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gonarch_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4039,8 +4171,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "Nihilanth",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "nihilanth_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4106,8 +4241,11 @@
       "source": "Black Mesa",
       "category": "stage",
       "name": "Black Mesa Inbound",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_01_HL1_TRAM",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4116,8 +4254,11 @@
       "source": "Black Mesa",
       "category": "stage",
       "name": "Anomalous Materials",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_02_HL1_TEST_CHAMBER",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4180,8 +4321,11 @@
       "source": "Black Mesa",
       "category": "stage",
       "name": "Blast Pit",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_03_HL1_BLAST_PIT",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4254,8 +4398,11 @@
       "source": "Black Mesa",
       "category": "stage",
       "name": "Questionable Ethics",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_HL1_QUESTIONABLE_ETHICS",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4264,8 +4411,11 @@
       "source": "Black Mesa",
       "category": "stage",
       "name": "Surface Tension",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_HL1_SURFACE_DAM",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4290,8 +4440,11 @@
       "source": "Black Mesa",
       "category": "stage",
       "name": "Lambda Core",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_04_HL1_LAMBDA",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4300,8 +4453,11 @@
       "source": "Black Mesa",
       "category": "stage",
       "name": "Xen",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_05_HL1_XEN",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4473,8 +4629,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Crossbow bolt",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_crossbow_bolt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4719,8 +4878,11 @@
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Gordon HEV",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4755,8 +4917,11 @@
       "source": "Half-Life Source",
       "category": "variant",
       "name": "HECU",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -5215,8 +5380,8 @@
   "summary": {
     "total": 446,
     "related": 16,
-    "possible_parent": 24,
-    "unverified": 406,
+    "possible_parent": 79,
+    "unverified": 351,
     "collision_groups": 25
   }
 }
