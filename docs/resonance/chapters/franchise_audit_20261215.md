@@ -618,7 +618,7 @@ Les noms de chapitres sont des pistes d'arènes, pas des stages officiels de com
 | AUD-261 | Half-Life / Portal | projectile | Décharge Advisor — télékinésie | À rapprocher / référence à vérifier |
 | AUD-262 | Half-Life / Portal | projectile | Impact Magnusson | À rapprocher / référence à vérifier |
 | AUD-263 | Half-Life / Portal | projectile | Explosion capsule headcrab | À rapprocher / référence à vérifier |
-| AUD-264 | HL2 Beta / archives | archive | Air Exchange | À rapprocher / référence à vérifier |
+| AUD-264 | HL2 Beta / archives | archive | Air Exchange | Alias confirmé : `archive_air_exchange_hl2`, 1 PNG candidat |
 | AUD-265 | HL2 Beta / archives | archive | Industrial 17 | À rapprocher / référence à vérifier |
 | AUD-266 | HL2 Beta / archives | archive | Canals early | À rapprocher / référence à vérifier |
 | AUD-267 | HL2 Beta / archives | archive | Borealis — intérieur | À rapprocher / référence à vérifier |
