@@ -8,6 +8,8 @@ Compléments : [148 pistes éditions, Deathmatch et spin-offs](chapters/franchis
 
 [Preuves techniques par cible (JSON)](data/franchise_asset_evidence_20261215.json) : les 340 cibles concordent avec le registre et l’audit historique du 27 novembre après utilisation des `target_ids` explicites. Aucun écart de comptage ni chemin absent de l’audit ; un accessoire partagé hors catalogue (chargeur HEV). Ce rapprochement ne constitue pas une nouvelle lecture physique des PNG.
 
+[File prioritaire des 90 cibles sans PNG](production/FRANCHISE_PRIORITY_QUEUE_20261215.md) · [Checklist de production et recette par cible](data/franchise_production_checklist_20261215.json) : 2 103 contrôles proposés sur les 340 cibles historiques, sans double comptage avec les 694 tâches antérieures.
+
 
 Bible du mode annexe de combat 2D — version 1.13 — 27 novembre 2026
 
