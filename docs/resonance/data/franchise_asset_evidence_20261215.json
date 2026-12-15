@@ -23,123 +23,7 @@
     "completed_animation_clips_declared": 0
   },
   "reconciliation": {
-    "mismatch": [
-      {
-        "id": "barney_hl2",
-        "expected": 1,
-        "actual": 2
-      },
-      {
-        "id": "hecu_hl1",
-        "expected": 1,
-        "actual": 3
-      },
-      {
-        "id": "colette_decay",
-        "expected": 5,
-        "actual": 6
-      },
-      {
-        "id": "overwatch_soldier_hl2",
-        "expected": 1,
-        "actual": 3
-      },
-      {
-        "id": "eli_hl2",
-        "expected": 1,
-        "actual": 2
-      },
-      {
-        "id": "mossman_hl2",
-        "expected": 1,
-        "actual": 2
-      },
-      {
-        "id": "gman_hl2",
-        "expected": 1,
-        "actual": 3
-      },
-      {
-        "id": "scientist_slick_hl1",
-        "expected": 1,
-        "actual": 4
-      },
-      {
-        "id": "chell_portal1",
-        "expected": 1,
-        "actual": 2
-      },
-      {
-        "id": "costume_chell_portal2",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_gman_hl1",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_gman_hla",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_eli_hla",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_mossman_arctic",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_barney_cp_helmet",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_hecu_beret_hl1",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_hecu_gasmask_hl1",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_nova_guard_hl2",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_shotgun_soldier_ep2",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_scientist_glasses_hl1",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_scientist_einstein_hl1",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_scientist_luther_hl1",
-        "expected": 1,
-        "actual": 0
-      },
-      {
-        "id": "costume_colette_headtohead_ps2",
-        "expected": 1,
-        "actual": 0
-      }
-    ],
+    "mismatch": [],
     "orphans": [
       {
         "id": "shared_hl2",
@@ -196,13 +80,6 @@
           "width": 1060,
           "height": 1484,
           "bytes": 1114409
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_barney_cp_helmet_idle_k.png",
-          "sha256": "0e81f2690a5641211f5e7d796b2ff510430abf8abaff09f1c65ef556fb1e5681",
-          "width": 790,
-          "height": 1989,
-          "bytes": 1417318
         }
       ],
       "runtime_declared": true,
@@ -363,20 +240,6 @@
       "expected_png": 1,
       "files": [
         {
-          "path": "assets/resonance/candidates/continuation_20261120_e/costume_hecu_beret_hl1_guard_right_e.png",
-          "sha256": "78daa658d35921bd242e98361d94044895e5c11a57ba7908f826043ac0e0d29d",
-          "width": 1448,
-          "height": 1086,
-          "bytes": 943278
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261124_f/costume_hecu_gasmask_hl1_guard_left_f.png",
-          "sha256": "c746453dd340715c2112290c98e26a806cb1d7b39544025065b8eb0844b3a061",
-          "width": 1199,
-          "height": 1312,
-          "bytes": 771790
-        },
-        {
           "path": "assets/resonance/candidates/continuation_20261124_j/characters/hecu_hl1_idle_j.png",
           "sha256": "cee747693c795da80a921091d41c63513d14c9d88bb89d67b0a68685a9a5fa07",
           "width": 1199,
@@ -495,13 +358,6 @@
           "width": 1024,
           "height": 1536,
           "bytes": 1732456
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_colette_headtohead_ps2_idle_k.png",
-          "sha256": "2c1373bf27affceef7bf8c7ac2087d4389d14bc180ad00ab0892f140a489f9c9",
-          "width": 1024,
-          "height": 1536,
-          "bytes": 1577269
         },
         {
           "path": "assets/resonance/candidates/continuation_20261127_o/characters/colette_decay_guard_o.png",
@@ -734,20 +590,6 @@
           "width": 822,
           "height": 1914,
           "bytes": 1363467
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261124_f/costume_nova_guard_hl2_guard_left_f.png",
-          "sha256": "d47198a3e2c6f3dcf0d5254efc2ff5f570a0bbda5981a63b77d31ef9ef89f98f",
-          "width": 1074,
-          "height": 1465,
-          "bytes": 1133144
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261124_f/costume_shotgun_soldier_ep2_guard_left_f.png",
-          "sha256": "33a2c1a831775da895252cd275b042b386cf8b98559ce0a8a3c24f9d72bb3b90",
-          "width": 988,
-          "height": 1591,
-          "bytes": 1121428
         }
       ],
       "runtime_declared": false,
@@ -1931,13 +1773,6 @@
           "width": 1024,
           "height": 1536,
           "bytes": 1711288
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261124_j/characters/costume_eli_hla_idle_j.png",
-          "sha256": "dd1c43e104cd30d4ab621fea3ee101fe497bfd94741635cf751a18b2116c6b11",
-          "width": 1024,
-          "height": 1536,
-          "bytes": 1754457
         }
       ],
       "runtime_declared": false,
@@ -1949,13 +1784,6 @@
       "category": "character · Half-Life 2 · released_reference",
       "expected_png": 1,
       "files": [
-        {
-          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_mossman_arctic_idle_k.png",
-          "sha256": "6c4fc8f1c1fb97427d77ef4bd9002878ffbe7b516b101f669d5eb2d2a60d904c",
-          "width": 731,
-          "height": 2152,
-          "bytes": 1250088
-        },
         {
           "path": "assets/resonance/candidates/continuation_20261125_k/characters/mossman_hl2_idle_k.png",
           "sha256": "04844c8a343bfc92d5acc26d8da7f58a7f7dd7979af571afcf8f486a78e50e91",
@@ -1996,20 +1824,6 @@
           "width": 1024,
           "height": 1536,
           "bytes": 1509587
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261124_i/costumes/costume_gman_hl1_idle_i.png",
-          "sha256": "1febc0a2328ec19f7f148e656618660d305d6009d6178e413d2e2f45a83fd72f",
-          "width": 1024,
-          "height": 1536,
-          "bytes": 1263090
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_gman_hla_idle_k.png",
-          "sha256": "c6ab95a821f3a9c7341f3d9fe1b29c4c0e55193e73c8fc1efa5248295f7b9617",
-          "width": 1199,
-          "height": 1312,
-          "bytes": 609726
         }
       ],
       "runtime_declared": false,
@@ -2429,27 +2243,6 @@
       "expected_png": 1,
       "files": [
         {
-          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_glasses_hl1_idle_h.png",
-          "sha256": "eff876fb627851322c2e30e83843a16fd920b6dce203b8e264ff38e0ccee87e6",
-          "width": 1024,
-          "height": 1536,
-          "bytes": 1516753
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_einstein_hl1_idle_h.png",
-          "sha256": "f5591f2d4feaa44414e6523f4b54b4934cb951b79c058ed1fcc2a22b417bfd2c",
-          "width": 1024,
-          "height": 1536,
-          "bytes": 1583003
-        },
-        {
-          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_luther_hl1_idle_h.png",
-          "sha256": "109fd3a75b8a2df717b5b52d4dadac677f8ea08ac2ceb222ca165210544e3f03",
-          "width": 1024,
-          "height": 1536,
-          "bytes": 1535888
-        },
-        {
           "path": "assets/resonance/candidates/continuation_20261124_h/characters/scientist_slick_hl1_idle_h.png",
           "sha256": "4ddf7b285927243dc11c7eba43384e28cc36eff619f9ec0c7656b7f4b6565dac",
           "width": 1024,
@@ -2551,13 +2344,6 @@
       "category": "character · Portal · released_reference",
       "expected_png": 1,
       "files": [
-        {
-          "path": "assets/resonance/candidates/continuation_20261120_c/costume_chell_portal2_idle_c.png",
-          "sha256": "1c897482d3eb8f37625e5d9b4eface11f04374b7686b65cb4fe90304a48f8a63",
-          "width": 736,
-          "height": 2135,
-          "bytes": 1491548
-        },
         {
           "path": "assets/resonance/candidates/continuation_20261120_c/chell_portal1_idle_c.png",
           "sha256": "ff9a3b10f4da533359af55d9e3e3512e1185afe2b2d05cb1b26f21654c073688",
@@ -2730,7 +2516,15 @@
       "name": "Chell — tenue Portal 2",
       "category": "costume · Portal 2 · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_c/costume_chell_portal2_idle_c.png",
+          "sha256": "1c897482d3eb8f37625e5d9b4eface11f04374b7686b65cb4fe90304a48f8a63",
+          "width": 736,
+          "height": 2135,
+          "bytes": 1491548
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2739,7 +2533,15 @@
       "name": "G-Man — modèle Half-Life",
       "category": "costume · Half-Life · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_i/costumes/costume_gman_hl1_idle_i.png",
+          "sha256": "1febc0a2328ec19f7f148e656618660d305d6009d6178e413d2e2f45a83fd72f",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1263090
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2748,7 +2550,15 @@
       "name": "G-Man — modèle Alyx",
       "category": "costume · Half-Life: Alyx · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_gman_hla_idle_k.png",
+          "sha256": "c6ab95a821f3a9c7341f3d9fe1b29c4c0e55193e73c8fc1efa5248295f7b9617",
+          "width": 1199,
+          "height": 1312,
+          "bytes": 609726
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2757,7 +2567,15 @@
       "name": "Eli Vance — période Alyx",
       "category": "costume · Half-Life: Alyx · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/characters/costume_eli_hla_idle_j.png",
+          "sha256": "dd1c43e104cd30d4ab621fea3ee101fe497bfd94741635cf751a18b2116c6b11",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1754457
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2766,7 +2584,15 @@
       "name": "Judith Mossman — transmission arctique",
       "category": "costume · Half-Life 2: Episode One / Episode Two · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_mossman_arctic_idle_k.png",
+          "sha256": "6c4fc8f1c1fb97427d77ef4bd9002878ffbe7b516b101f669d5eb2d2a60d904c",
+          "width": 731,
+          "height": 2152,
+          "bytes": 1250088
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2775,7 +2601,15 @@
       "name": "Barney — déguisement avec casque",
       "category": "costume · Half-Life 2 · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_barney_cp_helmet_idle_k.png",
+          "sha256": "0e81f2690a5641211f5e7d796b2ff510430abf8abaff09f1c65ef556fb1e5681",
+          "width": 790,
+          "height": 1989,
+          "bytes": 1417318
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2784,7 +2618,15 @@
       "name": "HECU — tête au béret",
       "category": "costume · Half-Life · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/costume_hecu_beret_hl1_guard_right_e.png",
+          "sha256": "78daa658d35921bd242e98361d94044895e5c11a57ba7908f826043ac0e0d29d",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 943278
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2793,7 +2635,15 @@
       "name": "HECU — masque à gaz",
       "category": "costume · Half-Life · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/costume_hecu_gasmask_hl1_guard_left_f.png",
+          "sha256": "c746453dd340715c2112290c98e26a806cb1d7b39544025065b8eb0844b3a061",
+          "width": 1199,
+          "height": 1312,
+          "bytes": 771790
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2802,7 +2652,15 @@
       "name": "Soldat — garde de Nova Prospekt",
       "category": "costume · Half-Life 2 · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/costume_nova_guard_hl2_guard_left_f.png",
+          "sha256": "d47198a3e2c6f3dcf0d5254efc2ff5f570a0bbda5981a63b77d31ef9ef89f98f",
+          "width": 1074,
+          "height": 1465,
+          "bytes": 1133144
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2811,7 +2669,15 @@
       "name": "Soldat — Shotgun Soldier",
       "category": "costume · Half-Life 2: Episode Two · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/costume_shotgun_soldier_ep2_guard_left_f.png",
+          "sha256": "33a2c1a831775da895252cd275b042b386cf8b98559ce0a8a3c24f9d72bb3b90",
+          "width": 988,
+          "height": 1591,
+          "bytes": 1121428
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2820,7 +2686,15 @@
       "name": "Scientifique HL1 — Glasses",
       "category": "costume · Half-Life · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_glasses_hl1_idle_h.png",
+          "sha256": "eff876fb627851322c2e30e83843a16fd920b6dce203b8e264ff38e0ccee87e6",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1516753
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2829,7 +2703,15 @@
       "name": "Scientifique HL1 — Einstein",
       "category": "costume · Half-Life · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_einstein_hl1_idle_h.png",
+          "sha256": "f5591f2d4feaa44414e6523f4b54b4934cb951b79c058ed1fcc2a22b417bfd2c",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1583003
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2838,7 +2720,15 @@
       "name": "Scientifique générique HL1 — HEAD_LUTHER",
       "category": "costume · Half-Life · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_luther_hl1_idle_h.png",
+          "sha256": "109fd3a75b8a2df717b5b52d4dadac677f8ea08ac2ceb222ca165210544e3f03",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1535888
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
@@ -2847,7 +2737,15 @@
       "name": "Colette — Head-to-Head PS2",
       "category": "costume · Half-Life — PlayStation 2 · released_reference",
       "expected_png": 1,
-      "files": [],
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_colette_headtohead_ps2_idle_k.png",
+          "sha256": "2c1373bf27affceef7bf8c7ac2087d4389d14bc180ad00ab0892f140a489f9c9",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1577269
+        }
+      ],
       "runtime_declared": false,
       "fidelity_certified": false
     },
