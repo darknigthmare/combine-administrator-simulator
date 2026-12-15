@@ -6,6 +6,8 @@
 
 Compléments : [148 pistes éditions, Deathmatch et spin-offs](chapters/franchise_editions_audit_20261215.md) · [70 fiches originales Blackout — Ligne morte](chapters/blackout_original_roster_20261215.md). [Passe de rapprochement : 16 liens et corrections de catégories](chapters/franchise_reconciliation_20261215.md). Les autres pistes restent à vérifier.
 
+[Preuves techniques par cible (JSON)](data/franchise_asset_evidence_20261215.json) : les 340 cibles concordent avec le registre et l’audit historique du 27 novembre après utilisation des `target_ids` explicites. Aucun écart de comptage ni chemin absent de l’audit ; un accessoire partagé hors catalogue (chargeur HEV). Ce rapprochement ne constitue pas une nouvelle lecture physique des PNG.
+
 
 Bible du mode annexe de combat 2D — version 1.13 — 27 novembre 2026
 
