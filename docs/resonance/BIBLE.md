@@ -4,6 +4,8 @@
 
 [Inventaire nominatif et file d’élargissement](chapters/franchise_audit_20261215.md) : 340 cibles historiques reproduites, dont 250 avec candidat et 90 sans PNG, et 298 pistes supplémentaires à rapprocher. Ces pistes ne sont pas déclarées manquantes avant vérification des alias, sources et fichiers. Aucun changement de gameplay ou de certification 1:1.
 
+Compléments : [148 pistes éditions, Deathmatch et spin-offs](chapters/franchise_editions_audit_20261215.md) · [70 fiches originales Blackout — Ligne morte](chapters/blackout_original_roster_20261215.md). Air Exchange est rapproché de sa cible historique ; les autres pistes restent à vérifier.
+
 
 Bible du mode annexe de combat 2D — version 1.13 — 27 novembre 2026
 
