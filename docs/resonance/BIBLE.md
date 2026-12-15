@@ -1,5 +1,10 @@
 # Half Life Resonance
 
+## Addendum du 15 décembre 2026 — audit franchise
+
+[Inventaire nominatif et file d’élargissement](chapters/franchise_audit_20261215.md) : 340 cibles historiques reproduites, dont 250 avec candidat et 90 sans PNG, et 298 pistes supplémentaires à rapprocher. Ces pistes ne sont pas déclarées manquantes avant vérification des alias, sources et fichiers. Aucun changement de gameplay ou de certification 1:1.
+
+
 Bible du mode annexe de combat 2D — version 1.13 — 27 novembre 2026
 
 
