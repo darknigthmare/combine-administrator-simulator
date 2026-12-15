@@ -6,8 +6,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "Scientifique combinaison HEV",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -36,8 +39,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "Alien Slave captif",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -49,7 +55,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-073"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-006",
@@ -126,10 +138,19 @@
       "source": "Half-Life 1998",
       "category": "stage",
       "name": "Anomalous Materials",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_02_HL1_TEST_CHAMBER",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-084"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-014",
@@ -139,7 +160,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-085"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-015",
@@ -149,7 +176,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-086"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-016",
@@ -159,7 +192,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-087"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-017",
@@ -169,7 +208,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-089"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-018",
@@ -179,7 +224,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-090"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-019",
@@ -189,7 +240,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-091"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-020",
@@ -199,7 +256,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-092"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-021",
@@ -219,7 +282,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-095"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-023",
@@ -239,7 +308,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-098"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-025",
@@ -276,8 +351,11 @@
       "source": "Half-Life 1998",
       "category": "vehicle",
       "name": "Tram Black Mesa",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_01_HL1_TRAM",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -419,7 +497,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-001"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-043",
@@ -576,8 +660,11 @@
       "source": "Blue Shift",
       "category": "stage",
       "name": "Captive Freight — hangar",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_08_BS_FREIGHT",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -702,7 +789,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-003"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "AUD-071",
@@ -932,8 +1025,11 @@
       "source": "Half-Life 2",
       "category": "stage",
       "name": "Route Kanal — égouts",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_12_HL2_CANALS",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -992,8 +1088,11 @@
       "source": "Half-Life 2",
       "category": "stage",
       "name": "Nova Prospekt — cellules",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_15_HL2_NOVA",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1195,8 +1294,11 @@
       "source": "Episode One",
       "category": "stage",
       "name": "Direct Intervention — cœur",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_17_EP1_CORE",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1225,8 +1327,11 @@
       "source": "Episode One",
       "category": "stage",
       "name": "Exit 17 — gare",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_18_EP1_EVAC",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1245,8 +1350,11 @@
       "source": "Episode Two",
       "category": "stage",
       "name": "This Vortal Coil — défense",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_19_EP2_ANTLION",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1295,8 +1403,11 @@
       "source": "Episode Two",
       "category": "stage",
       "name": "T-Minus One — hangar",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_20_EP2_WHITEFOREST",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1445,8 +1556,11 @@
       "source": "Half-Life Alyx",
       "category": "stage",
       "name": "The Quarantine Zone — métro",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_22_HLA_QUARANTINE",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1495,8 +1609,11 @@
       "source": "Half-Life Alyx",
       "category": "stage",
       "name": "Jeff — entrepôt",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_23_HLA_DISTILLERY",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1535,8 +1652,11 @@
       "source": "Half-Life Alyx",
       "category": "stage",
       "name": "Point Extraction — Vault extérieur",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_24_HLA_VAULT",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2538,8 +2658,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Attaque acide Antlion HLA",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_antlion_spit_hla",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2618,8 +2741,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Décharge Advisor — télékinésie",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "advisor_extraction_ep2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2700,8 +2826,11 @@
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Depot — prison",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_depot_early_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2850,8 +2979,11 @@
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Combine sniper rifle — variantes",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_sniper_rifle_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3019,7 +3151,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-042"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-002",
@@ -3039,7 +3177,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-070"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-004",
@@ -3152,7 +3296,13 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-019"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-015",
@@ -3165,7 +3315,13 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-017"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-016",
@@ -3191,7 +3347,13 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-015"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-018",
@@ -3217,7 +3379,13 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-014"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-020",
@@ -3297,7 +3465,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-055"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-028",
@@ -3377,15 +3551,25 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-067",
+          "EXT-143"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-036",
       "source": "HD pack / console",
       "category": "character",
       "name": "Gordon HEV HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3567,7 +3751,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-137"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-055",
@@ -3577,7 +3767,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-027"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-056",
@@ -3637,7 +3833,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-140"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-062",
@@ -3657,7 +3859,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-141"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-064",
@@ -3687,7 +3895,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-142"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-067",
@@ -3697,7 +3911,14 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-035",
+          "EXT-143"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-068",
@@ -3747,7 +3968,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-115"
+        ],
+        "decision": "Même source : distinguer catégorie"
+      }
     },
     {
       "id": "EXT-073",
@@ -3757,7 +3984,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-005"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-074",
@@ -3777,7 +4010,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-144"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-076",
@@ -3787,7 +4026,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-145"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-077",
@@ -3797,7 +4042,14 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-100",
+          "EXT-146"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-078",
@@ -3867,7 +4119,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-013"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-085",
@@ -3877,7 +4135,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-014"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-086",
@@ -3887,7 +4151,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-015"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-087",
@@ -3897,7 +4167,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-016"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-088",
@@ -3917,7 +4193,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-017"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-090",
@@ -3927,7 +4209,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-018"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-091",
@@ -3937,7 +4225,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-019"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-092",
@@ -3947,7 +4241,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-020"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-093",
@@ -3977,7 +4277,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-022"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-096",
@@ -4007,7 +4313,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-024"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-099",
@@ -4027,7 +4339,14 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-077",
+          "EXT-146"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-101",
@@ -4177,7 +4496,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-072"
+        ],
+        "decision": "Même source : distinguer catégorie"
+      }
     },
     {
       "id": "EXT-116",
@@ -4397,7 +4722,13 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-054"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-138",
@@ -4427,27 +4758,51 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-061"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-141",
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Vortigaunt",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-063"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-142",
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Headcrab",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-066"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-143",
@@ -4457,37 +4812,72 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-035",
+          "EXT-067"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-144",
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Gargantua",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gargantua_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-075"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-145",
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Gonarch",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gonarch_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-076"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-146",
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Nihilanth",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "nihilanth_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-077",
+          "EXT-100"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
     },
     {
       "id": "EXT-147",
@@ -4821,5 +5211,12 @@
         "name": "Nihilanth"
       }
     ]
-  ]
+  ],
+  "summary": {
+    "total": 446,
+    "related": 16,
+    "possible_parent": 24,
+    "unverified": 406,
+    "collision_groups": 25
+  }
 }
