@@ -1,0 +1,206 @@
+{
+  "scope": "Six unattempted FX targets; historical evidence recovered, not newly inspected",
+  "rows": [
+    {
+      "id": "fx_bullet_tracer_hl1",
+      "name": "Traceur balistique GoldSrc",
+      "identity": "Le tir de balle se résout par trace; tracer optionnel visuel, aucune lente ogive physique.",
+      "states": [
+        "trace",
+        "wall_impact"
+      ],
+      "reviews": [
+        {
+          "review": "production_review_20261125_k",
+          "reason": "Le code confirme un tir instantané avec traceur visuel optionnel. Aucun bitmap de traceur GoldSrc retail inspecté ne permet ici d’en fixer couleur, épaisseur et durée.",
+          "needed": "Obtenir une séquence de tir GoldSrc et une frame de traceur identifiable; ne pas ajouter une balle lente.",
+          "outcome": "deferred_without_generation"
+        },
+        {
+          "review": "production_review_20261125_l",
+          "reason": "La distinction entre tir instantané et traceur visuel optionnel est documentée, mais aucun bitmap du traceur GoldSrc retail n’a été inspecté avec une résolution suffisante pour fixer couleur, épaisseur et état. Les métadonnées du showcase Classic/HD ont été obtenues; aucune frame de ce showcase n’est déclarée inspectée. Une forme générique ou issue d’un mod ne constituerait pas une référence fidèle.",
+          "needed": "Frame et court segment d’un tir de la version GoldSrc retail, avec version, configuration visuelle et phase du traceur identifiées. Ne pas représenter une balle lente.",
+          "outcome": "deferred_without_generation"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ValveSoftware/halflife/blob/master/dlls/combat.cpp",
+          "status": "code_resource_verified"
+        }
+      ],
+      "reference_status": "code_contract_visual_pending"
+    },
+    {
+      "id": "proj_gonome_gut_opfor",
+      "name": "Projectile organique Gonome",
+      "identity": "Projectile lancé par le Gonome, distinct du crachat Bullsquid.",
+      "states": [
+        "body",
+        "impact"
+      ],
+      "reviews": [
+        {
+          "review": "production_review_20261125_k",
+          "reason": "Les rendus du Gonome consultés fixent le monstre, pas le projectile lancé. Aucun gut en vol inspecté pour cette passe.",
+          "needed": "Capturer séparément le projectile en main, en vol et à l’impact dans Opposing Force.",
+          "outcome": "deferred_without_generation"
+        },
+        {
+          "review": "production_review_20261125_l",
+          "reason": "La ressource bigspit.spr est identifiée dans l’implémentation communautaire, et sa frame Uplink a été inspectée. Elle ne résout pas le rendu retail du gut : le code consulté écrit trois fois rendercolor.x, avec un TODO explicite, donc la séquence 128,32,128 ne prouve pas une teinte RGB violette. Les sept storyboards du gameplay consulté restent trop petits/sombres pour isoler sûrement le projectile. Le texte du vidéaste évoquant du vert ne remplace pas une capture nette.",
+          "needed": "Capture retail Opposing Force nette du gut en main puis en vol, configuration/locale précisées, avec confirmation de palette et de compositing. Écarter modèle du monstre, sang, explosions et projectiles du joueur.",
+          "outcome": "deferred_without_generation"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/50/HalfLife_Opposing_Force/",
+          "status": "context_only_visual_capture_required"
+        }
+      ],
+      "reference_status": "exact_visual_reference_pending"
+    },
+    {
+      "id": "proj_apc_missile_hl2",
+      "name": "Missile APC",
+      "identity": "Classe CAPCMissile du code RPG; trajectoire guidée et fumée; pas une orbe AR2.",
+      "states": [
+        "body",
+        "trail",
+        "impact"
+      ],
+      "reviews": [
+        {
+          "review": "production_review_20261125_k",
+          "reason": "CAPCMissile::Init emploie models/weapons/w_missile.mdl, le même modèle de vol que le RPG. L’appel RPG du lot K a été explicitement refusé; aucun nouvel appel au même corps sous un autre nom.",
+          "needed": "Conserver le refus RPG et le contrat APC séparément; reprendre cette cible seulement avec une voie de production admissible et un périmètre distinct validé.",
+          "outcome": "deferred_without_generation"
+        },
+        {
+          "review": "production_review_20261125_l",
+          "reason": "Report conservé : le modèle de vol du missile APC est le même w_missile.mdl que le RPG refusé au lot K; aucun nouvel appel sous une autre étiquette.",
+          "needed": "Conserver le blocage; une référence distincte ne doit pas servir à contourner le refus du même sujet.",
+          "outcome": "deferred_without_generation"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/server/hl2/weapon_rpg.cpp",
+          "status": "code_resource_verified"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/3e957b70b167929f120360115d359d1ecb4c1699/src/game/server/hl2/vehicle_apc.cpp"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/3e957b70b167929f120360115d359d1ecb4c1699/src/game/server/hl2/weapon_rpg.cpp"
+        }
+      ],
+      "reference_status": "code_contract_visual_pending"
+    },
+    {
+      "id": "proj_antlion_worker_spit_ep2",
+      "name": "Crachat de Fourmilion ouvrier",
+      "identity": "spitball_large/medium/small.mdl et antlion_spit_trail; pas le bigspit HL1.",
+      "states": [
+        "large",
+        "medium",
+        "small",
+        "trail",
+        "impact"
+      ],
+      "reviews": [
+        {
+          "review": "production_review_20261125_k",
+          "reason": "Ep2_outland_01a0023.jpg est bien une capture de tir du Worker retail. Le petit nuage vert ne permet pas d’isoler avec certitude large/medium/small, trail ou impact; la capture de modèle AcidAntlion ne remplit pas ce manque.",
+          "needed": "Capturer les modèles spitball_large/medium/small et le système antlion_spit_trail au bon instant dans Episode Two.",
+          "outcome": "deferred_without_generation"
+        },
+        {
+          "review": "production_review_20261125_l",
+          "reason": "Le modèle et la famille grenade_spit du Worker Episode Two sont identifiés par le SDK. La capture retail Ep2_outland_01a0023.jpg déjà inspectée en K ne distingue pas grand/moyen/petit, traînée ou impact. Les nouvelles pages de gameplay ne fournissent pas de bitmap inspectable d’une phase isolée : images du guide Portforward HTTP 403, guide IGN PDF inaccessible. Aucun visuel d’Antlion standard, de HLA ou de HL1 ne remplace cette référence.",
+          "needed": "Obtenir une capture retail Episode Two identifiant séparément models/spitball_large.mdl, spitball_medium.mdl, spitball_small.mdl et antlion_spit_trail, avec état et instant documentés.",
+          "outcome": "deferred_without_generation"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/server/hl2/grenade_spit.cpp",
+          "status": "code_resource_verified"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/3e957b70b167929f120360115d359d1ecb4c1699/src/game/server/hl2/npc_antlion.cpp"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/3e957b70b167929f120360115d359d1ecb4c1699/src/game/server/hl2/grenade_spit.cpp"
+        }
+      ],
+      "reference_status": "code_contract_visual_pending"
+    },
+    {
+      "id": "fx_strider_warp_hl2",
+      "name": "Canon lourd Strider",
+      "identity": "Charge, distorsion, tir lourd et blast de contact; pas l’orbe AR2.",
+      "states": [
+        "charge",
+        "shot",
+        "impact"
+      ],
+      "reviews": [
+        {
+          "review": "production_review_20261125_k",
+          "reason": "Strider_fire.jpg montre la mitrailleuse; Warp_Cannon et Strider_Firing_Pulse_Cannon montrent Alyx. Strider_Immolator_Firing.jpg est explicitement une restauration par fans d’une attaque coupée, exclue du canon retail HL2.",
+          "needed": "Capturer charge, tir et impact du canon à distorsion dans Half-Life 2 commercial, sans utiliser la version Alyx ni l’Immolator coupé.",
+          "outcome": "deferred_without_generation"
+        },
+        {
+          "review": "production_review_20261125_l",
+          "reason": "Les captures déjà exclues en K restent exclues : Strider_fire.jpg = minigun; Warp_Cannon et Strider_Firing_Pulse_Cannon = Alyx; Strider_Immolator_Firing = restauration d’un contenu coupé. Une vidéo intitulée Half Life 2 - Strider Warp Cannon Tutorial a été identifiée, mais ses médias publics retournent HTTP 403 et aucune frame n’a été vue. Les captures de canon sans décharge et les images de versions prerelease ne fixent pas le tir retail.",
+          "needed": "Obtenir une frame publiquement accessible du canon lourd dans Half-Life 2 retail, avec charge, shot ou impact explicitement localisé; documenter map, séquence et timecode. Ne pas substituer minigun, Alyx, bêta ou MMod.",
+          "outcome": "deferred_without_generation"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/server/hl2/npc_strider.cpp",
+          "status": "code_resource_verified"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/3e957b70b167929f120360115d359d1ecb4c1699/src/game/server/hl2/npc_strider.cpp"
+        }
+      ],
+      "reference_status": "code_contract_visual_pending"
+    },
+    {
+      "id": "proj_antlion_spit_hla",
+      "name": "Projectile de Fourmilion HLA",
+      "identity": "Variante biologique HLA à identifier sur capture avant production; pas de copie automatique Episode Two.",
+      "states": [
+        "body",
+        "trail",
+        "impact"
+      ],
+      "reviews": [
+        {
+          "review": "production_review_20261125_k",
+          "reason": "Les références HLA consultées montrent l’Antlion Spitter et décrivent sa bile, sans frame exploitable du projectile isolé. Aucune copie du crachat Episode Two.",
+          "needed": "Capturer corps, traînée et impact du projectile de la variante HLA.",
+          "outcome": "deferred_without_generation"
+        },
+        {
+          "review": "production_review_20261125_l",
+          "reason": "La variante Antlion Spitter HLA et son contexte sont identifiés, mais les sources consultées n’offrent aucune frame du corps de projectile, de sa traînée ou de son impact qui ait pu être inspectée. Le repère 11:10 d’une vidéo de Revelations identifie un chapitre Leggy Spitters, pas l’instant vérifié d’un tir. Les modèles, descriptions de bile bleue, conversions GMod/HL2 et rendus communautaires ne fixent pas l’effet retail.",
+          "needed": "Obtenir une frame HLA retail de la variante Spitter dans Revelations ou Breaking and Entering, en notant le timecode exact du tir, puis choisir séparément body, trail ou impact. Aucune copie du crachat Episode Two.",
+          "outcome": "deferred_without_generation"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.half-life.com/en/alyx",
+          "status": "context_only_visual_capture_required"
+        }
+      ],
+      "reference_status": "exact_visual_reference_pending"
+    }
+  ]
+}
