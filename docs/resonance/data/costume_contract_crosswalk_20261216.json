@@ -1,0 +1,416 @@
+{
+  "scope": "Historical costume targets; identity and recolor distinctions require visual review",
+  "counts": {
+    "targets": 18,
+    "with_png": 18,
+    "with_extension_contract": 16,
+    "with_any_contract": 18
+  },
+  "rows": [
+    {
+      "id": "costume_chell_portal2",
+      "name": "Chell — tenue Portal 2",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_c/costume_chell_portal2_idle_c.png",
+          "sha256": "1c897482d3eb8f37625e5d9b4eface11f04374b7686b65cb4fe90304a48f8a63",
+          "width": 736,
+          "height": 2135,
+          "bytes": 1491548
+        }
+      ],
+      "contract": {
+        "identity_lock": "Modèle Portal 2, combinaison à la taille et Long Fall Boots; aucune fusion avec la tenue Portal 1.",
+        "owner_id": "chell_portal1",
+        "source_game": "Portal 2",
+        "source_ids": [
+          "portal2_story",
+          "portal_chars",
+          "portal2_chell_model_c"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_gman_hl1",
+      "name": "G-Man — modèle Half-Life",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_i/costumes/costume_gman_hl1_idle_i.png",
+          "sha256": "1febc0a2328ec19f7f148e656618660d305d6009d6178e413d2e2f45a83fd72f",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1263090
+        }
+      ],
+      "contract": {
+        "identity_lock": "Version GoldSrc originale; visage, texture de costume et mallette du même jeu.",
+        "owner_id": "gman_hl2",
+        "source_game": "Half-Life",
+        "source_ids": [
+          "gman"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_gman_hla",
+      "name": "G-Man — modèle Alyx",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_gman_hla_idle_k.png",
+          "sha256": "c6ab95a821f3a9c7341f3d9fe1b29c4c0e55193e73c8fc1efa5248295f7b9617",
+          "width": 1199,
+          "height": 1312,
+          "bytes": 609726
+        }
+      ],
+      "contract": {
+        "identity_lock": "Version Source 2 HLA; ne pas présenter un repaint du visage HL2 comme modèle HLA.",
+        "owner_id": "gman_hl2",
+        "source_game": "Half-Life: Alyx",
+        "source_ids": [
+          "gman",
+          "alyx_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_eli_hla",
+      "name": "Eli Vance — période Alyx",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/characters/costume_eli_hla_idle_j.png",
+          "sha256": "dd1c43e104cd30d4ab621fea3ee101fe497bfd94741635cf751a18b2116c6b11",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1754457
+        }
+      ],
+      "contract": {
+        "identity_lock": "Apparence HLA de la période antérieure, distincte de l’épilogue et du modèle HL2.",
+        "owner_id": "eli_hl2",
+        "source_game": "Half-Life: Alyx",
+        "source_ids": [
+          "eli",
+          "alyx"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_mossman_arctic",
+      "name": "Judith Mossman — transmission arctique",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_mossman_arctic_idle_k.png",
+          "sha256": "6c4fc8f1c1fb97427d77ef4bd9002878ffbe7b516b101f669d5eb2d2a60d904c",
+          "width": 731,
+          "height": 2152,
+          "bytes": 1250088
+        }
+      ],
+      "contract": {
+        "identity_lock": "Modèle de la transmission des épisodes; ne pas transformer une tenue issue de concept art Episode Three en costume publié.",
+        "owner_id": "mossman_hl2",
+        "source_game": "Half-Life 2: Episode One / Episode Two",
+        "source_ids": [
+          "mossman"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_barney_cp_helmet",
+      "name": "Barney — déguisement avec casque",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_barney_cp_helmet_idle_k.png",
+          "sha256": "0e81f2690a5641211f5e7d796b2ff510430abf8abaff09f1c65ef556fb1e5681",
+          "width": 790,
+          "height": 1989,
+          "bytes": 1417318
+        }
+      ],
+      "contract": {
+        "identity_lock": "Capture de l’apparition à la gare, casque et tenue cohérents; raffine la mention du déguisement déjà dans roster.",
+        "owner_id": "barney_hl2",
+        "source_game": "Half-Life 2",
+        "source_ids": [
+          "characters"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_hecu_beret_hl1",
+      "name": "HECU — tête au béret",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/costume_hecu_beret_hl1_guard_right_e.png",
+          "sha256": "78daa658d35921bd242e98361d94044895e5c11a57ba7908f826043ac0e0d29d",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 943278
+        }
+      ],
+      "contract": {
+        "identity_lock": "Sélection explicite du modèle HECU original; ne pas emprunter tête HD ou accessoires Opposing Force.",
+        "owner_id": "hecu_hl1",
+        "source_game": "Half-Life",
+        "source_ids": [
+          "hecu_models",
+          "valve_hl25_uplink_hecu_beret_e",
+          "valve_steam70_hecu_beret_e"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_hecu_gasmask_hl1",
+      "name": "HECU — masque à gaz",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/costume_hecu_gasmask_hl1_guard_left_f.png",
+          "sha256": "c746453dd340715c2112290c98e26a806cb1d7b39544025065b8eb0844b3a061",
+          "width": 1199,
+          "height": 1312,
+          "bytes": 771790
+        }
+      ],
+      "contract": {
+        "identity_lock": "Tête masquée du modèle retenu; arme et équipement doivent appartenir à la même version.",
+        "owner_id": "hecu_hl1",
+        "source_game": "Half-Life",
+        "source_ids": [
+          "hecu_models"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_nova_guard_hl2",
+      "name": "Soldat — garde de Nova Prospekt",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/costume_nova_guard_hl2_guard_left_f.png",
+          "sha256": "d47198a3e2c6f3dcf0d5254efc2ff5f570a0bbda5981a63b77d31ef9ef89f98f",
+          "width": 1074,
+          "height": 1465,
+          "bytes": 1133144
+        }
+      ],
+      "contract": {
+        "identity_lock": "Insignes Nova Prospekt et lunettes de la variante source; différencier le garde standard et le garde fusil à pompe.",
+        "owner_id": "overwatch_soldier_hl2",
+        "source_game": "Half-Life 2",
+        "source_ids": [
+          "soldier",
+          "combine_markings"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_shotgun_soldier_ep2",
+      "name": "Soldat — Shotgun Soldier",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/costume_shotgun_soldier_ep2_guard_left_f.png",
+          "sha256": "33a2c1a831775da895252cd275b042b386cf8b98559ce0a8a3c24f9d72bb3b90",
+          "width": 988,
+          "height": 1591,
+          "bytes": 1121428
+        }
+      ],
+      "contract": {
+        "identity_lock": "Variante de modèle et texture identifiée dans Episode Two; référence du fusil à pompe distincte de l’AR2.",
+        "owner_id": "overwatch_soldier_hl2",
+        "source_game": "Half-Life 2: Episode Two",
+        "source_ids": [
+          "soldier"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_scientist_glasses_hl1",
+      "name": "Scientifique HL1 — Glasses",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_glasses_hl1_idle_h.png",
+          "sha256": "eff876fb627851322c2e30e83843a16fd920b6dce203b8e264ff38e0ccee87e6",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1516753
+        }
+      ],
+      "contract": {
+        "identity_lock": "Tête HEAD_GLASSES du scientifique générique; ne pas donner automatiquement le nom de Kleiner ou Walter.",
+        "owner_id": "scientist_slick_hl1",
+        "source_game": "Half-Life",
+        "source_ids": [
+          "scientist_sdk"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_scientist_einstein_hl1",
+      "name": "Scientifique HL1 — Einstein",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_einstein_hl1_idle_h.png",
+          "sha256": "f5591f2d4feaa44414e6523f4b54b4934cb951b79c058ed1fcc2a22b417bfd2c",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1583003
+        }
+      ],
+      "contract": {
+        "identity_lock": "Tête HEAD_EINSTEIN et corps original, variante visuelle sans nouvelle biographie.",
+        "owner_id": "scientist_slick_hl1",
+        "source_game": "Half-Life",
+        "source_ids": [
+          "scientist_sdk"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_scientist_luther_hl1",
+      "name": "Scientifique générique HL1 — HEAD_LUTHER",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/costume_scientist_luther_hl1_idle_h.png",
+          "sha256": "109fd3a75b8a2df717b5b52d4dadac677f8ea08ac2ceb222ca165210544e3f03",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1535888
+        }
+      ],
+      "contract": {
+        "identity_lock": "Tête technique HEAD_LUTHER du modèle de scientifique générique HL1, avec ses mains correspondantes. Cette variante ne constitue pas une identification automatique à Eli Vance.",
+        "owner_id": "scientist_slick_hl1",
+        "source_game": "Half-Life",
+        "source_ids": [
+          "scientist_sdk"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "costume_colette_headtohead_ps2",
+      "name": "Colette — Head-to-Head PS2",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/costume_colette_headtohead_ps2_idle_k.png",
+          "sha256": "2c1373bf27affceef7bf8c7ac2087d4389d14bc180ad00ab0892f140a489f9c9",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1577269
+        }
+      ],
+      "contract": {
+        "identity_lock": "Référence de version Head-to-Head distincte du modèle campagne Decay; palette exacte à capturer.",
+        "owner_id": "colette_decay",
+        "source_game": "Half-Life — PlayStation 2",
+        "source_ids": [
+          "colette_model"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "ivan_hl25_multiplayer",
+      "name": "Ivan the Space Biker — skin publié",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/ivan_hl25_multiplayer_idle_h.png",
+          "sha256": "200850e1810f6b8e920960db5758dafdf351c99fea53a78d67d85a27a784f2ce",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1701210
+        }
+      ],
+      "contract": {
+        "identity_lock": "Modèle multijoueur publié avec la mise à jour anniversaire; origine prototype documentée mais cette distribution est officielle.",
+        "owner_id": "ivan_hl25_multiplayer",
+        "source_game": "Half-Life — 25th Anniversary",
+        "source_ids": [
+          "hl25"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "proto_barney_hl25_multiplayer",
+      "name": "Proto-Barney — skin publié",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/costumes/proto_barney_hl25_multiplayer_idle_h.png",
+          "sha256": "c6d59a8b560d35b0a3cf4908273022e53304ee8428f4f2f16ec1a40865e8a8b9",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 1412321
+        }
+      ],
+      "contract": {
+        "identity_lock": "Modèle multijoueur publié avec la mise à jour anniversaire; ne pas le classer seulement comme archive inaccessible.",
+        "owner_id": "proto_barney_hl25_multiplayer",
+        "source_game": "Half-Life — 25th Anniversary",
+        "source_ids": [
+          "hl25"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "skeleton_hl25_multiplayer",
+      "name": "Skeleton — modèle multijoueur publié",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/skeleton_hl25_multiplayer_idle_k.png",
+          "sha256": "58bdf09010fcfd91c4784758597dd9879e7b3efa5c9eabe378b35ab23622a7cb",
+          "width": 1199,
+          "height": 1312,
+          "bytes": 471516
+        }
+      ],
+      "contract": {
+        "identity_lock": "Modèle multijoueur officiel, avec yeux teintables; conserver sa silhouette publiée, sans armure inventée.",
+        "owner_id": "skeleton_hl25_multiplayer",
+        "source_game": "Half-Life Deathmatch — 25th Anniversary / Further Data",
+        "source_ids": [
+          "hl25_official"
+        ],
+        "file": "catalogue_extension_20261124.json"
+      },
+      "certified": false
+    },
+    {
+      "id": "too_much_coffee_man_hl25_multiplayer",
+      "name": "Too Much Coffee Man — modèle multijoueur publié",
+      "files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/costumes/too_much_coffee_man_hl25_multiplayer_idle_k.png",
+          "sha256": "fce7476e4ab1dbcebf189af81e9cf93cf01b3c3c57c6edfb22445e13e9dc6ce4",
+          "width": 1199,
+          "height": 1312,
+          "bytes": 516736
+        }
+      ],
+      "contract": {
+        "identity_lock": "Reproduire le modèle multijoueur publié; ne pas substituer une illustration du comic à sa géométrie GoldSrc.",
+        "owner_id": "too_much_coffee_man_hl25_multiplayer",
+        "source_game": "Half-Life Deathmatch — 25th Anniversary / Further Data",
+        "source_ids": [
+          "hl25_official"
+        ],
+        "file": "catalogue_extension_20261124.json"
+      },
+      "certified": false
+    }
+  ]
+}

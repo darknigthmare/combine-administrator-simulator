@@ -1,0 +1,4801 @@
+{
+  "scope": "Historical character targets versus roster, reserves and extension catalogues; no runtime claim",
+  "counts": {
+    "targets": 86,
+    "fighters": 24,
+    "reserves": 12,
+    "extension": 50,
+    "without_any": 0,
+    "with_png": 79
+  },
+  "rows": [
+    {
+      "id": "gordon_hl2",
+      "name": "Gordon Freeman",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "gordon_hl2",
+        "name": "Gordon Freeman",
+        "source_game": "Half-Life 2",
+        "wave": 1,
+        "pilot": true,
+        "role": "Polyvalent à contrôle physique",
+        "identity_lock": "HEV Mark V orange, visage lunettes et barbiche, proportions et arme gravitationnelle HL2. Aucun mélange avec le Mark IV. Gordon reste muet.",
+        "trait": {
+          "id": "gordon_hl2.trait",
+          "input": "5S",
+          "name": "Objet en réserve",
+          "description": "Saisit un débris propre au kit; un seul objet actif; le type fixe est connu des deux joueurs. Ne capture ni personnage ni projectile énergétique."
+        },
+        "specials": [
+          {
+            "id": "gordon_hl2.special_1",
+            "name": "Impulsion gravitationnelle",
+            "input": "236L",
+            "description": "Repousse le débris en trajectoire lisible; sans débris produit une courte poussée sans projectile.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "gordon_hl2.special_2",
+            "name": "Récupération",
+            "input": "214M",
+            "description": "Rappelle le débris du kit; récupération vulnérable; aucune aspiration d’un adversaire.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "gordon_hl2.special_3",
+            "name": "Arc du pied de biche",
+            "input": "623H",
+            "description": "Anti-air à portée courte; punissable au sol si anticipé.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "gordon_hl2.special_4",
+            "name": "Décharge de fusil",
+            "input": "236H",
+            "description": "Salve courte représentée par un projectile visible, avec récupération; ne tire pas à travers la garde.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "gordon_hl2.special_5",
+            "name": "Recul au pied de biche",
+            "input": "214L",
+            "description": "Frappe de recul qui espace sans esquive invulnérable.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "gordon_hl2.super",
+            "input": "236236H",
+            "name": "Compression",
+            "description": "Touche avec l’objet puis deux frappes de pied de biche; dépense confirmable seulement sur attaque autorisée.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "gordon_hl2.ultimate",
+            "input": "236236S",
+            "name": "Résonance de la Citadelle",
+            "description": "Surcharge ponctuelle de l’arme dans une cinématique; cette apparence de fin HL2 ne devient pas une aptitude permanente.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "gordon_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Dégagement HEV",
+          "description": "Saisie d’épaule, renversement à gauche ou à droite; aucune télékinésie sur corps."
+        },
+        "costumes": [
+          "Base source HL2 Mark V",
+          "Usure de campagne adaptée et identifiée comme cosmétique non canonique; même silhouette"
+        ],
+        "intro": "Une caisse glisse hors du champ; Gordon la bloque du pied et prend le pied de biche sans parler.",
+        "rival": {
+          "id": "shephard_op4",
+          "reason": "Deux survivants de Black Mesa reçoivent des indications incompatibles; la confrontation teste leurs décisions, pas une haine affirmée par le canon.",
+          "scene": "Adrian vise une porte derrière Gordon. Gordon baisse son arme, voit le verrou se refermer, puis reprend sa garde."
+        },
+        "ending": "Gordon coupe l’alimentation du relais. L’image de la Citadelle s’efface; il garde une seule photo de Black Mesa avant de repartir vers la sortie. Aucune réplique.",
+        "finisher": "Finition létale optionnelle : projection du vaincu dans une porte de confinement qui se ferme hors champ. Variante allié : désarmement et mise en sûreté derrière la porte ouverte.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "gordon_hl2.super",
+          "input": "236236H",
+          "name": "Compression",
+          "description": "Touche avec l’objet puis deux frappes de pied de biche; dépense confirmable seulement sur attaque autorisée.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "gordon_hl2.ultimate",
+          "input": "236236S",
+          "name": "Résonance de la Citadelle",
+          "description": "Surcharge ponctuelle de l’arme dans une cinématique; cette apparence de fin HL2 ne devient pas une aptitude permanente.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "Seules les trois variantes listées dans ex_variants sont disponibles. Une motion donne un seul EX, quel que soit le bouton de la version normale.",
+        "ex_variants": [
+          {
+            "id": "gordon_hl2.special_1.ex",
+            "base_move_id": "gordon_hl2.special_1",
+            "name": "Impulsion gravitationnelle EX",
+            "input": "236L+M",
+            "resonance_cost": 50,
+            "description": "Angle plus stable et projection du débris plus éloignée; reste un seul objet actif.",
+            "status": "design_only"
+          },
+          {
+            "id": "gordon_hl2.special_2.ex",
+            "base_move_id": "gordon_hl2.special_2",
+            "name": "Récupération EX",
+            "input": "214L+M",
+            "resonance_cost": 50,
+            "description": "Préparation raccourcie après retour du débris; le trajet demeure vulnérable.",
+            "status": "design_only"
+          },
+          {
+            "id": "gordon_hl2.special_3.ex",
+            "base_move_id": "gordon_hl2.special_3",
+            "name": "Arc du pied de biche EX",
+            "input": "623L+M",
+            "resonance_cost": 50,
+            "description": "Couverture verticale accrue, sans protection universelle contre les frappes au sol.",
+            "status": "design_only"
+          }
+        ]
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "alyx_hl2",
+      "name": "Alyx Vance",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "alyx_hl2",
+        "name": "Alyx Vance",
+        "source_game": "Half-Life 2 et épisodes",
+        "wave": 1,
+        "pilot": true,
+        "role": "Pression mobile et feintes",
+        "identity_lock": "Veste, bandeau, pantalon et Alyx Gun de HL2 à verrouiller sur modèle. Pas de gants gravitationnels HLA. Dog est un combattant autonome, jamais invoqué dans ce kit.",
+        "trait": {
+          "id": "alyx_hl2.trait",
+          "input": "5S",
+          "name": "Détournement",
+          "description": "Prépare une balise technologique fictive visible. La balise ne pirate jamais la manette, le HUD ou les pouvoirs organiques; un seul marqueur."
+        },
+        "specials": [
+          {
+            "id": "alyx_hl2.special_1",
+            "name": "Double tir",
+            "input": "236L",
+            "description": "Deux projectiles rapides visibles; la seconde décharge allonge la récupération.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "alyx_hl2.special_2",
+            "name": "Pas de côté",
+            "input": "214L",
+            "description": "Déplacement court dans le plan, sans traversée automatique; suivi L attaque basse, H attaque haute lente.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "alyx_hl2.special_3",
+            "name": "Interception",
+            "input": "623H",
+            "description": "Coup montant avec appui de l’arme; anti-air ciblé, aucune invulnérabilité universelle.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "alyx_hl2.special_4",
+            "name": "Court circuit",
+            "input": "214M",
+            "description": "Active la balise et couvre une petite zone; destruction possible avant activation.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "alyx_hl2.special_5",
+            "name": "Percée",
+            "input": "236M",
+            "description": "Avance derrière un coup d’épaule; interrompable avant contact.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "alyx_hl2.super",
+            "input": "236236H",
+            "name": "Point faible",
+            "description": "Feinte de tir puis enchaînement rapproché de trois coups; confirme la mobilité sans aide de Dog.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "alyx_hl2.ultimate",
+            "input": "236236S",
+            "name": "Sortie de secours",
+            "description": "Une porte Combine ouverte par Alyx devient le cadre d’une séquence de poursuite; retour obligatoire aux positions homologuées.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "alyx_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Prise de poignet",
+          "description": "Désarme puis fait pivoter l’adversaire; l’arme revient à son propriétaire à la reprise."
+        },
+        "costumes": [
+          "Base source HL2",
+          "Variante Episode Two uniquement après validation des différences réelles; pas de recoloration vendue comme tenue canonique"
+        ],
+        "intro": "Alyx referme un panneau électrique et vérifie la voie de fuite avant de lever son arme.",
+        "rival": {
+          "id": "combine_elite_hl2",
+          "reason": "Elle cherche le code de contrôle du relais; l’unité en protège l’accès.",
+          "scene": "Alyx désigne le terminal : « Tu as la clé. Je prends la porte. » Dialogue original."
+        },
+        "ending": "Alyx transmet les coordonnées sûres à la Résistance, puis détruit les copies des identités prisonnières. Elle choisit de sauver une personne au lieu de préserver le relais.",
+        "finisher": "Finition optionnelle : verrouillage d’un sas et explosion vue depuis l’extérieur, sans mutilation. Variante allié : brouillage de l’armure et immobilisation temporaire.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "alyx_hl2.super",
+          "input": "236236H",
+          "name": "Point faible",
+          "description": "Feinte de tir puis enchaînement rapproché de trois coups; confirme la mobilité sans aide de Dog.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "alyx_hl2.ultimate",
+          "input": "236236S",
+          "name": "Sortie de secours",
+          "description": "Une porte Combine ouverte par Alyx devient le cadre d’une séquence de poursuite; retour obligatoire aux positions homologuées.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "Seules les trois variantes listées dans ex_variants sont disponibles. Une motion donne un seul EX, quel que soit le bouton de la version normale.",
+        "ex_variants": [
+          {
+            "id": "alyx_hl2.special_1.ex",
+            "base_move_id": "alyx_hl2.special_1",
+            "name": "Double tir EX",
+            "input": "236L+M",
+            "resonance_cost": 50,
+            "description": "Le second projectile part plus tôt; récupération de fin conservée et aucun suivi automatique.",
+            "status": "design_only"
+          },
+          {
+            "id": "alyx_hl2.special_4.ex",
+            "base_move_id": "alyx_hl2.special_4",
+            "name": "Court circuit EX",
+            "input": "214L+M",
+            "resonance_cost": 50,
+            "description": "Zone de balise légèrement élargie; une seule balise et destruction toujours possible.",
+            "status": "design_only"
+          },
+          {
+            "id": "alyx_hl2.special_3.ex",
+            "base_move_id": "alyx_hl2.special_3",
+            "name": "Interception EX",
+            "input": "623L+M",
+            "resonance_cost": 50,
+            "description": "Déplacement vertical accru, sans invulnérabilité aux projectiles ni traversée de garde.",
+            "status": "design_only"
+          }
+        ]
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "barney_hl2",
+      "name": "Barney Calhoun",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "barney_hl2",
+        "name": "Barney Calhoun",
+        "source_game": "Half-Life 2",
+        "wave": 1,
+        "pilot": true,
+        "role": "Défense rusée et contre-attaque",
+        "identity_lock": "Visage et équipement Barney HL2; masque éventuel uniquement dans l’intro de déguisement et retiré avant duel. Les pouvoirs du Combine ne lui sont pas attribués.",
+        "trait": {
+          "id": "barney_hl2.trait",
+          "input": "5S",
+          "name": "Faux ordre",
+          "description": "Feinte radio au signal reconnaissable; retarde visuellement son animation, jamais une commande adverse. La feinte n’interrompt pas l’IA gratuitement."
+        },
+        "specials": [
+          {
+            "id": "barney_hl2.special_1",
+            "name": "Tir de couverture",
+            "input": "236L",
+            "description": "Projectile de pistolet basique, portée complète, récupération exposée.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "barney_hl2.special_2",
+            "name": "Coin de porte",
+            "input": "214M",
+            "description": "Posture de contre physique brève; perd contre projection et attente.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "barney_hl2.special_3",
+            "name": "Crosse montante",
+            "input": "623H",
+            "description": "Anti-air de proximité; faible portée horizontale.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "barney_hl2.special_4",
+            "name": "Rafale prudente",
+            "input": "236H",
+            "description": "Courte rafale de fusil approprié au modèle; trois trajectoires lisibles.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "barney_hl2.special_5",
+            "name": "Repli de garde",
+            "input": "214L",
+            "description": "Pas arrière suivi optionnel de L; la distance ne traverse pas le mur.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "barney_hl2.super",
+            "input": "236236H",
+            "name": "Service de sécurité",
+            "description": "Contre scénarisé déclenché par une touche validée; saisie, désarmement et projection.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "barney_hl2.ultimate",
+            "input": "236236S",
+            "name": "Evacuation prioritaire",
+            "description": "Barney enferme son adversaire dans un couloir de contrôle pendant que des civils passent à l’arrière-plan; dégâts condensés sans allié mécanique.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "barney_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Clé de sécurité",
+          "description": "Clé du bras et renversement; version arrière change de côté."
+        },
+        "costumes": [
+          "Barney HL2 tenue de résistance ou déguisement validé sur modèle",
+          "Barney Blue Shift est un slot distinct avec squelette et armes propres"
+        ],
+        "intro": "Il retire son masque, laisse passer un civil et se place devant la porte.",
+        "rival": {
+          "id": "combine_elite_hl2",
+          "reason": "L’unité reconnaît un badge compromis.",
+          "scene": "Barney range le badge : « Bon. On va faire sans la procédure. » Dialogue original."
+        },
+        "ending": "Il maintient la dernière porte ouverte jusqu’au passage du dernier réfugié. Lorsque le relais s’éteint, son badge est définitivement inutilisable; il sourit et le jette.",
+        "finisher": "Finition optionnelle : l’adversaire est entraîné dans un sas hostile hors champ. Variante allié : menottage temporaire puis remise debout; aucune exécution d’un ami.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "barney_hl2.super",
+          "input": "236236H",
+          "name": "Service de sécurité",
+          "description": "Contre scénarisé déclenché par une touche validée; saisie, désarmement et projection.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "barney_hl2.ultimate",
+          "input": "236236S",
+          "name": "Evacuation prioritaire",
+          "description": "Barney enferme son adversaire dans un couloir de contrôle pendant que des civils passent à l’arrière-plan; dégâts condensés sans allié mécanique.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "Seules les trois variantes listées dans ex_variants sont disponibles. Une motion donne un seul EX, quel que soit le bouton de la version normale.",
+        "ex_variants": [
+          {
+            "id": "barney_hl2.special_4.ex",
+            "base_move_id": "barney_hl2.special_4",
+            "name": "Rafale prudente EX",
+            "input": "236L+M",
+            "resonance_cost": 50,
+            "description": "Rafale plus compacte; un engagement de fin demeure punissable.",
+            "status": "design_only"
+          },
+          {
+            "id": "barney_hl2.special_2.ex",
+            "base_move_id": "barney_hl2.special_2",
+            "name": "Coin de porte EX",
+            "input": "214L+M",
+            "resonance_cost": 50,
+            "description": "Fenêtre de contre élargie, compensée par récupération accrue sur raté.",
+            "status": "design_only"
+          },
+          {
+            "id": "barney_hl2.special_3.ex",
+            "base_move_id": "barney_hl2.special_3",
+            "name": "Crosse montante EX",
+            "input": "623L+M",
+            "resonance_cost": 50,
+            "description": "Portée verticale accrue avec récupération au sol conservée.",
+            "status": "design_only"
+          }
+        ],
+        "reference_capture": {
+          "reference_filename": "barney_hl2.jpg",
+          "sha256": "82153457a56ad1164150d5fc5f3eb9288461f7bd84c639ba69908977d62f6a07",
+          "width": 689,
+          "height": 1734,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/0/0b/Barney_hl2.jpg",
+          "source_page": "https://combineoverwiki.net/wiki/File:Barney_hl2.jpg",
+          "source_game": "Half-Life 2",
+          "provenance": "official_game_model_capture_hosted_on_secondary_wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        }
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "shephard_op4",
+      "name": "Adrian Shephard",
+      "png_count": 5,
+      "fighter_contract": {
+        "id": "shephard_op4",
+        "name": "Adrian Shephard",
+        "source_game": "Half-Life Opposing Force",
+        "wave": 1,
+        "pilot": true,
+        "role": "Soldat à changements d’outils",
+        "identity_lock": "Casque, masque et paquetage du modèle Opposing Force choisi; orthographe Shephard. Arsenal de cet épisode, jamais AR2 de HL2. Muet pendant les séquences jouées.",
+        "trait": {
+          "id": "shephard_op4.trait",
+          "input": "5S",
+          "name": "Sélection tactique",
+          "description": "5S alterne outil conventionnel et arme organique avec animation lisible; chaque mode garde les mêmes vitesses de marche."
+        },
+        "specials": [
+          {
+            "id": "shephard_op4.special_1",
+            "name": "Rafale HECU",
+            "input": "236L",
+            "description": "Rafale visible brève; contrainte de récupération au lieu d’un verrou de tirs infinis.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "shephard_op4.special_2",
+            "name": "Grapple barnacle",
+            "input": "214M",
+            "description": "Langue de l’arme sur un point du kit prédéfini; sert à déplacer Adrian, ne lui donne pas prise sur le décor arbitraire.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "shephard_op4.special_3",
+            "name": "Clef montante",
+            "input": "623H",
+            "description": "Anti-air avec clé serre-tube; ne bloque pas les projectiles.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "shephard_op4.special_4",
+            "name": "Spore de rupture",
+            "input": "236H",
+            "description": "Projectile organique à rebond unique; rebond déterministe, un actif maximum.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "shephard_op4.special_5",
+            "name": "Charge de désengagement",
+            "input": "214L",
+            "description": "Courte avance de couteau; touche unique et arrêt à la garde.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "shephard_op4.super",
+            "input": "236236H",
+            "name": "Fenêtre de tir",
+            "description": "Enchaînement clé serre-tube puis tir de couverture pendant le recul.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "shephard_op4.ultimate",
+            "input": "236236S",
+            "name": "Déplacement contrôlé",
+            "description": "Usage cinématique du Displacer pour une brève excursion à Xen puis retour; pas de téléportation libre en neutral.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "shephard_op4.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Extraction manuelle",
+          "description": "Prise de gilet puis projection au sol; arme sécurisée pendant l’animation."
+        },
+        "costumes": [
+          "Base Opposing Force version standard à verrouiller",
+          "Version HD seulement en ensemble séparé documenté; pas de mélange des armes standard et HD"
+        ],
+        "intro": "Une radio crépite; Adrian vérifie son chargeur puis coupe l’émetteur sans répondre.",
+        "rival": {
+          "id": "gordon_hl2",
+          "reason": "Un ordre ancien reparaît dans la simulation et Adrian doit choisir de s’en écarter.",
+          "scene": "Il voit le nom Freeman sur son afficheur; il regarde l’homme réel puis la porte verrouillée."
+        },
+        "ending": "Adrian laisse le dossier « cible » dans une pièce vide et reprend sa marche. La porte de sortie devient une porte de transport; son refus reste visible, sa destination inconnue.",
+        "finisher": "Finition optionnelle : exil via Displacer vers un lieu dangereux, disparition sans détail graphique. Variante allié : déplacement vers un sas sûr et geste indiquant la sortie.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "shephard_op4.super",
+          "input": "236236H",
+          "name": "Fenêtre de tir",
+          "description": "Enchaînement clé serre-tube puis tir de couverture pendant le recul.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "shephard_op4.ultimate",
+          "input": "236236S",
+          "name": "Déplacement contrôlé",
+          "description": "Usage cinématique du Displacer pour une brève excursion à Xen puis retour; pas de téléportation libre en neutral.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "Seules les trois variantes listées dans ex_variants sont disponibles. Une motion donne un seul EX, quel que soit le bouton de la version normale.",
+        "ex_variants": [
+          {
+            "id": "shephard_op4.special_4.ex",
+            "base_move_id": "shephard_op4.special_4",
+            "name": "Spore de rupture EX",
+            "input": "236L+M",
+            "resonance_cost": 50,
+            "description": "Angle plus tendu; rebond unique et même maximum de projectile actif.",
+            "status": "design_only"
+          },
+          {
+            "id": "shephard_op4.special_2.ex",
+            "base_move_id": "shephard_op4.special_2",
+            "name": "Grapple barnacle EX",
+            "input": "214L+M",
+            "resonance_cost": 50,
+            "description": "Remontée raccourcie après attache; trajet toujours vulnérable.",
+            "status": "design_only"
+          },
+          {
+            "id": "shephard_op4.special_3.ex",
+            "base_move_id": "shephard_op4.special_3",
+            "name": "Clef montante EX",
+            "input": "623L+M",
+            "resonance_cost": 50,
+            "description": "Le coup soulève légèrement après impact confirmé; toute conversion doit être vérifiée.",
+            "status": "design_only"
+          }
+        ],
+        "reference_capture": {
+          "reference_filename": "shephard_op4_retail.png",
+          "sha256": "add96b26560050205a7c1660bb9c0862b43020b881ec0e8fe5d619b0c6f3565e",
+          "width": 1100,
+          "height": 1100,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/1/12/Dm_shephard.png",
+          "source_page": "https://combineoverwiki.net/wiki/File:Dm_shephard.png",
+          "source_game": "Half-Life Opposing Force",
+          "provenance": "official retail game model capture hosted by secondary community wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        }
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "vortigaunt_hl2",
+      "name": "Vortigaunt",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "vortigaunt_hl2",
+        "name": "Vortigaunt",
+        "source_game": "Half-Life 2",
+        "wave": 1,
+        "pilot": true,
+        "role": "Charge électrique et contrôle de portée",
+        "identity_lock": "Anatomie et bras ventral propres au modèle HL2, posture et yeux à vérifier. Ne pas utiliser le collier d’esclave HL1 comme détail par défaut.",
+        "trait": {
+          "id": "vortigaunt_hl2.trait",
+          "input": "5S",
+          "name": "Concentration",
+          "description": "Maintien 5S accumule une charge personnelle bornée; la charge est perdue au coup reçu et ne remplace pas la jauge Résonance."
+        },
+        "specials": [
+          {
+            "id": "vortigaunt_hl2.special_1",
+            "name": "Trait vortique",
+            "input": "236L",
+            "description": "Projectile électrique annoncé par les mains; la charge modifie sa portée, pas sa priorité absolue.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "vortigaunt_hl2.special_2",
+            "name": "Onde terrestre",
+            "input": "214M",
+            "description": "Impulsion courte au sol; saut adverse la contourne.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "vortigaunt_hl2.special_3",
+            "name": "Arc ascendant",
+            "input": "623H",
+            "description": "Anti-air électrique oblique; angle fixe.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "vortigaunt_hl2.special_4",
+            "name": "Décharge concentrée",
+            "input": "236H",
+            "description": "Projectile plus lent et plus ample; consomme la charge personnelle.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "vortigaunt_hl2.special_5",
+            "name": "Pas commun",
+            "input": "214L",
+            "description": "Retrait bref et animation de rassemblement; déplacement physique, pas téléportation intangible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "vortigaunt_hl2.super",
+            "input": "236236H",
+            "name": "Convergence",
+            "description": "Deux arcs se rejoignent sur une cible touchée; ne traque pas un adversaire après esquive.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "vortigaunt_hl2.ultimate",
+            "input": "236236S",
+            "name": "Le lien",
+            "description": "Cercle vortique cinématique puis libération de la cible; les silhouettes de Vortigaunts sont effets de récit sans summons compétitifs.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "vortigaunt_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Renversement vortique",
+          "description": "Saisie anatomiquement correcte avec main principale et appui; troisième bras non allongé magiquement."
+        },
+        "costumes": [
+          "Base Vortigaunt libre HL2",
+          "Version serviteur HL1 réservée à une adaptation distincte; jamais appelée costume identique"
+        ],
+        "intro": "Il examine un reflet qui bouge en retard, puis se tourne vers l’adversaire.",
+        "rival": {
+          "id": "alien_grunt_hl1",
+          "reason": "Un écho d’ancienne servitude attaque tout ce qu’il ne reconnaît pas.",
+          "scene": "« Nous voyons la chaîne. Nous ne voyons pas son maître. » Dialogue original."
+        },
+        "ending": "Le Vortigaunt défait les liens du relais un à un. Les voix cessent d’être des armes et redeviennent des souvenirs; il n’annonce aucune vérité canonique sur le G-Man.",
+        "finisher": "Finition optionnelle : décharge qui dissout une silhouette d’écho sans gore détaillé. Variante allié : mise en sommeil puis réveil hors de la zone dangereuse.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "vortigaunt_hl2.super",
+          "input": "236236H",
+          "name": "Convergence",
+          "description": "Deux arcs se rejoignent sur une cible touchée; ne traque pas un adversaire après esquive.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "vortigaunt_hl2.ultimate",
+          "input": "236236S",
+          "name": "Le lien",
+          "description": "Cercle vortique cinématique puis libération de la cible; les silhouettes de Vortigaunts sont effets de récit sans summons compétitifs.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "Seules les trois variantes listées dans ex_variants sont disponibles. Une motion donne un seul EX, quel que soit le bouton de la version normale.",
+        "ex_variants": [
+          {
+            "id": "vortigaunt_hl2.special_1.ex",
+            "base_move_id": "vortigaunt_hl2.special_1",
+            "name": "Trait vortique EX",
+            "input": "236L+M",
+            "resonance_cost": 50,
+            "description": "Deux impulsions rapprochées du même projectile; un seul objet logique et scaling commun.",
+            "status": "design_only"
+          },
+          {
+            "id": "vortigaunt_hl2.special_2.ex",
+            "base_move_id": "vortigaunt_hl2.special_2",
+            "name": "Onde terrestre EX",
+            "input": "214L+M",
+            "resonance_cost": 50,
+            "description": "Distance de l’onde accrue; saut reste une réponse.",
+            "status": "design_only"
+          },
+          {
+            "id": "vortigaunt_hl2.special_3.ex",
+            "base_move_id": "vortigaunt_hl2.special_3",
+            "name": "Arc ascendant EX",
+            "input": "623L+M",
+            "resonance_cost": 50,
+            "description": "Couverture verticale accrue, sans victoire automatique contre une attaque terrestre.",
+            "status": "design_only"
+          }
+        ]
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "combine_elite_hl2",
+      "name": "Combine Elite",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "combine_elite_hl2",
+        "name": "Combine Elite",
+        "source_game": "Half-Life 2",
+        "wave": 1,
+        "pilot": true,
+        "role": "Pression de portée et orbes",
+        "identity_lock": "Armure blanche, optique rouge unique et silhouette Elite HL2; AR2 et équipement cohérents. Ne pas confondre avec les unités de HLA.",
+        "trait": {
+          "id": "combine_elite_hl2.trait",
+          "input": "5S",
+          "name": "Calibration",
+          "description": "5S marque sa prochaine trajectoire sur le sol; améliore un angle prévu mais annonce l’intention à l’ennemi. Aucun verrouillage permanent."
+        },
+        "specials": [
+          {
+            "id": "combine_elite_hl2.special_1",
+            "name": "Impulsions AR2",
+            "input": "236L",
+            "description": "Courte rafale de projectiles visibles; récupération commune, pas hitscan gratuit.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_elite_hl2.special_2",
+            "name": "Orbe secondaire",
+            "input": "236H",
+            "description": "Une orbe énergétique active; rebond limité et signal sonore distinct.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "combine_elite_hl2.special_3",
+            "name": "Verrou de secteur",
+            "input": "214M",
+            "description": "Pose une balise du kit fictive; ralentit seulement son propre déploiement d’orbe, ne modifie pas les contrôles adverses.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "combine_elite_hl2.special_4",
+            "name": "Crosse de neutralisation",
+            "input": "623H",
+            "description": "Anti-air frontal court.",
+            "resonance_cost": 0,
+            "ex_cost": 50,
+            "status": "design_only",
+            "ex_available": true
+          },
+          {
+            "id": "combine_elite_hl2.special_5",
+            "name": "Repositionnement",
+            "input": "214L",
+            "description": "Pas armé arrière; n’ignore pas les attaques basses.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "combine_elite_hl2.super",
+            "input": "236236H",
+            "name": "Priorité cible",
+            "description": "Une salve concentrée suit un premier impact confirmé; pas de visée après esquive.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "combine_elite_hl2.ultimate",
+            "input": "236236S",
+            "name": "Protocole de suppression",
+            "description": "Confinement cinématique dans une chambre Combine; le résultat réapparaît sur le même terrain.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "combine_elite_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Contrôle physique",
+          "description": "Saisie au col et choc de crosse; la direction choisie avant contact fixe le côté final."
+        },
+        "costumes": [
+          "Base Elite HL2 blanche",
+          "Version usée adaptation cosmétique, sans bonus ni baisse de lisibilité"
+        ],
+        "intro": "L’unité balaie la scène de son optique; le dernier secteur affiché demeure vide.",
+        "rival": {
+          "id": "alyx_hl2",
+          "reason": "Une intrusion compromet le relais dont l’unité a la garde.",
+          "scene": "Message radio original : « Accès compromis. Interception locale. »"
+        },
+        "ending": "Le relais est déclaré conforme, mais la liste des cibles disparaît avec son maître. L’unité attend un ordre qui ne vient plus; le scénario n’invente pas une personnalité canonique.",
+        "finisher": "Finition optionnelle : désintégration stylisée par orbe; variante sobre : capture dans un champ de confinement.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "combine_elite_hl2.super",
+          "input": "236236H",
+          "name": "Priorité cible",
+          "description": "Une salve concentrée suit un premier impact confirmé; pas de visée après esquive.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "combine_elite_hl2.ultimate",
+          "input": "236236S",
+          "name": "Protocole de suppression",
+          "description": "Confinement cinématique dans une chambre Combine; le résultat réapparaît sur le même terrain.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "Seules les trois variantes listées dans ex_variants sont disponibles. Une motion donne un seul EX, quel que soit le bouton de la version normale.",
+        "ex_variants": [
+          {
+            "id": "combine_elite_hl2.special_2.ex",
+            "base_move_id": "combine_elite_hl2.special_2",
+            "name": "Orbe secondaire EX",
+            "input": "236L+M",
+            "resonance_cost": 50,
+            "description": "Angle fixe plus tendu; limite d’une orbe et durée maximale inchangées.",
+            "status": "design_only"
+          },
+          {
+            "id": "combine_elite_hl2.special_3.ex",
+            "base_move_id": "combine_elite_hl2.special_3",
+            "name": "Verrou de secteur EX",
+            "input": "214L+M",
+            "resonance_cost": 50,
+            "description": "Déploiement du marqueur accéléré; le marqueur reste visible et destructible.",
+            "status": "design_only"
+          },
+          {
+            "id": "combine_elite_hl2.special_4.ex",
+            "base_move_id": "combine_elite_hl2.special_4",
+            "name": "Crosse de neutralisation EX",
+            "input": "623L+M",
+            "resonance_cost": 50,
+            "description": "Crosse plus haute et récupération longue sur raté.",
+            "status": "design_only"
+          }
+        ]
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "grigori_hl2",
+      "name": "Père Grigori",
+      "png_count": 6,
+      "fighter_contract": {
+        "id": "grigori_hl2",
+        "name": "Père Grigori",
+        "source_game": "Half-Life 2",
+        "wave": 1,
+        "pilot": false,
+        "role": "Pièges et maîtrise de distance",
+        "identity_lock": "Ravenholm, vêtement et fusil de Grigori d’après modèle HL2. Les pièges de gameplay sont une adaptation de son environnement.",
+        "trait": {
+          "id": "grigori_hl2.trait",
+          "input": "5S",
+          "name": "Appât sonore",
+          "description": "5S prépare un bruit placé au sol qui sert de repère à son prochain piège, sans forcer une marche adverse."
+        },
+        "specials": [
+          {
+            "id": "grigori_hl2.special_1",
+            "name": "Tir de chasse",
+            "input": "236L",
+            "description": "Gerbe visible à courte portée; dispersion fixe.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "grigori_hl2.special_2",
+            "name": "Piège rotatif",
+            "input": "214M",
+            "description": "Objet du kit au sol, télégraphié et destructible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "grigori_hl2.special_3",
+            "name": "Crosse de veille",
+            "input": "623H",
+            "description": "Anti-air physique court.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "grigori_hl2.special_4",
+            "name": "Tir patient",
+            "input": "236H",
+            "description": "Tir chargé à portée accrue; peut être annulé seulement avant la préparation finale.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "grigori_hl2.super",
+            "input": "236236H",
+            "name": "Dernier avertissement",
+            "description": "Tir suivi d’une projection vers un piège du kit.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "grigori_hl2.ultimate",
+            "input": "236236S",
+            "name": "Les cloches de Ravenholm",
+            "description": "Fermeture d’une ruelle et série d’obstacles cinématiques; retour au duel sans danger persistant.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "grigori_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Ecarter du passage",
+          "description": "Poussée à deux mains suivie d’un recul."
+        },
+        "costumes": [
+          "Base Ravenholm",
+          "Usure supplémentaire adaptation"
+        ],
+        "intro": "Il éteint une flamme et écoute le toit.",
+        "rival": {
+          "id": "zombie_hl2",
+          "reason": "Protéger les derniers passages de Ravenholm.",
+          "scene": "Il abaisse brièvement les yeux puis charge son arme."
+        },
+        "ending": "Les cloches sonnent pour une ville momentanément silencieuse. Grigori ouvre une porte de sortie et reste derrière pour garder le passage.",
+        "finisher": "Finition : piège mécanique en silhouette; variante sobre : cible enfermée derrière une grille.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "grigori_hl2.super",
+          "input": "236236H",
+          "name": "Dernier avertissement",
+          "description": "Tir suivi d’une projection vers un piège du kit.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "grigori_hl2.ultimate",
+          "input": "236236S",
+          "name": "Les cloches de Ravenholm",
+          "description": "Fermeture d’une ruelle et série d’obstacles cinématiques; retour au duel sans danger persistant.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "reference_filename": "grigori_hl2_retail.jpg",
+          "sha256": "054f5aa85cd8060b48dab9a4cc8c45ffd4c5f90f74ff999be3bfc7ef6e9427d9",
+          "width": 1271,
+          "height": 1678,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/9/9c/Monk_model.jpg",
+          "source_page": "https://combineoverwiki.net/wiki/File:Monk_model.jpg",
+          "source_game": "Half-Life 2",
+          "provenance": "official retail game model capture hosted by secondary community wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        }
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "dog_hl2",
+      "name": "Dog",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "dog_hl2",
+        "name": "Dog",
+        "source_game": "Half-Life 2",
+        "wave": 1,
+        "pilot": false,
+        "role": "Lutteur lourd à objets",
+        "identity_lock": "Robot de grand gabarit conservé; aucun rétrécissement pour entrer dans une hurtbox humaine. Mains, ferraille et regard à vérifier sur modèle.",
+        "trait": {
+          "id": "dog_hl2.trait",
+          "input": "5S",
+          "name": "Ramassage",
+          "description": "5S fournit un unique objet propre au kit, sans voler les props de l’arène en tournoi."
+        },
+        "specials": [
+          {
+            "id": "dog_hl2.special_1",
+            "name": "Jet de ferraille",
+            "input": "236L",
+            "description": "Arc visible; récupération longue.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "dog_hl2.special_2",
+            "name": "Embrassade mécanique",
+            "input": "214M",
+            "description": "Command grab de portée courte, saut pour l’éviter.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "dog_hl2.special_3",
+            "name": "Bras levé",
+            "input": "623H",
+            "description": "Anti-air lourd, vulnérable à vide.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "dog_hl2.special_4",
+            "name": "Charge du robot",
+            "input": "236H",
+            "description": "Avance à engagement long, arrêt en garde et punition.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "dog_hl2.super",
+            "input": "236236H",
+            "name": "Retour à l’expéditeur",
+            "description": "Rattrape son objet puis projette dans une séquence confirmée.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "dog_hl2.ultimate",
+            "input": "236236S",
+            "name": "Force de récupération",
+            "description": "Suite de saisies mécaniques; caméra éloignée préserve sa taille.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "dog_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Soulever déposer",
+          "description": "Soulève puis lance; version allié sans écrasement."
+        },
+        "costumes": [
+          "Base Dog HL2",
+          "Patine adaptée uniquement"
+        ],
+        "intro": "Dog pose une balle hors du couloir puis attend.",
+        "rival": {
+          "id": "combine_elite_hl2",
+          "reason": "Ouvrir une voie pour Alyx sans lui attribuer de dialogue.",
+          "scene": "Dog montre une porte, puis le barrage."
+        },
+        "ending": "Il revient chercher sa balle, entend un signal familier et s’élance vers une lumière hors champ.",
+        "finisher": "Finition : démantèlement d’un adversaire robotique; pour humain : projection hors champ. Variante allié : transport à l’abri.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "dog_hl2.super",
+          "input": "236236H",
+          "name": "Retour à l’expéditeur",
+          "description": "Rattrape son objet puis projette dans une séquence confirmée.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "dog_hl2.ultimate",
+          "input": "236236S",
+          "name": "Force de récupération",
+          "description": "Suite de saisies mécaniques; caméra éloignée préserve sa taille.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "source_id": "steam_dog_hl2_07_e",
+          "steam_app": 220,
+          "screenshot_id": 7,
+          "role": "primary_hl2_appearance_and_pose_reference",
+          "reference_filename": "steam_220_07.jpg",
+          "sha256": "ebacc6c2da8256d0f7a348b59f3d43455275b698a248359e12971b466ac65767",
+          "width": 1600,
+          "height": 900,
+          "color_mode": "RGB",
+          "byte_size": 479577,
+          "visually_inspected": true,
+          "bitmap_modified_before_generation": false,
+          "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_412b0e9f8285d3695d0b39840da41c184dff591a.1920x1080.jpg?t=1745368545",
+          "page_url": "https://store.steampowered.com/app/220/HalfLife_2/",
+          "source_type": "primary_official_screenshot",
+          "title": "Valve / Steam — capture 220/07",
+          "source_game": "Half-Life 2",
+          "context_note": "La fiche app 220 comprend aussi les épisodes; le jeu/variante est identifié sur le contenu de cette capture, pas le seul appid."
+        },
+        "visual_reference_status": "official_bitmap_inspected_candidate_not_certified",
+        "generated_asset_ids": [
+          "dog_hl2_idle_e"
+        ]
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "hecu_hl1",
+      "name": "Soldat HECU",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "hecu_hl1",
+        "name": "Soldat HECU",
+        "source_game": "Half-Life",
+        "wave": 1,
+        "pilot": false,
+        "role": "Polyvalent militaire à portée moyenne",
+        "identity_lock": "Un modèle HECU HL1 déterminé; visage et équipement ne mélangent pas tous les soldats en une silhouette composite.",
+        "trait": {
+          "id": "hecu_hl1.trait",
+          "input": "5S",
+          "name": "Discipline de tir",
+          "description": "5S prépare une rafale plus compacte mais immobilise brièvement."
+        },
+        "specials": [
+          {
+            "id": "hecu_hl1.special_1",
+            "name": "Rafale militaire",
+            "input": "236L",
+            "description": "Projectile visible de fusil.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "hecu_hl1.special_2",
+            "name": "Grenade",
+            "input": "214M",
+            "description": "Arc déterministe, retard fixe et icône claire.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "hecu_hl1.special_3",
+            "name": "Crosse montante",
+            "input": "623H",
+            "description": "Anti-air faible portée.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "hecu_hl1.special_4",
+            "name": "Tir appuyé",
+            "input": "236H",
+            "description": "Rafale lente à engagement marqué.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "hecu_hl1.super",
+            "input": "236236H",
+            "name": "Secteur sécurisé",
+            "description": "Grenade puis rafale dans une cinématique déclenchée par hit confirmé.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "hecu_hl1.ultimate",
+            "input": "236236S",
+            "name": "Extraction hostile",
+            "description": "Un corridor militaire fictif encadre l’enchaînement; aucun renfort invincible en combat libre.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "hecu_hl1.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Prise de combat",
+          "description": "Saisie de bras puis balayage."
+        },
+        "costumes": [
+          "HECU HL1 modèle source choisi",
+          "Autres têtes uniformes uniquement après capture, hitboxes identiques"
+        ],
+        "intro": "Le soldat vérifie un ordre effacé sur sa radio.",
+        "rival": {
+          "id": "shephard_op4",
+          "reason": "Opposition d’ordres à Black Mesa, entièrement créée pour ce mode.",
+          "scene": "L’un exige le passage, l’autre montre les survivants derrière lui."
+        },
+        "ending": "Le soldat quitte le centre avec des témoins au lieu d’un rapport de mission. Le grade et l’identité restent non nommés.",
+        "finisher": "Finition : explosion masquée par un sas. Variante non létale : mise en détention.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "hecu_hl1.super",
+          "input": "236236H",
+          "name": "Secteur sécurisé",
+          "description": "Grenade puis rafale dans une cinématique déclenchée par hit confirmé.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "hecu_hl1.ultimate",
+          "input": "236236S",
+          "name": "Extraction hostile",
+          "description": "Un corridor militaire fictif encadre l’enchaînement; aucun renfort invincible en combat libre.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "source_url": "https://combineoverwiki.net/images/7/7c/Hgrunt_hl03.png",
+          "source_page": "https://combineoverwiki.net/wiki/List_of_Hazardous_Environment_Combat_Unit_models",
+          "reference_filename": "Hgrunt_hl03.png",
+          "source_game": "Half-Life",
+          "provenance": "original_game_imagery_hosted_on_community_wiki",
+          "hosting": "community_wiki_not_official_Valve_hosting",
+          "role": "Original game model render hosted on a community wiki",
+          "visually_inspected": true,
+          "checked_on": "2026-11-24",
+          "inspection_record": "docs/resonance/production/continuation_20261124_j/character_generation.json",
+          "review_record": "docs/resonance/production/continuation_20261124_j/character_reference_review.md",
+          "scope_note": "Variante originale Hgrunt_hl03 à cagoule et lunettes; la capture ne désigne pas les variantes béret ou masque à gaz.",
+          "certifies_generated_asset_one_to_one": false
+        },
+        "visual_reference_status": "community_bitmap_inspected_candidate_not_certified"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "black_ops_hl1",
+      "name": "Assassin Black Ops",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "black_ops_hl1",
+        "name": "Assassin Black Ops",
+        "source_game": "Half-Life",
+        "wave": 1,
+        "pilot": false,
+        "role": "Rushdown fragile et mobilité",
+        "identity_lock": "Assassin féminin du Half-Life original, silhouette noire et lunettes spécifiques; ne pas utiliser les assassins masculins Opposing Force par défaut.",
+        "trait": {
+          "id": "black_ops_hl1.trait",
+          "input": "5S",
+          "name": "Silence",
+          "description": "5S prépare une feinte d’atterrissage, toujours signalée par contour; aucune invisibilité totale compétitive."
+        },
+        "specials": [
+          {
+            "id": "black_ops_hl1.special_1",
+            "name": "Tir rapide",
+            "input": "236L",
+            "description": "Un projectile court puis récupération.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "black_ops_hl1.special_2",
+            "name": "Bond de recul",
+            "input": "214L",
+            "description": "Saut arrière scripté avec trajectoire vulnérable.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "black_ops_hl1.special_3",
+            "name": "Interception aérienne",
+            "input": "623H",
+            "description": "Coup montant étroit.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "black_ops_hl1.special_4",
+            "name": "Charge discrète",
+            "input": "214M",
+            "description": "Petit explosif visible, un seul actif.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "black_ops_hl1.super",
+            "input": "236236H",
+            "name": "Angle mort",
+            "description": "Détour latéral scénarisé après touche, sans croisement pendant le freeze.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "black_ops_hl1.ultimate",
+            "input": "236236S",
+            "name": "Effacement",
+            "description": "Séquence de bonds et tirs; l’objectif documentaire disparaît, pas la caméra compétitive.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "black_ops_hl1.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Clé acrobatique",
+          "description": "Rotation et projection sans allonger les membres."
+        },
+        "costumes": [
+          "Base Black Ops HL1",
+          "Dégâts textiles adaptés"
+        ],
+        "intro": "Une visée s’éteint; la combattante apparaît depuis l’ombre.",
+        "rival": {
+          "id": "shephard_op4",
+          "reason": "Le témoin refuse d’être effacé.",
+          "scene": "Aucun dialogue explicatif; l’ordre de nettoyage apparaît seulement sur le terminal."
+        },
+        "ending": "Elle remet un dossier vide à son contact et disparaît. Son allégeance finale reste volontairement indéterminée.",
+        "finisher": "Finition : disparition dans un conduit avec bruit hors champ; variante sobre : neutralisation et extraction.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "black_ops_hl1.super",
+          "input": "236236H",
+          "name": "Angle mort",
+          "description": "Détour latéral scénarisé après touche, sans croisement pendant le freeze.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "black_ops_hl1.ultimate",
+          "input": "236236S",
+          "name": "Effacement",
+          "description": "Séquence de bonds et tirs; l’objectif documentaire disparaît, pas la caméra compétitive.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "source_url": "https://combineoverwiki.net/images/5/58/Hl_assassin.png",
+          "source_page": "https://combineoverwiki.net/wiki/Black_Ops",
+          "reference_filename": "Hl_assassin.png",
+          "source_game": "Half-Life",
+          "provenance": "original_game_imagery_hosted_on_community_wiki",
+          "hosting": "community_wiki_not_official_Valve_hosting",
+          "role": "Original game model render hosted on a community wiki",
+          "visually_inspected": true,
+          "checked_on": "2026-11-24",
+          "inspection_record": "docs/resonance/production/continuation_20261124_j/character_generation.json",
+          "review_record": "docs/resonance/production/continuation_20261124_j/character_reference_review.md",
+          "scope_note": "Assassin féminin Half-Life original; tenue noire et lunettes rouges. Une seule vue ne certifie ni proportions de la pose adaptée ni animations.",
+          "certifies_generated_asset_one_to_one": false
+        },
+        "visual_reference_status": "community_bitmap_inspected_candidate_not_certified"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "alien_grunt_hl1",
+      "name": "Alien Grunt",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "alien_grunt_hl1",
+        "name": "Alien Grunt",
+        "source_game": "Half-Life",
+        "wave": 1,
+        "pilot": false,
+        "role": "Colosse de pression à projectiles biologiques",
+        "identity_lock": "Anatomie, armure et arme organique du modèle HL1, sans reskin d’un Vortigaunt. Taille conforme source après référence.",
+        "trait": {
+          "id": "alien_grunt_hl1.trait",
+          "input": "5S",
+          "name": "Carapace",
+          "description": "5S prépare un unique coup absorbé sur une attaque annoncée; pas de super-armure permanente."
+        },
+        "specials": [
+          {
+            "id": "alien_grunt_hl1.special_1",
+            "name": "Essaim",
+            "input": "236L",
+            "description": "Petit groupe de projectiles biologiques à suivi limité explicite.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "alien_grunt_hl1.special_2",
+            "name": "Percussion",
+            "input": "214M",
+            "description": "Charge d’épaule courte.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "alien_grunt_hl1.special_3",
+            "name": "Poing aérien",
+            "input": "623H",
+            "description": "Anti-air vertical lourd.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "alien_grunt_hl1.special_4",
+            "name": "Ruche concentrée",
+            "input": "236H",
+            "description": "Projectile plus gros, un actif et longue préparation.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "alien_grunt_hl1.super",
+            "input": "236236H",
+            "name": "Pression de ruche",
+            "description": "Série de coups puis volée biologique.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "alien_grunt_hl1.ultimate",
+            "input": "236236S",
+            "name": "Avant poste de Xen",
+            "description": "La cible est frappée devant une structure Xen cinématique, sans créer un personnage supplémentaire.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "alien_grunt_hl1.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Etau",
+          "description": "Saisie puis jet au sol."
+        },
+        "costumes": [
+          "Base Alien Grunt HL1",
+          "Variation de matière adaptée, sans changement anatomique"
+        ],
+        "intro": "Il descend d’une plateforme et inspecte les bords de l’arène.",
+        "rival": {
+          "id": "vortigaunt_hl2",
+          "reason": "Un ordre d’asservissement survit dans l’écho.",
+          "scene": "Le Vortigaunt ouvre les mains; le Grunt frappe son armure."
+        },
+        "ending": "La ruche cesse de recevoir des instructions. Le Grunt choisit une direction et disparaît dans une ouverture de Xen.",
+        "finisher": "Finition : essaim couvrant l’écran puis coupe; variante sobre : cible emportée hors zone.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "alien_grunt_hl1.super",
+          "input": "236236H",
+          "name": "Pression de ruche",
+          "description": "Série de coups puis volée biologique.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "alien_grunt_hl1.ultimate",
+          "input": "236236S",
+          "name": "Avant poste de Xen",
+          "description": "La cible est frappée devant une structure Xen cinématique, sans créer un personnage supplémentaire.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": []
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "zombie_hl2",
+      "name": "Zombie standard",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "zombie_hl2",
+        "name": "Zombie standard",
+        "source_game": "Half-Life 2",
+        "wave": 1,
+        "pilot": false,
+        "role": "Pression lente et allonge irrégulière",
+        "identity_lock": "Zombie classique HL2 avec headcrab correspondant; aucune fusion avec Fast ou Poison Zombie.",
+        "trait": {
+          "id": "zombie_hl2.trait",
+          "input": "5S",
+          "name": "Accrochage",
+          "description": "5S prend une posture de bras tendus, utile en whiff punish mais facile à projeter."
+        },
+        "specials": [
+          {
+            "id": "zombie_hl2.special_1",
+            "name": "Griffure longue",
+            "input": "236L",
+            "description": "Avance légère et coup horizontal.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "zombie_hl2.special_2",
+            "name": "Jet de débris",
+            "input": "214M",
+            "description": "Un objet fixe du kit poussé maladroitement.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "zombie_hl2.special_3",
+            "name": "Revers haut",
+            "input": "623H",
+            "description": "Anti-air lent et large.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "zombie_hl2.special_4",
+            "name": "Roue des bras",
+            "input": "236H",
+            "description": "Double frappe avec récupération très lisible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "zombie_hl2.super",
+            "input": "236236H",
+            "name": "Etreinte",
+            "description": "Saisie après touche puis rejet de la cible.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "zombie_hl2.ultimate",
+            "input": "236236S",
+            "name": "Couloir contaminé",
+            "description": "Une silhouette parasite recouvre brièvement l’image; pas de contrôle mental sur le joueur.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "zombie_hl2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Agrippement",
+          "description": "Tire puis repousse, sans insta-kill."
+        },
+        "costumes": [
+          "Zombie HL2 tenue modèle fixe",
+          "Autres modèles civils validés comme variantes visuelles seulement"
+        ],
+        "intro": "Un bruit attire le headcrab; le corps se relève.",
+        "rival": {
+          "id": "grigori_hl2",
+          "reason": "Obstacle de survie plutôt que rivalité consciente.",
+          "scene": "Grigori arme son fusil pendant que la créature traverse une flaque."
+        },
+        "ending": "L’image suit le headcrab qui quitte un couloir désert. Cette fin de créature reste un court tableau, sans lui inventer un monologue humain.",
+        "finisher": "Finition : attaque montrée en ombre et coupe; option sobre : fuite de la cible hors du cadre.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "zombie_hl2.super",
+          "input": "236236H",
+          "name": "Etreinte",
+          "description": "Saisie après touche puis rejet de la cible.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "zombie_hl2.ultimate",
+          "input": "236236S",
+          "name": "Couloir contaminé",
+          "description": "Une silhouette parasite recouvre brièvement l’image; pas de contrôle mental sur le joueur.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "production_review_20261125_k": {
+          "target_id": "zombie_hl2",
+          "outcome": "new_candidate_png",
+          "new_png_count": 1,
+          "new_asset_ids": [
+            "zombie_hl2_idle_k"
+          ],
+          "new_repository_paths": [
+            "assets/resonance/candidates/continuation_20261125_k/characters/zombie_hl2_idle_k.png"
+          ],
+          "refusal_asset_ids": [],
+          "tool_error_asset_ids": [],
+          "deferred": null,
+          "certified_one_to_one": false,
+          "completed_animation": false,
+          "runtime_added": false
+        },
+        "reference_capture": {
+          "batch_id": "continuation_20261125_k",
+          "checked_on": "2026-11-25",
+          "source_type": "externally_hosted_game_media_or_archival_reference",
+          "reference_images": [
+            {
+              "target_id": "zombie_hl2",
+              "reference_filename": "Zombie_HL2.jpg",
+              "source_url": "https://combineoverwiki.net/images/8/83/Zombie_HL2.jpg",
+              "source_page": "https://combineoverwiki.net/wiki/File:Zombie_HL2.jpg",
+              "context_page": "https://combineoverwiki.net/wiki/Classic_Zombie",
+              "caption": "Idle Zombie.",
+              "local_reference_path": "/workspace/scratch/d4619ad792f3/resonance-k-work/characters/references/Zombie_HL2.jpg",
+              "width": 240,
+              "height": 638,
+              "sha256": "ce4e2857ab58835379f21cd0b332e24e7fdde5b9b1709168136ac97787b8a6ff",
+              "visually_inspected": true,
+              "source_kind": "community_wiki_game_model_render",
+              "scope": "Exact released Half-Life 2 variant; source image inspected before generation."
+            }
+          ],
+          "scope": "Images inspectées avant génération; provenance et limites propres à chaque référence. Une adaptation candidate ne certifie pas la fidélité 1:1.",
+          "certified_one_to_one": false,
+          "local_player_capture_claimed": false
+        },
+        "visual_reference_status": "reference_images_inspected_candidate_unvalidated",
+        "generation_status": "candidate_pngs_present"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "gina_decay",
+      "name": "Gina Cross",
+      "png_count": 5,
+      "fighter_contract": {
+        "id": "gina_decay",
+        "name": "Gina Cross",
+        "source_game": "Half-Life Decay PlayStation 2",
+        "wave": 2,
+        "pilot": false,
+        "role": "Contrôle méthodique et préparation",
+        "identity_lock": "Identité Dr Gina Cross et combinaison source Decay; teinte, coupe et accessoires à verrouiller depuis le jeu PS2, pas depuis un fan remake.",
+        "trait": {
+          "id": "gina_decay.trait",
+          "input": "5S",
+          "name": "Procédure",
+          "description": "5S prépare un cycle de sécurité fictif qui renforce une prochaine frappe de distance; préparation interrompable."
+        },
+        "specials": [
+          {
+            "id": "gina_decay.special_1",
+            "name": "Tir de sécurité",
+            "input": "236L",
+            "description": "Projectile visible de pistolet.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "gina_decay.special_2",
+            "name": "Balise de mesure",
+            "input": "214M",
+            "description": "Marqueur scientifique fictif destructible, un actif.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "gina_decay.special_3",
+            "name": "Levier défensif",
+            "input": "623H",
+            "description": "Frappe montante au pied de biche.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "gina_decay.special_4",
+            "name": "Poussée de laboratoire",
+            "input": "236H",
+            "description": "Débris fixe poussé depuis une balise, pas de gravity gun.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "gina_decay.super",
+            "input": "236236H",
+            "name": "Protocole expérimental",
+            "description": "Suite de frappes et déclenchement de la balise.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "gina_decay.ultimate",
+            "input": "236236S",
+            "name": "Inversion de résonance",
+            "description": "Cinématique inspirée du contexte scientifique de Decay; pouvoir individuel inventé et borné au mode.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "gina_decay.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Sécurité des personnes",
+          "description": "Prise et renversement contrôlé."
+        },
+        "costumes": [
+          "Base Gina Decay à capturer",
+          "Version holographique uniquement effet visuel d’entraînement, pas costume de tournoi"
+        ],
+        "intro": "Elle examine la chambre puis ferme le registre de test.",
+        "rival": {
+          "id": "colette_decay",
+          "reason": "Duel d’essai amical pour synchroniser les instruments.",
+          "scene": "Les deux scientifiques comparent leurs relevés avant un exercice non létal."
+        },
+        "ending": "Gina ferme la dernière boucle de mesure et confirme par geste que Colette est sortie. Leur destin après cet écho n’est pas présenté comme celui du canon.",
+        "finisher": "Finition : confinement d’une créature; contre allié, extinction du matériel et assistance.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "gina_decay.super",
+          "input": "236236H",
+          "name": "Protocole expérimental",
+          "description": "Suite de frappes et déclenchement de la balise.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "gina_decay.ultimate",
+          "input": "236236S",
+          "name": "Inversion de résonance",
+          "description": "Cinématique inspirée du contexte scientifique de Decay; pouvoir individuel inventé et borné au mode.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "reference_filename": "gina_decay_ps2.png",
+          "sha256": "abab920286f4116f2893d0984811154e1b1569a4483d5cee60368ea5bc918a33",
+          "width": 1100,
+          "height": 1100,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/5/5f/Ps2_gina_decay.png",
+          "source_page": "https://combineoverwiki.net/wiki/File:Ps2_gina_decay.png",
+          "source_game": "Half-Life Decay PlayStation 2",
+          "provenance": "official retail game model capture hosted by secondary community wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        },
+        "presentation_production_20261127_o": {
+          "document": "docs/resonance/production/continuation_20261127_o/presentation_states.json",
+          "candidate_asset_ids": [
+            "gina_decay_selected_o",
+            "gina_decay_taunt_o",
+            "gina_decay_deselected_o_v2"
+          ],
+          "animation_clip_complete": false,
+          "runtime_enabled": false
+        }
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "colette_decay",
+      "name": "Colette Green",
+      "png_count": 5,
+      "fighter_contract": {
+        "id": "colette_decay",
+        "name": "Colette Green",
+        "source_game": "Half-Life Decay PlayStation 2",
+        "wave": 2,
+        "pilot": false,
+        "role": "Pièges d’ingénierie et adaptation",
+        "identity_lock": "Dr Colette Green; combinaison et visage Decay PS2 indépendants de ceux de Gina. Ne pas leur attribuer les biographies contradictoires de fichiers inutilisés.",
+        "trait": {
+          "id": "colette_decay.trait",
+          "input": "5S",
+          "name": "Diagnostic",
+          "description": "5S change la direction annoncée de sa prochaine impulsion de kit."
+        },
+        "specials": [
+          {
+            "id": "colette_decay.special_1",
+            "name": "Tir mesuré",
+            "input": "236L",
+            "description": "Projectile de pistolet lisible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "colette_decay.special_2",
+            "name": "Contact de relais",
+            "input": "214M",
+            "description": "Petit circuit au sol, un actif, adaptation de combat.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "colette_decay.special_3",
+            "name": "Arc de protection",
+            "input": "623H",
+            "description": "Frappe montante physique avec outil source choisi.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "colette_decay.special_4",
+            "name": "Décharge de banc",
+            "input": "236H",
+            "description": "Impulsion du relais fixe, ne jaillit pas de pouvoirs personnels.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "colette_decay.super",
+            "input": "236236H",
+            "name": "Circuit fermé",
+            "description": "Enchaîne un impact puis le relais.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "colette_decay.ultimate",
+            "input": "236236S",
+            "name": "Réamorçage",
+            "description": "Une installation de laboratoire cinématique se rallume et chasse la cible du champ.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "colette_decay.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Dégagement technique",
+          "description": "Balayage et recul protégé."
+        },
+        "costumes": [
+          "Base Colette Decay à capturer",
+          "Patine expérimentale adaptation"
+        ],
+        "intro": "Une alarme s’arrête quand elle retire un câble défectueux.",
+        "rival": {
+          "id": "gina_decay",
+          "reason": "Vérification croisée d’un protocole, jamais duel mortel entre partenaires.",
+          "scene": "« Même mesure, autre angle. » Dialogue original."
+        },
+        "ending": "Colette détruit la copie dangereuse du dispositif et conserve seulement les relevés nécessaires au retour.",
+        "finisher": "Finition : éjection hors de la chambre; contre allié, arrêt d’urgence et sortie assistée.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "colette_decay.super",
+          "input": "236236H",
+          "name": "Circuit fermé",
+          "description": "Enchaîne un impact puis le relais.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "colette_decay.ultimate",
+          "input": "236236S",
+          "name": "Réamorçage",
+          "description": "Une installation de laboratoire cinématique se rallume et chasse la cible du champ.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "presentation_production_20261127_o": {
+          "document": "docs/resonance/production/continuation_20261127_o/presentation_states.json",
+          "candidate_asset_ids": [
+            "colette_decay_guard_o",
+            "colette_decay_selected_o",
+            "colette_decay_deselected_o",
+            "colette_decay_taunt_o"
+          ],
+          "animation_clip_complete": false,
+          "runtime_enabled": false
+        },
+        "reference_capture": {
+          "sha256": "76d043ab9a2646fd19d6adab188827a110d80c666fee54fd30e11480df87e1a5",
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/1/18/Ps2_colette_decay.png",
+          "source_page": "https://combineoverwiki.net/wiki/File:Ps2_colette_decay.png",
+          "provenance": "retail_game_model_capture_on_secondary_community_host",
+          "role": "canonical_campaign_identity_reference",
+          "width": 1100,
+          "height": 1100
+        },
+        "reference_status": "campaign_model_bitmap_inspected_candidate_comparison_pending"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "gordon_hl1",
+      "name": "Gordon Freeman Mark IV",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "gordon_hl1",
+        "name": "Gordon Freeman Mark IV",
+        "source_game": "Half-Life",
+        "wave": 2,
+        "pilot": false,
+        "role": "Polyvalent à arsenal expérimental",
+        "identity_lock": "HEV Mark IV HL1; modèle standard ou HD choisi et documenté. Pas de gravity gun.",
+        "trait": {
+          "id": "gordon_hl1.trait",
+          "input": "5S",
+          "name": "Sélecteur de laboratoire",
+          "description": "5S bascule un profil de charge pour l’arme expérimentale; aucune nouvelle arme hors HL1."
+        },
+        "specials": [
+          {
+            "id": "gordon_hl1.special_1",
+            "name": "Tir de pistolet",
+            "input": "236L",
+            "description": "Projectile visible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "gordon_hl1.special_2",
+            "name": "Charge Tau",
+            "input": "214M",
+            "description": "Prépare une décharge, annulation précoce seulement.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "gordon_hl1.special_3",
+            "name": "Pied de biche montant",
+            "input": "623H",
+            "description": "Anti-air court.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "gordon_hl1.special_4",
+            "name": "Impulsion Gauss",
+            "input": "236H",
+            "description": "Décharge chargée traversant le couloir sans suivi.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "gordon_hl1.super",
+            "input": "236236H",
+            "name": "Expérience dirigée",
+            "description": "Impact de pied de biche suivi de décharge.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "gordon_hl1.ultimate",
+            "input": "236236S",
+            "name": "Chambre Lambda",
+            "description": "Utilisation cinématique de l’arsenal HL1; téléporteur décoratif, pas pouvoir de Gordon.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "gordon_hl1.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Renversement HEV",
+          "description": "Saisie et projection."
+        },
+        "costumes": [
+          "Mark IV HL1",
+          "HL Source et HD ne sont pas fusionnés dans un même modèle"
+        ],
+        "intro": "Il ajuste son gant devant un moniteur de laboratoire.",
+        "rival": {
+          "id": "alien_grunt_hl1",
+          "reason": "Franchir un verrou de Xen.",
+          "scene": "Le Grunt barre la porte; Gordon avance son pied de biche."
+        },
+        "ending": "Le couloir s’ouvre sur une station inconnue. Il hésite, puis continue sans une parole.",
+        "finisher": "Finition : rayon expérimental stylisé; variante non létale : désarmement par débris.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "gordon_hl1.super",
+          "input": "236236H",
+          "name": "Expérience dirigée",
+          "description": "Impact de pied de biche suivi de décharge.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "gordon_hl1.ultimate",
+          "input": "236236S",
+          "name": "Chambre Lambda",
+          "description": "Utilisation cinématique de l’arsenal HL1; téléporteur décoratif, pas pouvoir de Gordon.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "source_url": "https://combineoverwiki.net/images/b/b2/Player_hl01.png",
+          "source_page": "https://combineoverwiki.net/wiki/Gordon_Freeman",
+          "reference_filename": "Player_hl01.png",
+          "source_game": "Half-Life",
+          "provenance": "original_game_imagery_hosted_on_community_wiki",
+          "hosting": "community_wiki_not_official_Valve_hosting",
+          "role": "Original game model render hosted on a community wiki",
+          "visually_inspected": true,
+          "checked_on": "2026-11-24",
+          "inspection_record": "docs/resonance/production/continuation_20261124_j/character_generation.json",
+          "review_record": "docs/resonance/production/continuation_20261124_j/character_reference_review.md",
+          "scope_note": "Modèle original LD player_hl01 sans lunettes visibles, HEV Mark IV. Ne certifie ni pose adaptée ni visage, dos ou animations.",
+          "certifies_generated_asset_one_to_one": false
+        },
+        "visual_reference_status": "community_bitmap_inspected_candidate_not_certified"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "barney_blueshift",
+      "name": "Barney Calhoun Blue Shift",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "barney_blueshift",
+        "name": "Barney Calhoun Blue Shift",
+        "source_game": "Half-Life Blue Shift",
+        "wave": 2,
+        "pilot": false,
+        "role": "Défenseur précis et économie de gestes",
+        "identity_lock": "Uniforme et casque de sécurité Blue Shift; choix standard ou HD explicite. Séparé du Barney HL2.",
+        "trait": {
+          "id": "barney_blueshift.trait",
+          "input": "5S",
+          "name": "Vigilance",
+          "description": "5S prend une posture de lecture sans auto-parade; modifie la prochaine feinte de recul."
+        },
+        "specials": [
+          {
+            "id": "barney_blueshift.special_1",
+            "name": "Pistolet de service",
+            "input": "236L",
+            "description": "Projectile visible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "barney_blueshift.special_2",
+            "name": "Barrage",
+            "input": "214M",
+            "description": "Coup de blocage physique qui ne bat pas projection.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "barney_blueshift.special_3",
+            "name": "Crosse de garde",
+            "input": "623H",
+            "description": "Anti-air court.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "barney_blueshift.special_4",
+            "name": "Tir d’arrêt",
+            "input": "236H",
+            "description": "Tir lent à recul marqué.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "barney_blueshift.super",
+            "input": "236236H",
+            "name": "Ronde interrompue",
+            "description": "Contre puis deux frappes physiques.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "barney_blueshift.ultimate",
+            "input": "236236S",
+            "name": "Passage sûr",
+            "description": "Cinématique d’évacuation par ascenseur, bornée au résultat du hit.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "barney_blueshift.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Immobilisation",
+          "description": "Clé de sécurité et poussée."
+        },
+        "costumes": [
+          "Uniforme Blue Shift standard",
+          "Pack HD séparé à vérifier"
+        ],
+        "intro": "Il essaye un badge; la porte refuse et il sort son arme.",
+        "rival": {
+          "id": "hecu_hl1",
+          "reason": "Faire passer des scientifiques.",
+          "scene": "Barney montre le couloir civil; le soldat barre l’accès."
+        },
+        "ending": "Le train quitte la zone. Barney s’assied quelques secondes avant de retourner vérifier les autres wagons.",
+        "finisher": "Finition : sas de sécurité; variante allié : maîtrise puis remise debout.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "barney_blueshift.super",
+          "input": "236236H",
+          "name": "Ronde interrompue",
+          "description": "Contre puis deux frappes physiques.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "barney_blueshift.ultimate",
+          "input": "236236S",
+          "name": "Passage sûr",
+          "description": "Cinématique d’évacuation par ascenseur, bornée au résultat du hit.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "source_url": "https://combineoverwiki.net/images/6/6c/Barney.png",
+          "source_page": "https://combineoverwiki.net/wiki/List_of_Black_Mesa_Security_Force_models",
+          "reference_filename": "Barney.png",
+          "source_game": "Half-Life Blue Shift",
+          "provenance": "original_game_imagery_hosted_on_community_wiki",
+          "hosting": "community_wiki_not_official_Valve_hosting",
+          "role": "Original game model render hosted on a community wiki",
+          "visually_inspected": true,
+          "checked_on": "2026-11-24",
+          "inspection_record": "docs/resonance/production/continuation_20261124_j/character_generation.json",
+          "review_record": "docs/resonance/production/continuation_20261124_j/character_reference_review.md",
+          "scope_note": "Modèle standard LD du garde de sécurité utilisé dans Blue Shift, partagé avec Half-Life; pas le modèle HD ni Barney HL2.",
+          "certifies_generated_asset_one_to_one": false
+        },
+        "visual_reference_status": "community_bitmap_inspected_candidate_not_certified"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "alyx_hla",
+      "name": "Alyx Vance période Alyx",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "alyx_hla",
+        "name": "Alyx Vance période Alyx",
+        "source_game": "Half-Life Alyx",
+        "wave": 2,
+        "pilot": false,
+        "role": "Manipulation d’objets et mobilité courte",
+        "identity_lock": "Visage, gants gravitationnels et tenue de Half-Life Alyx; arme VR et mult outil de cette époque. Slot distinct HL2.",
+        "trait": {
+          "id": "alyx_hla.trait",
+          "input": "5S",
+          "name": "Russells",
+          "description": "5S attire un unique objet léger du kit; ne possède pas la force du gravity gun sur les corps."
+        },
+        "specials": [
+          {
+            "id": "alyx_hla.special_1",
+            "name": "Tir chargé",
+            "input": "236L",
+            "description": "Projectile de pistolet visible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "alyx_hla.special_2",
+            "name": "Rappel de pièce",
+            "input": "214M",
+            "description": "Retour d’un débris fixe vers sa main.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "alyx_hla.special_3",
+            "name": "Interception de proximité",
+            "input": "623H",
+            "description": "Coup d’arme montant.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "alyx_hla.special_4",
+            "name": "Jet en ricochet",
+            "input": "236H",
+            "description": "Lance l’objet léger avec un rebond déterministe.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "alyx_hla.super",
+            "input": "236236H",
+            "name": "Deux mains libres",
+            "description": "Manipulation de débris puis tir confirmé.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "alyx_hla.ultimate",
+            "input": "236236S",
+            "name": "Détour par la quarantaine",
+            "description": "Cinématique de contournement d’un barrage, sans reproduire une révélation finale du jeu.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "alyx_hla.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Déviation",
+          "description": "Prise du poignet, rotation et fuite courte."
+        },
+        "costumes": [
+          "Tenue HLA modèle source",
+          "Gants et upgrades uniquement s’ils restent cohérents avec la version choisie"
+        ],
+        "intro": "Elle rattrape un petit objet en l’air puis regarde le passage.",
+        "rival": {
+          "id": "combine_ordinal_hla",
+          "reason": "Libérer un accès de la zone occupée.",
+          "scene": "Alyx observe les signaux de commandement avant de rompre le couvert."
+        },
+        "ending": "Elle transmet un message bref puis ferme le relais pour protéger une cache. Aucun dévoilement imposé de la fin de HLA.",
+        "finisher": "Finition : piège de quarantaine hors champ; variante allié : immobilisation par objet léger et sortie.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "alyx_hla.super",
+          "input": "236236H",
+          "name": "Deux mains libres",
+          "description": "Manipulation de débris puis tir confirmé.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "alyx_hla.ultimate",
+          "input": "236236S",
+          "name": "Détour par la quarantaine",
+          "description": "Cinématique de contournement d’un barrage, sans reproduire une révélation finale du jeu.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "production_review_20261125_k": {
+          "target_id": "alyx_hla",
+          "outcome": "new_candidate_png",
+          "new_png_count": 1,
+          "new_asset_ids": [
+            "alyx_hla_idle_k"
+          ],
+          "new_repository_paths": [
+            "assets/resonance/candidates/continuation_20261125_k/characters/alyx_hla_idle_k.png"
+          ],
+          "refusal_asset_ids": [],
+          "tool_error_asset_ids": [],
+          "deferred": null,
+          "certified_one_to_one": false,
+          "completed_animation": false,
+          "runtime_added": false
+        },
+        "reference_capture": {
+          "batch_id": "continuation_20261125_k",
+          "checked_on": "2026-11-25",
+          "source_type": "externally_hosted_game_media_or_archival_reference",
+          "reference_images": [
+            {
+              "target_id": "alyx_hla",
+              "reference_filename": "HLA_Alyx.png",
+              "source_url": "https://combineoverwiki.net/images/8/83/HLA_Alyx.png",
+              "source_page": "https://combineoverwiki.net/wiki/File:HLA_Alyx.png",
+              "context_page": "https://combineoverwiki.net/wiki/Alyx_Vance",
+              "caption": "Half-Life: Alyx  model.",
+              "local_reference_path": "/workspace/scratch/d4619ad792f3/resonance-k-work/characters/references/HLA_Alyx.png",
+              "width": 920,
+              "height": 920,
+              "sha256": "0a83cfd68adf0e6ccfcc95b75e90cc3559e34bac0b69f85dcdf187f2120a6075",
+              "visually_inspected": true,
+              "source_kind": "community_wiki_game_model_or_trailer_capture",
+              "scope": "HLA cinematic full body, no Russells present in this model render."
+            },
+            {
+              "target_id": "alyx_hla",
+              "reference_filename": "GRAVITY_GLOVES_4K.png",
+              "source_url": "https://combineoverwiki.net/images/5/5b/GRAVITY_GLOVES_4K.png",
+              "source_page": "https://combineoverwiki.net/wiki/Gravity_Gloves_(Half-Life:_Alyx)",
+              "context_page": "https://combineoverwiki.net/wiki/Gravity_Gloves_(Half-Life:_Alyx)",
+              "caption": "Official game screenshot hosted by community wiki",
+              "local_reference_path": "/workspace/scratch/d4619ad792f3/resonance-k-work/characters/references/GRAVITY_GLOVES_4K.png",
+              "width": 3840,
+              "height": 2160,
+              "sha256": "7a34b5090f6b177d8e9041f3e3ad9c82216f30d85b58adf5e61a313b7f8e7875",
+              "visually_inspected": true,
+              "source_kind": "official_game_screenshot_hosted_by_community_wiki",
+              "scope": "Separate HLA Gravity Gloves reference, no whole body captured."
+            },
+            {
+              "target_id": "alyx_hla",
+              "reference_filename": "Gravity_Gloves_trailer_1.jpg",
+              "source_url": "https://combineoverwiki.net/images/d/d9/Gravity_Gloves_trailer_1.jpg",
+              "source_page": "https://combineoverwiki.net/wiki/Gravity_Gloves_(Half-Life:_Alyx)",
+              "context_page": "https://combineoverwiki.net/wiki/Gravity_Gloves_(Half-Life:_Alyx)",
+              "caption": "Official game screenshot hosted by community wiki",
+              "local_reference_path": "/workspace/scratch/d4619ad792f3/resonance-k-work/characters/references/Gravity_Gloves_trailer_1.jpg",
+              "width": 1920,
+              "height": 1080,
+              "sha256": "ff083392976cd006f292b18388f5c112f0f52188b525d24de647259f3117d1ee",
+              "visually_inspected": true,
+              "source_kind": "community_wiki_game_model_or_trailer_capture",
+              "scope": "Separate HLA Gravity Gloves reference, no whole body captured."
+            }
+          ],
+          "scope": "Images inspectées avant génération; provenance et limites propres à chaque référence. Une adaptation candidate ne certifie pas la fidélité 1:1.",
+          "certified_one_to_one": false,
+          "local_player_capture_claimed": false
+        },
+        "visual_reference_status": "reference_images_inspected_candidate_unvalidated",
+        "generation_status": "candidate_pngs_present"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "combine_grunt_hla",
+      "name": "Combine Grunt",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "combine_grunt_hla",
+        "name": "Combine Grunt",
+        "source_game": "Half-Life Alyx",
+        "wave": 2,
+        "pilot": false,
+        "role": "Pression de base et déplacement",
+        "identity_lock": "Modèle Grunt HLA uniquement; silhouette, sac et arme capturés depuis source.",
+        "trait": {
+          "id": "combine_grunt_hla.trait",
+          "input": "5S",
+          "name": "Appui",
+          "description": "5S prépare un pas de tir court."
+        },
+        "specials": [
+          {
+            "id": "combine_grunt_hla.special_1",
+            "name": "Rafale de patrouille",
+            "input": "236L",
+            "description": "Projectiles visibles.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_grunt_hla.special_2",
+            "name": "Grenade de secteur",
+            "input": "214M",
+            "description": "Arc borné.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_grunt_hla.special_3",
+            "name": "Crosse verticale",
+            "input": "623H",
+            "description": "Anti-air court.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_grunt_hla.special_4",
+            "name": "Avancée armée",
+            "input": "236H",
+            "description": "Déplacement engagé plus tir retardé.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "combine_grunt_hla.super",
+            "input": "236236H",
+            "name": "Contrôle de rue",
+            "description": "Salve confirmée puis recul.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "combine_grunt_hla.ultimate",
+            "input": "236236S",
+            "name": "Bouclage",
+            "description": "Portes et barrières enferment la scène cinématique.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "combine_grunt_hla.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Arrestation",
+          "description": "Saisie et projection."
+        },
+        "costumes": [
+          "Base Grunt HLA",
+          "Usure cosmétique adaptée"
+        ],
+        "intro": "Un signal lui fait quitter son poste.",
+        "rival": {
+          "id": "alyx_hla",
+          "reason": "Une interception dans la quarantaine.",
+          "scene": "Il bloque un escalier et lève son arme."
+        },
+        "ending": "L’unité reprend sa route; l’écran d’ordres se vide au prochain carrefour.",
+        "finisher": "Finition : confinement; variante sobre : mise en détention.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "combine_grunt_hla.super",
+          "input": "236236H",
+          "name": "Contrôle de rue",
+          "description": "Salve confirmée puis recul.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "combine_grunt_hla.ultimate",
+          "input": "236236S",
+          "name": "Bouclage",
+          "description": "Portes et barrières enferment la scène cinématique.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": []
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "combine_ordinal_hla",
+      "name": "Combine Ordinal",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "combine_ordinal_hla",
+        "name": "Combine Ordinal",
+        "source_game": "Half-Life Alyx",
+        "wave": 2,
+        "pilot": false,
+        "role": "Commandement traduit en marquage",
+        "identity_lock": "Modèle Ordinal HLA; aucun pouvoir de commandement télépathique inventé comme canon.",
+        "trait": {
+          "id": "combine_ordinal_hla.trait",
+          "input": "5S",
+          "name": "Ordre local",
+          "description": "5S marque un secteur qui modifie seulement son prochain tir; pas de soldats invoqués."
+        },
+        "specials": [
+          {
+            "id": "combine_ordinal_hla.special_1",
+            "name": "Salve de contrôle",
+            "input": "236L",
+            "description": "Projectiles visibles.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_ordinal_hla.special_2",
+            "name": "Balise de priorité",
+            "input": "214M",
+            "description": "Marqueur destructible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_ordinal_hla.special_3",
+            "name": "Interception de crosse",
+            "input": "623H",
+            "description": "Anti-air.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_ordinal_hla.special_4",
+            "name": "Tir convergent",
+            "input": "236H",
+            "description": "Tir à angle fixé par balise, annoncé avant émission.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "combine_ordinal_hla.super",
+            "input": "236236H",
+            "name": "Priorité confirmée",
+            "description": "Combinaison de marquage et tir.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "combine_ordinal_hla.ultimate",
+            "input": "236236S",
+            "name": "Zone isolée",
+            "description": "Séquence de verrouillage du relais; renforts purement visuels.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "combine_ordinal_hla.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Mise à terre",
+          "description": "Projection standard."
+        },
+        "costumes": [
+          "Base Ordinal HLA",
+          "Usure adaptée"
+        ],
+        "intro": "Il compare deux signaux contradictoires.",
+        "rival": {
+          "id": "alyx_hla",
+          "reason": "Elle efface ses routes de commandement.",
+          "scene": "L’Ordinal détruit lui-même la balise compromise."
+        },
+        "ending": "La dernière transmission n’a plus de destinataire. Il continue pourtant le balayage.",
+        "finisher": "Finition : barrage de confinement; variante sobre : capture.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "combine_ordinal_hla.super",
+          "input": "236236H",
+          "name": "Priorité confirmée",
+          "description": "Combinaison de marquage et tir.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "combine_ordinal_hla.ultimate",
+          "input": "236236S",
+          "name": "Zone isolée",
+          "description": "Séquence de verrouillage du relais; renforts purement visuels.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "production_review_20261125_k": {
+          "target_id": "combine_ordinal_hla",
+          "outcome": "new_candidate_png",
+          "new_png_count": 1,
+          "new_asset_ids": [
+            "combine_ordinal_hla_idle_k"
+          ],
+          "new_repository_paths": [
+            "assets/resonance/candidates/continuation_20261125_k/characters/combine_ordinal_hla_idle_k.png"
+          ],
+          "refusal_asset_ids": [],
+          "tool_error_asset_ids": [],
+          "deferred": null,
+          "certified_one_to_one": false,
+          "completed_animation": false,
+          "runtime_added": false
+        },
+        "reference_capture": {
+          "batch_id": "continuation_20261125_k",
+          "checked_on": "2026-11-25",
+          "source_type": "externally_hosted_game_media_or_archival_reference",
+          "reference_images": [
+            {
+              "target_id": "combine_ordinal_hla",
+              "reference_filename": "CombineOrdinal.png",
+              "source_url": "https://combineoverwiki.net/images/4/4a/CombineOrdinal.png",
+              "source_page": "https://combineoverwiki.net/wiki/File:CombineOrdinal.png",
+              "context_page": "https://combineoverwiki.net/wiki/Combine_Ordinal",
+              "caption": "",
+              "local_reference_path": "/workspace/scratch/d4619ad792f3/resonance-k-work/characters/references/CombineOrdinal.png",
+              "width": 604,
+              "height": 1099,
+              "sha256": "f02025e783a8d335afe00e969fe9a7f3fa5c8f70f059aa3463a456e25d8886b8",
+              "visually_inspected": true,
+              "source_kind": "community_wiki_game_model_or_trailer_capture",
+              "scope": "Exact retail game model."
+            }
+          ],
+          "scope": "Images inspectées avant génération; provenance et limites propres à chaque référence. Une adaptation candidate ne certifie pas la fidélité 1:1.",
+          "certified_one_to_one": false,
+          "local_player_capture_claimed": false
+        },
+        "visual_reference_status": "reference_images_inspected_candidate_unvalidated",
+        "generation_status": "candidate_pngs_present"
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "combine_charger_hla",
+      "name": "Combine Charger",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "combine_charger_hla",
+        "name": "Combine Charger",
+        "source_game": "Half-Life Alyx",
+        "wave": 2,
+        "pilot": false,
+        "role": "Briseur de garde à très courte portée",
+        "identity_lock": "Charger HLA et équipement source exact; distinction visuelle stricte avec Suppressor.",
+        "trait": {
+          "id": "combine_charger_hla.trait",
+          "input": "5S",
+          "name": "Préparation de charge",
+          "description": "5S prépare un engagement frontal télégraphié, jamais armure permanente."
+        },
+        "specials": [
+          {
+            "id": "combine_charger_hla.special_1",
+            "name": "Décharge courte",
+            "input": "236L",
+            "description": "Projectile court et large.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_charger_hla.special_2",
+            "name": "Accrochage lourd",
+            "input": "214M",
+            "description": "Command grab évitable par saut.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_charger_hla.special_3",
+            "name": "Revers blindé",
+            "input": "623H",
+            "description": "Anti-air très court.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_charger_hla.special_4",
+            "name": "Percée",
+            "input": "236H",
+            "description": "Charge physique longue et punissable.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "combine_charger_hla.super",
+            "input": "236236H",
+            "name": "Brèche",
+            "description": "Charge confirmée puis impact.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "combine_charger_hla.ultimate",
+            "input": "236236S",
+            "name": "Porte enfoncée",
+            "description": "Séquence où la cible traverse une porte de service; retour au terrain canonique du match.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "combine_charger_hla.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Prise blindée",
+          "description": "Soulève et rejette."
+        },
+        "costumes": [
+          "Base Charger HLA",
+          "Dommages adaptés"
+        ],
+        "intro": "La porte plie avant son arrivée.",
+        "rival": {
+          "id": "dog_hl2",
+          "reason": "Collision de deux forces dans une simulation de franchissement.",
+          "scene": "Le robot barre la porte; le Charger abaisse son centre de gravité."
+        },
+        "ending": "Il franchit tous les obstacles jusqu’à un couloir sans issue. La mission est terminée, le passage ne mène nulle part.",
+        "finisher": "Finition : impact en silhouette; variante sobre : immobilisation au sol.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "combine_charger_hla.super",
+          "input": "236236H",
+          "name": "Brèche",
+          "description": "Charge confirmée puis impact.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "combine_charger_hla.ultimate",
+          "input": "236236S",
+          "name": "Porte enfoncée",
+          "description": "Séquence où la cible traverse une porte de service; retour au terrain canonique du match.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": []
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "combine_suppressor_hla",
+      "name": "Combine Suppressor",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "combine_suppressor_hla",
+        "name": "Combine Suppressor",
+        "source_game": "Half-Life Alyx",
+        "wave": 2,
+        "pilot": false,
+        "role": "Zoning lourd à engagements lisibles",
+        "identity_lock": "Suppressor HLA et arme volumineuse; aucun mélange avec Elite HL2.",
+        "trait": {
+          "id": "combine_suppressor_hla.trait",
+          "input": "5S",
+          "name": "Mise en batterie",
+          "description": "5S prépare un tir prolongé; déplacement réduit seulement pendant la posture."
+        },
+        "specials": [
+          {
+            "id": "combine_suppressor_hla.special_1",
+            "name": "Salve courte",
+            "input": "236L",
+            "description": "Projectiles visibles.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_suppressor_hla.special_2",
+            "name": "Pivot de batterie",
+            "input": "214M",
+            "description": "Change l’angle prévu sans tracking automatique.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_suppressor_hla.special_3",
+            "name": "Crosse lourde",
+            "input": "623H",
+            "description": "Anti-air lent.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "combine_suppressor_hla.special_4",
+            "name": "Suppression",
+            "input": "236H",
+            "description": "Rafale prolongée avec trous déterministes et grande récupération.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "combine_suppressor_hla.super",
+            "input": "236236H",
+            "name": "Couloir saturé",
+            "description": "Rafale confirmée, scaling appliqué à tous les impacts.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "combine_suppressor_hla.ultimate",
+            "input": "236236S",
+            "name": "Mur d’impulsions",
+            "description": "Grand faisceau cinématique après hit; n’existe pas en neutral.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "combine_suppressor_hla.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Dégagement blindé",
+          "description": "Poussée et coup de crosse."
+        },
+        "costumes": [
+          "Base Suppressor HLA",
+          "Patine adaptée"
+        ],
+        "intro": "L’arme se déploie avant que l’unité lève la tête.",
+        "rival": {
+          "id": "gordon_hl2",
+          "reason": "Test de franchissement d’un barrage.",
+          "scene": "Un débris roulé par Gordon interrompt l’alignement de tir."
+        },
+        "ending": "Il maintient son secteur alors que le bâtiment de l’écho s’efface autour de lui.",
+        "finisher": "Finition : lumière et coupe hors champ; variante sobre : capture derrière un champ.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "combine_suppressor_hla.super",
+          "input": "236236H",
+          "name": "Couloir saturé",
+          "description": "Rafale confirmée, scaling appliqué à tous les impacts.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "combine_suppressor_hla.ultimate",
+          "input": "236236S",
+          "name": "Mur d’impulsions",
+          "description": "Grand faisceau cinématique après hit; n’existe pas en neutral.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": []
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "hunter_ep2",
+      "name": "Hunter",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "hunter_ep2",
+        "name": "Hunter",
+        "source_game": "Half-Life 2 Episode Two",
+        "wave": 2,
+        "pilot": false,
+        "role": "Mobile à trois appuis et pointes",
+        "identity_lock": "Hunter de petite classe synth face au Strider géant; trois pattes et proportions à conserver. Validation spécifique hurtboxes nécessaire avant classé.",
+        "trait": {
+          "id": "hunter_ep2.trait",
+          "input": "5S",
+          "name": "Visée de flechettes",
+          "description": "5S affiche un angle fixe avant son prochain tir."
+        },
+        "specials": [
+          {
+            "id": "hunter_ep2.special_1",
+            "name": "Flechette",
+            "input": "236L",
+            "description": "Projectile visible avec délai de réaction.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "hunter_ep2.special_2",
+            "name": "Bond latéral",
+            "input": "214M",
+            "description": "Arc bas vulnérable.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "hunter_ep2.special_3",
+            "name": "Coup de patte",
+            "input": "623H",
+            "description": "Anti-air oblique.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "hunter_ep2.special_4",
+            "name": "Ruée",
+            "input": "236H",
+            "description": "Charge courte; pas de traversée gratuite.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "hunter_ep2.super",
+            "input": "236236H",
+            "name": "Salve croisée",
+            "description": "Tirs convergents après impact initial.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "hunter_ep2.ultimate",
+            "input": "236236S",
+            "name": "Poursuite dans les bois",
+            "description": "Cinématique de chasse à travers un décor forestier.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "hunter_ep2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Percussion",
+          "description": "Renversement avec appuis mécaniques, sans mains inventées."
+        },
+        "costumes": [
+          "Modèle Hunter Episode Two",
+          "Dégâts adaptés"
+        ],
+        "intro": "Il contourne un tronc avant de pivoter vers le duel.",
+        "rival": {
+          "id": "alyx_hl2",
+          "reason": "Poursuite hostile dans un écho de forêt.",
+          "scene": "Alyx repère son reflet avant son arrivée."
+        },
+        "ending": "Le Hunter retourne à une balise muette et attend la reprise d’un réseau disparu.",
+        "finisher": "Finition : charge hors champ; variante sobre : expulsion de l’arène.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "hunter_ep2.super",
+          "input": "236236H",
+          "name": "Salve croisée",
+          "description": "Tirs convergents après impact initial.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "hunter_ep2.ultimate",
+          "input": "236236S",
+          "name": "Poursuite dans les bois",
+          "description": "Cinématique de chasse à travers un décor forestier.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "source_id": "steam_hunter_ep2_09_e",
+          "steam_app": 220,
+          "screenshot_id": 9,
+          "role": "whole_body_anatomy_reference",
+          "reference_filename": "steam_220_09.jpg",
+          "sha256": "91ccecc3c41cbf60a0d762549da72546bcbb81b6d4735785da355a1e0ba8ff3d",
+          "width": 1440,
+          "height": 900,
+          "color_mode": "RGB",
+          "byte_size": 555455,
+          "visually_inspected": true,
+          "bitmap_modified_before_generation": false,
+          "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_ed5532325f508728f8481f0109d662352a519e0a.1920x1080.jpg?t=1745368545",
+          "page_url": "https://store.steampowered.com/app/220/HalfLife_2/",
+          "source_type": "primary_official_screenshot",
+          "title": "Valve / Steam — capture 220/09",
+          "source_game": "Half-Life 2: Episode Two",
+          "context_note": "La fiche app 220 comprend aussi les épisodes; le jeu/variante est identifié sur le contenu de cette capture, pas le seul appid."
+        },
+        "visual_reference_status": "official_bitmap_inspected_candidate_not_certified",
+        "generated_asset_ids": [
+          "hunter_ep2_idle_e"
+        ]
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "antlion_worker_ep2",
+      "name": "Fourmilion ouvrier",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "antlion_worker_ep2",
+        "name": "Fourmilion ouvrier",
+        "source_game": "Half-Life 2 Episode Two",
+        "wave": 2,
+        "pilot": false,
+        "role": "Acide en arcs et déplacements bas",
+        "identity_lock": "Version ouvrière Episode Two, distincte du fourmilion standard; taille réelle jamais artificiellement humaine.",
+        "trait": {
+          "id": "antlion_worker_ep2.trait",
+          "input": "5S",
+          "name": "Réserve acide",
+          "description": "5S prépare une poche personnelle bornée; ressource propre, pas soin."
+        },
+        "specials": [
+          {
+            "id": "antlion_worker_ep2.special_1",
+            "name": "Crachat acide",
+            "input": "236L",
+            "description": "Arc visible faible portée.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "antlion_worker_ep2.special_2",
+            "name": "Bond de galerie",
+            "input": "214M",
+            "description": "Saut bas à trajectoire fixe.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "antlion_worker_ep2.special_3",
+            "name": "Patte haute",
+            "input": "623H",
+            "description": "Anti-air très court.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "antlion_worker_ep2.special_4",
+            "name": "Poche éclatée",
+            "input": "236H",
+            "description": "Projectile lourd consommant la réserve, une flaque bornée et lisible.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "antlion_worker_ep2.super",
+            "input": "236236H",
+            "name": "Défense de galerie",
+            "description": "Deux crachats après contact.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "antlion_worker_ep2.ultimate",
+            "input": "236236S",
+            "name": "Chambre de ruche",
+            "description": "Séquence dans une cavité, sans invoquer une reine inventée.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "antlion_worker_ep2.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Poussée de carapace",
+          "description": "Percussion et retournement."
+        },
+        "costumes": [
+          "Base ouvrier Episode Two",
+          "Variations source à vérifier, aucune reine inventée"
+        ],
+        "intro": "Il suit une vibration dans le sol.",
+        "rival": {
+          "id": "vortigaunt_hl2",
+          "reason": "Défense du territoire, non haine personnelle.",
+          "scene": "Le Vortigaunt recule d’un pas puis prépare un arc."
+        },
+        "ending": "L’ouvrier rejoint une galerie éclairée de larves. Le récit reste animal, sans narration humaine de victoire.",
+        "finisher": "Finition : nuage acide stylisé; variante sobre : retraite forcée par jets au sol.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "antlion_worker_ep2.super",
+          "input": "236236H",
+          "name": "Défense de galerie",
+          "description": "Deux crachats après contact.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "antlion_worker_ep2.ultimate",
+          "input": "236236S",
+          "name": "Chambre de ruche",
+          "description": "Séquence dans une cavité, sans invoquer une reine inventée.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "source_id": "steam_antlion_worker_ep2_15_e",
+          "steam_app": 220,
+          "screenshot_id": 15,
+          "role": "whole_creature_appearance_reference",
+          "reference_filename": "steam_220_15.jpg",
+          "sha256": "629fba4527309d238ce5eb996fef63d67f42c86af45e18cd449a21888370fff7",
+          "width": 1620,
+          "height": 1080,
+          "color_mode": "RGB",
+          "byte_size": 358700,
+          "visually_inspected": true,
+          "bitmap_modified_before_generation": false,
+          "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_b3de6987b384b2db61b5dcad2dd6460fd2969612.1920x1080.jpg?t=1745368545",
+          "page_url": "https://store.steampowered.com/app/220/HalfLife_2/",
+          "source_type": "primary_official_screenshot",
+          "title": "Valve / Steam — capture 220/15",
+          "source_game": "Half-Life 2: Episode Two",
+          "context_note": "La fiche app 220 comprend aussi les épisodes; le jeu/variante est identifié sur le contenu de cette capture, pas le seul appid."
+        },
+        "visual_reference_status": "official_bitmap_inspected_candidate_not_certified",
+        "generated_asset_ids": [
+          "antlion_worker_ep2_idle_e"
+        ]
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "pit_drone_op4",
+      "name": "Pit Drone",
+      "png_count": 1,
+      "fighter_contract": {
+        "id": "pit_drone_op4",
+        "name": "Pit Drone",
+        "source_game": "Half-Life Opposing Force",
+        "wave": 2,
+        "pilot": false,
+        "role": "Rushdown à pointes limitées",
+        "identity_lock": "Pit Drone Race X, modèle Opposing Force; pas d’assimilation à une espèce de Xen sans qualification.",
+        "trait": {
+          "id": "pit_drone_op4.trait",
+          "input": "5S",
+          "name": "Réserve de pointes",
+          "description": "5S prépare la récupération de pointes du kit, sans régénération invisible."
+        },
+        "specials": [
+          {
+            "id": "pit_drone_op4.special_1",
+            "name": "Pointe",
+            "input": "236L",
+            "description": "Projectile visible consommant une réserve personnelle.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "pit_drone_op4.special_2",
+            "name": "Pas chasseur",
+            "input": "214M",
+            "description": "Déplacement court qui perd face aux attaques basses.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "pit_drone_op4.special_3",
+            "name": "Griffe ascendante",
+            "input": "623H",
+            "description": "Anti-air étroit.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          },
+          {
+            "id": "pit_drone_op4.special_4",
+            "name": "Assaut croisé",
+            "input": "236H",
+            "description": "Double frappe au sol, punissable en garde.",
+            "resonance_cost": 0,
+            "ex_cost": null,
+            "status": "design_only",
+            "ex_available": false
+          }
+        ],
+        "supers": [
+          {
+            "id": "pit_drone_op4.super",
+            "input": "236236H",
+            "name": "Charge prédatrice",
+            "description": "Course puis série de griffures.",
+            "resonance_cost": 100
+          },
+          {
+            "id": "pit_drone_op4.ultimate",
+            "input": "236236S",
+            "name": "Brèche Race X",
+            "description": "Séquence à travers une ouverture de combat fictive, sans déclaration sur les origines de Race X.",
+            "resonance_cost": 300
+          }
+        ],
+        "throw": {
+          "id": "pit_drone_op4.throw",
+          "input": "L+M / 4+L+M",
+          "name": "Crochet",
+          "description": "Agrippe par griffes puis rejette."
+        },
+        "costumes": [
+          "Base Opposing Force",
+          "Usure adaptée"
+        ],
+        "intro": "Il renifle un sol étranger et déploie ses pointes.",
+        "rival": {
+          "id": "shephard_op4",
+          "reason": "Opposition de survie issue de la rencontre de leurs factions.",
+          "scene": "Adrian repère une pointe plantée dans sa route."
+        },
+        "ending": "Le Drone suit une ouverture qui se referme derrière lui; aucune origine cosmique n’est révélée.",
+        "finisher": "Finition : assaut en ombre; variante sobre : poursuite hors du champ.",
+        "status": "specified_not_implemented",
+        "canon_status": "Character and source appearance are references; moves, encounters, endings and finishers are original noncanonical adaptations. Visual fidelity remains to be checked against captured source models.",
+        "super": {
+          "id": "pit_drone_op4.super",
+          "input": "236236H",
+          "name": "Charge prédatrice",
+          "description": "Course puis série de griffures.",
+          "resonance_cost": 100
+        },
+        "ultimate": {
+          "id": "pit_drone_op4.ultimate",
+          "input": "236236S",
+          "name": "Brèche Race X",
+          "description": "Séquence à travers une ouverture de combat fictive, sans déclaration sur les origines de Race X.",
+          "resonance_cost": 300
+        },
+        "ex_policy": "EX non encore spécifiés pour ce personnage; ex_available=false. Aucun EX implicite et aucun coût appliqué tant que sa variante n’est pas conçue et validée.",
+        "ex_variants": [],
+        "reference_capture": {
+          "reference_filename": "pit_drone_op4_retail.jpg",
+          "sha256": "066f3251725f8ab34d3de5bdc6f87dd7d13ff8f2a356c5986787030b0e2f3095",
+          "width": 431,
+          "height": 673,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/3/3c/Pit_Drone_model.jpg",
+          "source_page": "https://combineoverwiki.net/wiki/File:Pit_Drone_model.jpg",
+          "source_game": "Half-Life Opposing Force",
+          "provenance": "official retail game model capture hosted by secondary community wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        }
+      },
+      "reserve_contract": null,
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "civil_protection_hl2",
+      "name": "Civil Protection",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "civil_protection_hl2",
+        "name": "Civil Protection",
+        "role": "Contrôle court",
+        "ideas": [
+          "Matraque à engagement court",
+          "Sifflet comme feinte lisible"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life 2",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS01",
+            "CB07"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        }
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "overwatch_soldier_hl2",
+      "name": "Overwatch Soldier",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "overwatch_soldier_hl2",
+        "name": "Overwatch Soldier",
+        "role": "Polyvalent",
+        "ideas": [
+          "Rafale visible",
+          "Grenade à rebond borné"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life 2",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS02",
+            "CB07"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "reference_capture": {
+          "page_url": "https://www.half-life.com/en/halflife2/20th",
+          "source_url": "https://cdn.fastly.steamstatic.com/half-life.com/images/halflife220/combine.webm",
+          "source_type": "official_valve_video_frame",
+          "video_filename": "combine.webm",
+          "video_sha256": "95e2616345c2e2dddac3b279607277b85e16ab24135076893b6e03b07bab9619",
+          "video_byte_size": 1466552,
+          "timecode_seconds": 4,
+          "sha256": "6075de00e7e4ffa6e371a6b9ddec9b9d567be0c4620c116ca7a6364a1615b050",
+          "width": 351,
+          "height": 810,
+          "color_mode": "RGBA",
+          "byte_size": 331027,
+          "visually_inspected": true,
+          "extraction": "ffmpeg -c:v libvpx -ss TIME -i VIDEO -frames:v 1 FRAME.png; no crop, resize, color correction or alpha repaint",
+          "provenance": "Vidéo intégrée à la page officielle Valve du 20e anniversaire; modèle retail visible. Référence du Zombine rattachée à Episode One, inclus dans cette collection.",
+          "reference_filename": "combine_t04000_alpha.png",
+          "source_id": "valve_overwatch_soldier_hl2_model_video_d",
+          "title": "Valve — overwatch_soldier_hl2, vidéo de modèle",
+          "role": "visual_identity_reference"
+        },
+        "visual_reference_status": "official_bitmap_inspected_candidate_not_certified",
+        "generated_asset_ids": [
+          "overwatch_soldier_hl2_idle_left_d"
+        ]
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "fast_zombie_hl2",
+      "name": "Fast Zombie",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "fast_zombie_hl2",
+        "name": "Fast Zombie",
+        "role": "Rushdown aérien",
+        "ideas": [
+          "Bond de toit à trajectoire fixe",
+          "Griffure plongeante punissable"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life 2",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS03",
+            "CB07"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "production_review_20261125_k": {
+          "target_id": "fast_zombie_hl2",
+          "outcome": "new_candidate_png",
+          "new_png_count": 1,
+          "new_asset_ids": [
+            "fast_zombie_hl2_idle_k"
+          ],
+          "new_repository_paths": [
+            "assets/resonance/candidates/continuation_20261125_k/characters/fast_zombie_hl2_idle_k.png"
+          ],
+          "refusal_asset_ids": [],
+          "tool_error_asset_ids": [],
+          "deferred": null,
+          "certified_one_to_one": false,
+          "completed_animation": false,
+          "runtime_added": false
+        },
+        "reference_capture": {
+          "batch_id": "continuation_20261125_k",
+          "checked_on": "2026-11-25",
+          "source_type": "externally_hosted_game_media_or_archival_reference",
+          "reference_images": [
+            {
+              "target_id": "fast_zombie_hl2",
+              "reference_filename": "Fast_zombie.jpg",
+              "source_url": "https://combineoverwiki.net/images/0/00/Fast_zombie.jpg",
+              "source_page": "https://combineoverwiki.net/wiki/File:Fast_zombie.jpg",
+              "context_page": "https://combineoverwiki.net/wiki/Fast_Zombie",
+              "caption": "Fast Zombie.",
+              "local_reference_path": "/workspace/scratch/d4619ad792f3/resonance-k-work/characters/references/Fast_zombie.jpg",
+              "width": 377,
+              "height": 617,
+              "sha256": "939018bc6b1dda7f5e7ac0b37f8ff244e5d68486c96cf3421065b435ea616b37",
+              "visually_inspected": true,
+              "source_kind": "community_wiki_game_model_render",
+              "scope": "Exact released Half-Life 2 variant; source image inspected before generation."
+            }
+          ],
+          "scope": "Images inspectées avant génération; provenance et limites propres à chaque référence. Une adaptation candidate ne certifie pas la fidélité 1:1.",
+          "certified_one_to_one": false,
+          "local_player_capture_claimed": false
+        },
+        "visual_reference_status": "reference_images_inspected_candidate_unvalidated",
+        "generation_status": "candidate_pngs_present"
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "poison_zombie_hl2",
+      "name": "Poison Zombie",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "poison_zombie_hl2",
+        "name": "Poison Zombie",
+        "role": "Marche lente et espace",
+        "ideas": [
+          "Lancer limité de headcrab",
+          "Nuage de menace sans poison létal instantané"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life 2",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS04",
+            "CB07"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "production_review_20261125_k": {
+          "target_id": "poison_zombie_hl2",
+          "outcome": "new_candidate_png",
+          "new_png_count": 1,
+          "new_asset_ids": [
+            "poison_zombie_hl2_idle_k"
+          ],
+          "new_repository_paths": [
+            "assets/resonance/candidates/continuation_20261125_k/characters/poison_zombie_hl2_idle_k.png"
+          ],
+          "refusal_asset_ids": [],
+          "tool_error_asset_ids": [],
+          "deferred": null,
+          "certified_one_to_one": false,
+          "completed_animation": false,
+          "runtime_added": false
+        },
+        "reference_capture": {
+          "batch_id": "continuation_20261125_k",
+          "checked_on": "2026-11-25",
+          "source_type": "externally_hosted_game_media_or_archival_reference",
+          "reference_images": [
+            {
+              "target_id": "poison_zombie_hl2",
+              "reference_filename": "Poison_zombie.jpg",
+              "source_url": "https://combineoverwiki.net/images/0/06/Poison_zombie.jpg",
+              "source_page": "https://combineoverwiki.net/wiki/File:Poison_zombie.jpg",
+              "context_page": "https://combineoverwiki.net/wiki/Poison_Zombie",
+              "caption": "Poison Zombie.",
+              "local_reference_path": "/workspace/scratch/d4619ad792f3/resonance-k-work/characters/references/Poison_zombie.jpg",
+              "width": 445,
+              "height": 601,
+              "sha256": "0f0034827c5aabface80bfe81bca2dc36ddb0105a19ca18c091ca6984ed76533",
+              "visually_inspected": true,
+              "source_kind": "community_wiki_game_model_render",
+              "scope": "Exact released Half-Life 2 variant; source image inspected before generation."
+            }
+          ],
+          "scope": "Images inspectées avant génération; provenance et limites propres à chaque référence. Une adaptation candidate ne certifie pas la fidélité 1:1.",
+          "certified_one_to_one": false,
+          "local_player_capture_claimed": false
+        },
+        "visual_reference_status": "reference_images_inspected_candidate_unvalidated",
+        "generation_status": "candidate_pngs_present"
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "zombine_ep1",
+      "name": "Zombine",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "zombine_ep1",
+        "name": "Zombine",
+        "role": "Risque de proximité",
+        "ideas": [
+          "Course courte télégraphiée",
+          "Grenade récupérable par règle déterministe"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life 2: Episode One",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS05",
+            "RS11",
+            "CB08"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "reference_capture": {
+          "page_url": "https://www.half-life.com/en/halflife2/20th",
+          "source_url": "https://cdn.fastly.steamstatic.com/half-life.com/images/halflife220/zombine.webm",
+          "source_type": "official_valve_video_frame",
+          "video_filename": "zombine.webm",
+          "video_sha256": "39cc362ca343bd4bb26dd892b52574c8861fc4228960c6b056890c1264f241f0",
+          "video_byte_size": 405576,
+          "timecode_seconds": 0.5,
+          "sha256": "3acfb822c27f601d1efb1f22f8b87c9ffb3a33fa7b1b640094c92f372cf8c261",
+          "width": 595,
+          "height": 800,
+          "color_mode": "RGBA",
+          "byte_size": 403474,
+          "visually_inspected": true,
+          "extraction": "ffmpeg -c:v libvpx -ss TIME -i VIDEO -frames:v 1 FRAME.png; no crop, resize, color correction or alpha repaint",
+          "provenance": "Vidéo intégrée à la page officielle Valve du 20e anniversaire; modèle retail visible. Référence du Zombine rattachée à Episode One, inclus dans cette collection.",
+          "reference_filename": "zombine_t00500_alpha.png",
+          "source_id": "valve_zombine_ep1_model_video_d",
+          "title": "Valve — zombine_ep1, vidéo de modèle",
+          "role": "visual_identity_reference"
+        },
+        "visual_reference_status": "official_bitmap_inspected_candidate_not_certified",
+        "generated_asset_ids": [
+          "zombine_ep1_idle_d"
+        ]
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "bullsquid_hl1",
+      "name": "Bullsquid",
+      "png_count": 2,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "bullsquid_hl1",
+        "name": "Bullsquid",
+        "role": "Zoning bas",
+        "ideas": [
+          "Crachat en arc",
+          "Balayage de queue"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS07"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "reference_capture": {
+          "reference_filename": "bullsquid_hl1.png",
+          "sha256": "f30a69d01b9bad0617ebb2193d0d82a8bc210d9ca8787381c2a4be1418fe827a",
+          "width": 900,
+          "height": 470,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/8/85/Bullsquid_hl.png",
+          "source_page": "https://combineoverwiki.net/wiki/File:Bullsquid_hl.png",
+          "source_game": "Half-Life",
+          "provenance": "official_game_model_capture_hosted_on_secondary_wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        }
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "houndeye_hl1",
+      "name": "Houndeye",
+      "png_count": 2,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "houndeye_hl1",
+        "name": "Houndeye",
+        "role": "Zone sonore",
+        "ideas": [
+          "Onde circulaire avec délai",
+          "Bond défensif court"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS08"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "reference_capture": {
+          "reference_filename": "houndeye_hl1.png",
+          "sha256": "80da516d9761ccfb6f5ce30af92e4d4b2b35248a77d945e6e3af952d8f3c1328",
+          "width": 1100,
+          "height": 1100,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/c/c5/Houndeye_hl1.png",
+          "source_page": "https://combineoverwiki.net/wiki/File:Houndeye_hl1.png",
+          "source_game": "Half-Life",
+          "provenance": "official_game_model_capture_hosted_on_secondary_wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        }
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "shock_trooper_op4",
+      "name": "Shock Trooper",
+      "png_count": 2,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "shock_trooper_op4",
+        "name": "Shock Trooper",
+        "role": "Pression organique",
+        "ideas": [
+          "Projectile électrique",
+          "Attaque à plusieurs bras fidèle à l’anatomie"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life: Opposing Force",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS12",
+            "RS14"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "reference_capture": {
+          "reference_filename": "shock_trooper_op4_retail.png",
+          "sha256": "289351a05b17d22570811ee1fe985c53e1fab03f9ab3a7643d8ddbd5aaff084a",
+          "width": 320,
+          "height": 520,
+          "visually_inspected": true,
+          "source_url": "https://combineoverwiki.net/images/9/9b/Shock_trooper.png",
+          "source_page": "https://combineoverwiki.net/wiki/File:Shock_trooper.png",
+          "source_game": "Half-Life: Opposing Force",
+          "provenance": "official retail game model capture hosted by secondary community wiki",
+          "role": "visual_identity_reference",
+          "context_note": "Capture effectivement consultée pour le lot F. Ne valide ni tous les côtés ni les états animés, et ne certifie pas1:1 les fichiers générés."
+        }
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "alien_controller_hl1",
+      "name": "Alien Controller",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "alien_controller_hl1",
+        "name": "Alien Controller",
+        "role": "Vol borné",
+        "ideas": [
+          "Orbes lentes",
+          "Station aérienne limitée par réserve"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS09"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        }
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "headcrab_hl1",
+      "name": "Headcrab",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "headcrab_hl1",
+        "name": "Headcrab",
+        "role": "Très petit gabarit",
+        "ideas": [
+          "Saut annoncé",
+          "Accrochage court sans contrôle du joueur"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS10"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        }
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "gonome_op4",
+      "name": "Gonome",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "gonome_op4",
+        "name": "Gonome",
+        "role": "Lutteur organique",
+        "ideas": [
+          "Projection courte",
+          "Projectile organique à faible fréquence"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life: Opposing Force",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS13",
+            "RS14"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        }
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "antlion_hl2",
+      "name": "Fourmilion standard",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": {
+        "id": "antlion_hl2",
+        "name": "Fourmilion standard",
+        "role": "Mobilité au sol",
+        "ideas": [
+          "Bond oblique",
+          "Percussion de carapace"
+        ],
+        "status": "reserve_not_in_24",
+        "competitive_gate": "Anatomie, échelle et interactions à valider; aucun slot déjà livré.",
+        "source_game": "Half-Life 2",
+        "source_game_provenance": {
+          "document": "docs/resonance/data/combine_encounter_design_20261120.json",
+          "source_ids": [
+            "RS06",
+            "CB07"
+          ],
+          "scope": "Identification du jeu source uniquement; aucune validation visuelle ou activation runtime."
+        },
+        "reference_capture": {
+          "page_url": "https://www.half-life.com/en/halflife2/20th",
+          "source_url": "https://cdn.fastly.steamstatic.com/half-life.com/images/halflife220/antlion.webm",
+          "source_type": "official_valve_video_frame",
+          "video_filename": "antlion.webm",
+          "video_sha256": "f53bfed2282eac5aa6d11f97f9a11fd93dc415a3fe0aac3a19d79aea2af60cbd",
+          "video_byte_size": 3071402,
+          "timecode_seconds": 4,
+          "sha256": "a0f7714d0167020b550a1a63b0ccfd0cb3eee774aadc6423a27e7302a5d9b947",
+          "width": 810,
+          "height": 800,
+          "color_mode": "RGBA",
+          "byte_size": 559529,
+          "visually_inspected": true,
+          "extraction": "ffmpeg -c:v libvpx -ss TIME -i VIDEO -frames:v 1 FRAME.png; no crop, resize, color correction or alpha repaint",
+          "provenance": "Vidéo intégrée à la page officielle Valve du 20e anniversaire; modèle retail visible. Référence du Zombine rattachée à Episode One, inclus dans cette collection.",
+          "reference_filename": "antlion_t04000_alpha.png",
+          "source_id": "valve_antlion_hl2_model_video_d",
+          "title": "Valve — antlion_hl2, vidéo de modèle",
+          "role": "visual_identity_reference"
+        },
+        "visual_reference_status": "official_bitmap_inspected_candidate_not_certified",
+        "generated_asset_ids": [
+          "antlion_hl2_idle_d"
+        ]
+      },
+      "extension_contract": null,
+      "certified": false
+    },
+    {
+      "id": "kleiner_hl2",
+      "name": "Isaac Kleiner",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle retail HL2; lunettes et blouse. Exclure le modèle Source 2 coupé de Half-Life: Alyx.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "kleiner",
+          "kleiner_model"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "eli_hl2",
+      "name": "Eli Vance",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Apparence HL2; prothèse sous le genou GAUCHE. Ne pas inverser le sprite pour simuler une seconde orientation validée.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "eli"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "mossman_hl2",
+      "name": "Judith Mossman",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle retail de Black Mesa East, distinct du modèle préliminaire Elena et de la tenue des transmissions arctiques.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "mossman"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "breen_hl2",
+      "name": "Wallace Breen",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle retail de Breen; aucune fusion avec le Consul abandonné. Gestes de discours, aucun arsenal militaire personnel inventé.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "breen"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "gman_hl2",
+      "name": "G-Man",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Costume, mallette et visage du modèle HL2. Yeux avec reflet discret; pas de lueur verte ajoutée.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "gman",
+          "hl220"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "odessa_hl2",
+      "name": "Odessa Cubbage",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Moustache et tenue de New Little Odessa; ne pas reprendre la combinaison orange d’Odell.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "odessa"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "lamarr_hl2",
+      "name": "Lamarr",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Crabe de tête apprivoisé de Kleiner, débecqué. Les animations de morsure parasitaire ne sont pas son comportement de base.",
+        "proposed_role": "noncombat_companion",
+        "source_ids": [
+          "lamarr"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "magnusson_ep2",
+      "name": "Arne Magnusson",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Scientifique de White Forest; silhouette et tenue propres. Appareil Magnusson en accessoire séparé.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "magnusson"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "uriah_ep2",
+      "name": "Uriah",
+      "png_count": 2,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Vortigaunt avec blouse, badge et stylo; préserver le troisième bras et la morphologie, sans remplacer par Kleiner.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "uriah"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "griggs_ep2",
+      "name": "Griggs",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Référence male_06 de type medic de Victory Mine; image individuelle et identité distincte de Sheckley.",
+        "proposed_role": "assist_candidate",
+        "source_ids": [
+          "griggs_sheckley"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "sheckley_ep2",
+      "name": "Sheckley",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Référence male_08 rebelle de Victory Mine; image individuelle et identité distincte de Griggs.",
+        "proposed_role": "assist_candidate",
+        "source_ids": [
+          "griggs_sheckley"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "fisherman_lostcoast",
+      "name": "Le Pêcheur",
+      "png_count": 0,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Apparence propre à la démo officielle Lost Coast; ne pas inventer une identité de campagne HL2.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "fisherman",
+          "hl220"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "russell_hla",
+      "name": "Russell",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Tenue et modèle final HLA; le drone de Russell est un autre sujet, pas une partie de sa silhouette.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "russell",
+          "alyx"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "larry_hla",
+      "name": "Larry",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Survivant de la distillerie dans HLA; gestes d’aide et de discrétion. Pas de transformation en Jeff.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "larry",
+          "alyx_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "gary_hla",
+      "name": "Gary",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Vortigaunt rencontré dans la zone de quarantaine; référence HLA distincte du Vortigaunt générique HL2 et de Grady.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "alyx_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "rosenberg_blueshift",
+      "name": "Rosenberg",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle propre Blue Shift; ne pas substituer Kleiner. Variante Decay à cataloguer ensuite avec sa propre capture.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "rosenberg",
+          "bs_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "simmons_blueshift",
+      "name": "Simmons",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Scientifique de l’équipe du téléporteur; modèle de Blue Shift vérifié individuellement, pas portrait générique arbitraire.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "simmons",
+          "bs_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "walter_bennet_blueshift",
+      "name": "Walter Bennet",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Scientifique nommé de Blue Shift. Ne pas identifier automatiquement tous les scientifiques à lunettes comme Walter.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "walter",
+          "bs_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "richard_keller_decay",
+      "name": "Richard Keller",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle PS2 de Keller avec son fauteuil; dimensions du fauteuil conservées dans un futur sprite entier.",
+        "proposed_role": "npc_and_assist_candidate",
+        "source_ids": [
+          "decay"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "otis_op4",
+      "name": "Otis Laurey",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Garde Otis du jeu source; silhouette distincte de Barney, sans emprunter le modèle d’un mod.",
+        "proposed_role": "assist_candidate",
+        "source_ids": [
+          "op4"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "hecu_medic_op4",
+      "name": "Infirmier HECU",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Spécialité Medic du jeu original; équipement de soin et tête du modèle retenu à capturer.",
+        "proposed_role": "assist_candidate",
+        "source_ids": [
+          "hecu_models"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "hecu_engineer_op4",
+      "name": "Ingénieur HECU",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Équipement d’ingénieur du jeu; chalumeau lié à l’ouverture des passages, pas lance-flammes ajouté.",
+        "proposed_role": "assist_candidate",
+        "source_ids": [
+          "hecu_models"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "black_ops_male_op4",
+      "name": "Black Ops masculin",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Uniforme masculin Opposing Force distinct de l’assassin féminin HL1 déjà catalogué.",
+        "proposed_role": "fighter_candidate",
+        "source_ids": [
+          "op4"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "shock_roach_op4",
+      "name": "Shock Roach",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Arme vivante Race X; représentation isolée, jamais confondue avec le Shock Trooper qui la porte.",
+        "proposed_role": "creature_or_weapon_prop",
+        "source_ids": [
+          "shock_roach"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "voltigore_op4",
+      "name": "Voltigore",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Anatomie adulte de Race X à relever; conserver l’échelle relative, sans étirer un Pit Drone.",
+        "proposed_role": "large_enemy_candidate",
+        "source_ids": [
+          "voltigore"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "baby_voltigore_op4",
+      "name": "Baby Voltigore",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle juvénile source à capturer; ne pas considérer une simple réduction du PNG adulte comme un modèle validé.",
+        "proposed_role": "small_enemy_candidate",
+        "source_ids": [
+          "voltigore"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "barnacle_hl1",
+      "name": "Barnacle",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Version HL1 attachée au plafond; langue et corps séparables à l’animation, aucun déplacement humanoïde.",
+        "proposed_role": "environment_enemy",
+        "source_ids": [
+          "barnacle"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "ichthyosaur_hl1",
+      "name": "Ichthyosaur",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Version HL1; production de profil aquatique et gabarit complet, pas un combattant terrestre standard.",
+        "proposed_role": "aquatic_enemy_candidate",
+        "source_ids": [
+          "ichthyosaur"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "snark_hl1",
+      "name": "Snark",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle HL1 séparé de l’animal HLA; conserver l’échelle petite, ne pas le compter comme boss géant.",
+        "proposed_role": "small_creature",
+        "source_ids": [
+          "snark"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "scientist_slick_hl1",
+      "name": "Scientifique HL1 — Slick",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Corps scientifique original et tête HEAD_SLICK. Nom technique de variante, pas biographie individuelle.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "scientist_sdk"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "stalker_hl2",
+      "name": "Stalker",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Modèle retail HL2; ne pas reprendre Stalker E3 2002 ou une reconstruction de mod.",
+        "proposed_role": "enemy_candidate",
+        "source_ids": [
+          "combine"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "manhack_hl2",
+      "name": "Manhack",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Drone à lames du jeu final; silhouette mécanique complète et lames lisibles.",
+        "proposed_role": "small_machine_enemy",
+        "source_ids": [
+          "combine"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "city_scanner_hl2",
+      "name": "City Scanner",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Scanner urbain de reconnaissance; caméra et corps du modèle retail, distinct du Shield Scanner.",
+        "proposed_role": "small_machine_enemy",
+        "source_ids": [
+          "combine"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "shield_scanner_hl2",
+      "name": "Shield Scanner",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Seconde famille de Scanner; prise de référence séparée et aucun simple recoloriage du City Scanner.",
+        "proposed_role": "small_machine_enemy",
+        "source_ids": [
+          "combine"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "rollermine_hl2",
+      "name": "Rollermine",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "États fermé/déployé et taille réelle du modèle; un état par image.",
+        "proposed_role": "small_machine_enemy",
+        "source_ids": [
+          "combine"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "chell_portal1",
+      "name": "Chell",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Tenue et appareil de Portal 1; ne pas mélanger supports de jambe et bottes de Portal 2.",
+        "proposed_role": "fighter_candidate",
+        "source_ids": [
+          "portal_story",
+          "portal_chars",
+          "portal1_chell_model_c"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "atlas_portal2",
+      "name": "ATLAS",
+      "png_count": 0,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Robot compact à œil bleu; proportions et appareil propres au coop. Un seul robot par fichier.",
+        "proposed_role": "fighter_candidate",
+        "source_ids": [
+          "coop",
+          "portal2_atlas_model_c"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "pbody_portal2",
+      "name": "P-body",
+      "png_count": 0,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Robot élancé à œil orange; silhouette distincte d’ATLAS. Un seul robot par fichier.",
+        "proposed_role": "fighter_candidate",
+        "source_ids": [
+          "coop",
+          "portal2_pbody_model_c"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "wheatley_core_portal2",
+      "name": "Wheatley — noyau mobile",
+      "png_count": 0,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Noyau autonome, distinct de Wheatley installé dans le corps central déjà catalogué comme boss.",
+        "proposed_role": "story_npc_and_assist",
+        "source_ids": [
+          "cores",
+          "portal2_story",
+          "portal2_wheatley_capture_c"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "doug_rattmann_labrat",
+      "name": "Doug Rattmann",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Référence dessinée du comic officiel; toute traduction en sprite de profil est une adaptation à valider.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "labrat"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "grady_deskjob",
+      "name": "Grady",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Noyau avec bras et support de Desk Job; continuité alternative distincte. Ne pas fusionner avec Gary de HLA.",
+        "proposed_role": "story_npc",
+        "source_ids": [
+          "grady",
+          "deskjob",
+          "deskjob_grady_capture01_c"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "frankenturret_portal2",
+      "name": "Frankenturret",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Créature mécanique fabriquée par Wheatley; cubes et tourelles du modèle source, sans articulation humanoïde inventée.",
+        "proposed_role": "machine_enemy_candidate",
+        "source_ids": [
+          "portal_chars",
+          "portal2_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "reviver_hla",
+      "name": "Reviver / Lightning Dog",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Créature électrique source HLA; état autonome distinct du cadavre réanimé.",
+        "proposed_role": "enemy_candidate",
+        "source_ids": [
+          "reviver"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "armored_headcrab_hla",
+      "name": "Crabe de tête cuirassé",
+      "png_count": 0,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Carapace source HLA; différencier carapace entière et état retourné au stade animation.",
+        "proposed_role": "enemy_candidate",
+        "source_ids": [
+          "armored_headcrab"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "space_core_portal2",
+      "name": "Space Core",
+      "png_count": 0,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Noyau corrompu de Portal 2; iris et capot de sa référence, image isolée sans autres noyaux.",
+        "proposed_role": "story_npc_and_objective",
+        "source_ids": [
+          "cores"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "adventure_core_portal2",
+      "name": "Adventure Core / Rick",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Noyau corrompu de Portal 2; identité visuelle propre, ne pas recolorier simplement Wheatley.",
+        "proposed_role": "story_npc_and_objective",
+        "source_ids": [
+          "cores"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "fact_core_portal2",
+      "name": "Fact Core",
+      "png_count": 0,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Noyau corrompu de Portal 2; œil et motifs exacts à relever avant génération.",
+        "proposed_role": "story_npc_and_objective",
+        "source_ids": [
+          "cores"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "bendy_peti",
+      "name": "Bendy — sujet de tests PeTI",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Figure de test du multivers PeTI; respecter son aspect schématique officiel. Pas de corps humain réaliste ajouté.",
+        "proposed_role": "test_subject_candidate",
+        "source_ids": [
+          "peti",
+          "peti_story"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "sentry_turret_portal2",
+      "name": "Tourelle sentinelle Aperture — Portal 2",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Capturer la tourelle sentinelle standard dans Portal 2, avec une seule pose cohérente et la coque du modèle retail. Ne pas mélanger version Portal 1, Rocket Turret, Frankenturret, Animal King ou Prima Donna. Un sujet par fichier, mécanisme ouvert ou fermé explicitement fixé par la capture.",
+        "proposed_role": "stationary_machine_enemy_candidate",
+        "source_ids": [
+          "portal2_turrets_official",
+          "portal2_turrets_video",
+          "portal2_turrets"
+        ]
+      },
+      "certified": false
+    },
+    {
+      "id": "defective_turret_portal2",
+      "name": "Tourelle défectueuse — campagne Portal 2",
+      "png_count": 1,
+      "fighter_contract": null,
+      "reserve_contract": null,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Fixer un modèle défectueux précis de la campagne, par exemple celui manipulé dans sp_a2_bts4. Reproduire ses pièces manquantes telles qu’elles apparaissent dans la capture ; ne pas fusionner plusieurs assemblages. Cette cible vise la tourelle de campagne sans munitions, distincte des modèles à aspect dénudé fonctionnels de la coopération et de l’Oracle Turret.",
+        "proposed_role": "noncombatant_machine_and_assist_candidate",
+        "source_ids": [
+          "portal2_defective",
+          "portal2_turrets",
+          "portal2_turret_control"
+        ]
+      },
+      "certified": false
+    }
+  ]
+}

@@ -1,0 +1,890 @@
+{
+  "scope": "90 targets without historical PNG",
+  "counts": {
+    "review_previous_attempt_and_reference": 13,
+    "prepare_first_reference": 77
+  },
+  "records": [
+    {
+      "id": "wheatley_portal2",
+      "name": "Wheatley dans le corps central",
+      "category": "boss · Portal 2 · released_reference",
+      "attempts": [
+        {
+          "id": "wheatley_portal2_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://theportalwiki.com/wiki/File:Portal2_Wheatley_Boss.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "fisherman_lostcoast",
+      "name": "Le Pêcheur",
+      "category": "character · Half-Life 2: Lost Coast · official_demo_reference",
+      "attempts": [
+        {
+          "id": "fisherman_lostcoast_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [],
+          "reference_bitmap_loaded": null
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "atlas_portal2",
+      "name": "ATLAS",
+      "category": "character · Portal 2 — coopération · released_reference",
+      "attempts": [
+        {
+          "id": "atlas_portal2_idle_c",
+          "status": "refus automatique",
+          "reference_urls": [],
+          "reference_bitmap_loaded": true
+        },
+        {
+          "id": "atlas_portal2_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://theportalwiki.com/wiki/File:Atlas.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "pbody_portal2",
+      "name": "P-body",
+      "category": "character · Portal 2 — coopération · released_reference",
+      "attempts": [
+        {
+          "id": "pbody_portal2_idle_c",
+          "status": "refus automatique",
+          "reference_urls": [],
+          "reference_bitmap_loaded": true
+        },
+        {
+          "id": "pbody_portal2_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://theportalwiki.com/wiki/File:P-body.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "wheatley_core_portal2",
+      "name": "Wheatley — noyau mobile",
+      "category": "character · Portal 2 · released_reference",
+      "attempts": [
+        {
+          "id": "wheatley_core_portal2_idle_c",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_0cdd90fafc160b52d08b303d205f9fd4e83cf164.1920x1080.jpg?t=1790187113"
+          ],
+          "reference_bitmap_loaded": true
+        },
+        {
+          "id": "wheatley_core_portal2_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://theportalwiki.com/wiki/File:Wheatley.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "armored_headcrab_hla",
+      "name": "Crabe de tête cuirassé",
+      "category": "character · Half-Life: Alyx · released_reference",
+      "attempts": [
+        {
+          "id": "armored_headcrab_hla_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://combineoverwiki.net/wiki/File:HLA_ArmoredHeadcrab.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "space_core_portal2",
+      "name": "Space Core",
+      "category": "character · Portal 2 · released_reference",
+      "attempts": [
+        {
+          "id": "space_core_portal2_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://theportalwiki.com/wiki/File:SpaceCore.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "fact_core_portal2",
+      "name": "Fact Core",
+      "category": "character · Portal 2 · released_reference",
+      "attempts": [
+        {
+          "id": "fact_core_portal2_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://theportalwiki.com/wiki/File:FactCore.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "cave_head_deskjob",
+      "name": "Cave Johnson — tête informatique",
+      "category": "boss · Aperture Desk Job · official_alternate_continuity",
+      "attempts": [
+        {
+          "id": "cave_head_deskjob_idle_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://combineoverwiki.net/wiki/File:ADJ_Cave_Metal.jpg",
+            "https://combineoverwiki.net/wiki/File:ADJ_Cave_Clay.jpg"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "proj_satchel_hl1",
+      "name": "Charge télécommandée lancée",
+      "category": "projectile · Half-Life (1998) · released_reference",
+      "attempts": [
+        {
+          "id": "proj_satchel_hl1_h_refused",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://github.com/ValveSoftware/halflife/blob/master/dlls/satchel.cpp",
+            "https://combineoverwiki.net/wiki/Satchel_Charge",
+            "https://combineoverwiki.net/wiki/File:Hl_satchel_world.png",
+            "https://combineoverwiki.net/images/4/4a/Hl_satchel_world.png"
+          ],
+          "reference_bitmap_loaded": null
+        },
+        {
+          "id": "proj_satchel_hl1_landed_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://combineoverwiki.net/wiki/Satchel_Charge",
+            "https://combineoverwiki.net/wiki/File:Hl_satchel_world.png",
+            "https://combineoverwiki.net/images/4/4a/Hl_satchel_world.png"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "fx_bullet_tracer_hl1",
+      "name": "Traceur balistique GoldSrc",
+      "category": "projectile · Half-Life (1998) · released_reference",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "proj_gonome_gut_opfor",
+      "name": "Projectile organique Gonome",
+      "category": "projectile · Half-Life: Opposing Force · released_reference",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "proj_rpg_rocket_hl2",
+      "name": "Missile RPG — modèle HL2",
+      "category": "projectile · Half-Life 2 · released_reference",
+      "attempts": [
+        {
+          "id": "projectile_rpg_hl2_f",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://combineoverwiki.net/wiki/File:RPG_rocket_fly.jpg",
+            "https://combineoverwiki.net/images/6/6b/RPG_rocket_fly.jpg"
+          ],
+          "reference_bitmap_loaded": true
+        },
+        {
+          "id": "proj_rpg_rocket_hl2_flight_k",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://combineoverwiki.net/wiki/Rocket-Propelled_Grenade_Launcher_(Half-Life_2)",
+            "https://combineoverwiki.net/wiki/File:RPG_rocket_fly.jpg",
+            "https://combineoverwiki.net/images/6/6b/RPG_rocket_fly.jpg"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "proj_apc_missile_hl2",
+      "name": "Missile APC",
+      "category": "projectile · Half-Life 2 · released_reference",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "proj_antlion_worker_spit_ep2",
+      "name": "Crachat de Fourmilion ouvrier",
+      "category": "projectile · Half-Life 2: Episode Two · released_reference",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "fx_strider_warp_hl2",
+      "name": "Canon lourd Strider",
+      "category": "projectile · Half-Life 2 · released_reference",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "proj_antlion_spit_hla",
+      "name": "Projectile de Fourmilion HLA",
+      "category": "projectile · Half-Life: Alyx · released_reference",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_stukabat_hl1",
+      "name": "Stukabat — créature volante",
+      "category": "archive / creature · Half-Life — développement · reported_cut_content_research",
+      "attempts": [
+        {
+          "id": "archive_stukabat_hl1_legacy_flight_p",
+          "status": "refus confirmé outil",
+          "reference_urls": [
+            "https://combineoverwiki.net/wiki/File:Stukabat_model.jpg",
+            "https://combineoverwiki.net/images/b/b7/Stukabat_model.jpg"
+          ],
+          "reference_bitmap_loaded": true
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_human_sergeant_hl1",
+      "name": "Human Sergeant / Military Gunner",
+      "category": "archive / character · Half-Life — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_female_scientist_hl1",
+      "name": "Scientifique du X-Lab — personnage coupé",
+      "category": "archive / character · Half-Life — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_flocking_floater_hl1",
+      "name": "Flocking Floater / Bloater",
+      "category": "archive / creature · Half-Life — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_charger_xen_hl1",
+      "name": "Charger de Xen — modèle SDK",
+      "category": "archive / creature · Half-Life — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_portal_device_hl1_alpha",
+      "name": "The Portal Device — chapitre alpha",
+      "category": "archive / stage · Half-Life — alpha 1997 · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_security_complex_hl1_alpha",
+      "name": "The Security Complex — chapitre alpha",
+      "category": "archive / stage · Half-Life — alpha 1997 · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_alien_research_lab_hl1_alpha",
+      "name": "Alien Research Lab — chapitre alpha",
+      "category": "archive / stage · Half-Life — alpha 1997 · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_communications_center_hl1_alpha",
+      "name": "Communications Center — chapitre alpha",
+      "category": "archive / stage · Half-Life — alpha 1997 · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_reactor_lab_hl1_alpha",
+      "name": "Reactor Lab — chapitre alpha",
+      "category": "archive / stage · Half-Life — alpha 1997 · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_xlab_audio_hl1",
+      "name": "X-Lab — laboratoire acoustique",
+      "category": "archive / stage · Half-Life — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_decay_central_transit_hub",
+      "name": "Decay — Central Transit Hub",
+      "category": "archive / stage · Half-Life: Decay — mission 6 abandonnée · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_decay_hangar",
+      "name": "Decay — Hangar",
+      "category": "archive / stage · Half-Life: Decay — mission 8 abandonnée · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_decay_residue",
+      "name": "Decay — Residue",
+      "category": "archive / stage · Half-Life: Decay — mission 9 abandonnée · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_combine_guard_human_hl2",
+      "name": "Combine Guard — concept humain",
+      "category": "archive / character · Half-Life 2 — concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_alien_combine_soldier_hl2",
+      "name": "Alien Combine Soldier",
+      "category": "archive / character · Half-Life 2 — concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_synth_elite_soldier_hl2",
+      "name": "Combine Synth Elite Soldier",
+      "category": "archive / boss · Half-Life 2 — concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_super_soldier_hl2",
+      "name": "Combine Super Soldier",
+      "category": "archive / boss · Half-Life 2 — concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_elite_metrocop_hl2",
+      "name": "Elite Metro Cop / supercop",
+      "category": "archive / character · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_conscript_hl2",
+      "name": "Conscript — unité générique",
+      "category": "archive / character · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_consul_hl2",
+      "name": "Le Consul",
+      "category": "archive / character · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_eli_junkman_hl2",
+      "name": "Eli — ancien personnage / Junkman",
+      "category": "archive / character · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_captain_vance_hl2",
+      "name": "Captain Vance",
+      "category": "archive / character · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_elena_mossman_hl2",
+      "name": "Elena Mossman",
+      "category": "archive / character · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_samuel_hl2",
+      "name": "Samuel",
+      "category": "archive / character · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_antlion_king_hl2",
+      "name": "Antlion King",
+      "category": "archive / boss · Half-Life 2 — concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_wasteland_scanner_hl2",
+      "name": "Wasteland Scanner",
+      "category": "archive / machine · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_combot_hl2",
+      "name": "Combot — scanner ancien",
+      "category": "archive / machine · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_sacktick_hl2",
+      "name": "Sacktick",
+      "category": "archive / creature · Half-Life 2 — concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_zombie_assassin_hl2",
+      "name": "Zombie Assassin",
+      "category": "archive / creature · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_sand_barnacle_hl2",
+      "name": "Sand Barnacle",
+      "category": "archive / creature · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_combine_recon_hla",
+      "name": "Combine Recon — modèle inutilisé",
+      "category": "archive / character · Half-Life: Alyx — fichiers inutilisés · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_ar1_hl2",
+      "name": "AR1",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_smg2_hl2",
+      "name": "SMG2",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_sniper_rifle_hl2",
+      "name": "Fusil de précision jouable",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [
+        {
+          "id": "archive_sniper_rifle_hl2_worldmodel_p",
+          "status": "refus automatique",
+          "reference_urls": [
+            "https://combineoverwiki.net/images/5/5e/Sniperw.png"
+          ],
+          "reference_bitmap_loaded": null
+        }
+      ],
+      "next_action": "review_previous_attempt_and_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_extinguisher_hl2",
+      "name": "Extincteur",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_flaregun_hl2",
+      "name": "Flare Gun",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_immolator_hl2",
+      "name": "Immolator — prototype du SDK",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_irifle_hl2",
+      "name": "IRifle",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_manhack_weapon_hl2",
+      "name": "Manhack — arme/dispositif du joueur",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_molotov_hl2",
+      "name": "Molotov — prototype",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_brickbat_hl2",
+      "name": "Brickbat — objets lancés",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_thumper_weapon_hl2",
+      "name": "Thumper — dispositif expérimental",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_tripwire_hl2",
+      "name": "Tripwire — dispositif expérimental",
+      "category": "archive / weapon · Half-Life 2 — code de développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_hopwire_hl2",
+      "name": "Hopwire Grenade — prototype HL2",
+      "category": "archive / weapon · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_vortex_hopwire_ep1",
+      "name": "Hopwire vortex — expérience Episode One",
+      "category": "archive / weapon · Half-Life 2: Episode One — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_jetski_hl2",
+      "name": "Jetski — véhicule prototype",
+      "category": "archive / vehicle · Half-Life 2 — développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_depot_early_hl2",
+      "name": "Depot — ancienne révision",
+      "category": "archive / stage · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_kraken_base_hl2",
+      "name": "Kraken Base",
+      "category": "archive / stage · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_weather_control_hl2",
+      "name": "Weather Control",
+      "category": "archive / stage · Half-Life 2 — scénario/concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_manhack_arcade_hl2",
+      "name": "Manhack Arcade",
+      "category": "archive / stage · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_combine_factories_hl2",
+      "name": "Combine Factories",
+      "category": "archive / stage · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_skyscraper_hl2",
+      "name": "Skyscraper / Vertigo",
+      "category": "archive / stage · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_vance_hq_hl2",
+      "name": "Vance Headquarters",
+      "category": "archive / stage · Half-Life 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_wasteland_early_hl2",
+      "name": "Wasteland — concepts antérieurs",
+      "category": "archive / stage · Half-Life 2 — concepts · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_citadel_early_hl2",
+      "name": "Citadelle — ancienne révision",
+      "category": "archive / stage · Half-Life 2 — développement · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_riverbed_episodes",
+      "name": "Riverbed — cartes de style",
+      "category": "archive / stage · Half-Life 2 Episodes — styleguide · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_walking_turret_portal",
+      "name": "Walking Turret",
+      "category": "archive / machine · Portal — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_portalgun_pistol",
+      "name": "Portal Gun — ancienne forme pistolet",
+      "category": "archive / weapon · Portal — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_portalgun_gravity",
+      "name": "Portal Gun — ancienne forme gravité",
+      "category": "archive / weapon · Portal — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_betty_portal2",
+      "name": "Betty / GLAaDOS",
+      "category": "archive / character · Portal 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_mel_portal2",
+      "name": "Mel — placeholder Valve",
+      "category": "archive / character · Portal 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_adhesion_gel_portal2",
+      "name": "Adhesion Gel",
+      "category": "archive / mechanic · Portal 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_reflection_gel_portal2",
+      "name": "Reflection Gel",
+      "category": "archive / mechanic · Portal 2 — fichiers inutilisés · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_diversity_vent_portal2",
+      "name": "Pneumatic Diversity Vent — puzzle E3",
+      "category": "archive / mechanic · Portal 2 — démonstration E3 2010 · documented_cut_content",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_hover_turret_portal2",
+      "name": "Hover Turret — prototype suspendu",
+      "category": "archive / machine · Portal 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_fstop_camera",
+      "name": "Aperture Camera / F-Stop",
+      "category": "archive / mechanic · Portal — projet abandonné F-Stop · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_fstop_mannequin",
+      "name": "F-Stop — mannequin de test",
+      "category": "archive / prop · Portal — projet abandonné F-Stop · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_futbol_portal2",
+      "name": "Futbol — dispositif et essai compétitif",
+      "category": "archive / mechanic · Portal 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_paintgun_portal2",
+      "name": "Paint Gun — prototype Valve",
+      "category": "archive / weapon · Portal 2 — développement · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_giant_chicken_fstop",
+      "name": "Poulet géant — concept de développement",
+      "category": "archive / boss · Portal/F-Stop — attribution à confirmer · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_skull_cube_still_alive",
+      "name": "Skull Cube — skin inutilisé",
+      "category": "archive / prop · Portal: Still Alive — fichiers inutilisés · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    },
+    {
+      "id": "archive_chamber15_still_alive",
+      "name": "Still Alive — piste de chambre 15",
+      "category": "archive / stage · Portal: Still Alive — piste d’interface · reported_cut_content_research",
+      "attempts": [],
+      "next_action": "prepare_first_reference",
+      "runtime_enabled": false
+    }
+  ]
+}

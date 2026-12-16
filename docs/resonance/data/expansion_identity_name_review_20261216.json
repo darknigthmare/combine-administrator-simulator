@@ -1,0 +1,4616 @@
+{
+  "method": "Normalized exact name match against historical targets; not identity proof; no physical status change",
+  "counts": {
+    "total": 529,
+    "exact_name_candidates": 25,
+    "without_exact_name": 504
+  },
+  "rows": [
+    {
+      "id": "AUD-001",
+      "name": "Scientifique combinaison HEV",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gordon_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-002",
+      "name": "Garde de sécurité générique",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-003",
+      "name": "Zombie scientifique",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-004",
+      "name": "Alien Slave captif",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "vortigaunt_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-005",
+      "name": "Leech",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-006",
+      "name": "Cockroach",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-007",
+      "name": "Rat",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-008",
+      "name": "Baby Headcrab",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-009",
+      "name": "HECU commandant",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-010",
+      "name": "HECU cagoule",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-011",
+      "name": "HECU casque",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-012",
+      "name": "HECU radio",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-013",
+      "name": "Anomalous Materials",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_02_HL1_TEST_CHAMBER",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-014",
+      "name": "Unforeseen Consequences",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-015",
+      "name": "Office Complex",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-016",
+      "name": "We've Got Hostiles",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-017",
+      "name": "Power Up",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gargantua_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-018",
+      "name": "On A Rail",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-019",
+      "name": "Apprehension",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-020",
+      "name": "Residue Processing",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-021",
+      "name": "Surface Tension — falaise",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_HL1_SURFACE_DAM",
+        "related_targets": [
+          "STG_EXT_HL1_SURFACE_DAM"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-022",
+      "name": "Forget About Freeman",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-023",
+      "name": "Interloper — usine",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-024",
+      "name": "Gonarch's Lair",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gonarch_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-025",
+      "name": "Nihilanth — chambre",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "nihilanth_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-026",
+      "name": "Hazard Course",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-027",
+      "name": "Endgame — tram",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_01_HL1_TRAM",
+        "related_targets": [
+          "STG_01_HL1_TRAM"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-028",
+      "name": "Tram Black Mesa",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_01_HL1_TRAM",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-029",
+      "name": "Train On A Rail",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-030",
+      "name": "Chariot élévateur",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-031",
+      "name": "Camion militaire",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-032",
+      "name": "Tourelle militaire fixe",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-033",
+      "name": "Mini-tourelle",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-034",
+      "name": "Sentry gun",
+      "source": "Half-Life 1998",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-035",
+      "name": "Drill Instructor",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-036",
+      "name": "HECU squad leader",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-037",
+      "name": "Zombie HECU",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-038",
+      "name": "Zombie garde",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-039",
+      "name": "Black Ops sniper",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-040",
+      "name": "Black Ops démolition",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-041",
+      "name": "Black Ops pilote",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-042",
+      "name": "Boot Camp",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-043",
+      "name": "Welcome to Black Mesa",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-044",
+      "name": "We Are Pulling Out",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-045",
+      "name": "Missing in Action",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-046",
+      "name": "Friendly Fire",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-047",
+      "name": "We Are Not Alone",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-048",
+      "name": "Crush Depth",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-049",
+      "name": "Vicarious Reality",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-050",
+      "name": "Pit of Worms",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "pit_worm_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-051",
+      "name": "Foxtrot Uniform",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-052",
+      "name": "The Package",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-053",
+      "name": "Worlds Collide",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gene_worm_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-054",
+      "name": "Conclusion",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-055",
+      "name": "Living Quarters Outbound",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-056",
+      "name": "Insecurity",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-057",
+      "name": "Duty Calls",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-058",
+      "name": "Captive Freight — hangar",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_08_BS_FREIGHT",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-059",
+      "name": "Focal Point",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_BS_XEN_RELAY",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-060",
+      "name": "Power Struggle",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-061",
+      "name": "A Leap of Faith",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-062",
+      "name": "Deliverance",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-063",
+      "name": "Alien Slave jouable — Xen Attacks",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-064",
+      "name": "Dual Access",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-065",
+      "name": "Hazardous Course",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-066",
+      "name": "Surface Call",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-067",
+      "name": "Resonance",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-068",
+      "name": "Domestic Violence — appartements",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_DECAY_DORMITORIES",
+        "note": "Sous-lieu à comparer"
+      }
+    },
+    {
+      "id": "AUD-069",
+      "name": "Code Green",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-070",
+      "name": "Crossfire",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-071",
+      "name": "Intensity",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-072",
+      "name": "Rift",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-073",
+      "name": "Xen Attacks",
+      "source": "Decay",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-074",
+      "name": "Citoyen homme",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-075",
+      "name": "Citoyenne",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-076",
+      "name": "Réfugié",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-077",
+      "name": "Rebelle homme",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-078",
+      "name": "Rebelle femme",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-079",
+      "name": "Rebelle medic",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-080",
+      "name": "Rebelle Odessa",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "odessa_hl2",
+        "note": "Même identité ; variante éventuelle à préciser"
+      }
+    },
+    {
+      "id": "AUD-081",
+      "name": "Vortigaunt captif",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-082",
+      "name": "Fast Headcrab",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fast_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-083",
+      "name": "Poison Headcrab",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "poison_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-084",
+      "name": "Headcrab standard HL2",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-085",
+      "name": "Leech HL2",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-086",
+      "name": "Corbeau",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-087",
+      "name": "Pigeon",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-088",
+      "name": "Mouette",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-089",
+      "name": "Breen — écran de propagande",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "breen_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-090",
+      "name": "Metro Cop sans masque",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "civil_protection_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-091",
+      "name": "Point Insertion — appartements",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_11_HL2_STATION",
+        "related_targets": [
+          "STG_11_HL2_STATION"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-092",
+      "name": "A Red Letter Day — laboratoire Kleiner",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-093",
+      "name": "Route Kanal — égouts",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_12_HL2_CANALS",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-094",
+      "name": "Water Hazard — barrage",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-095",
+      "name": "Highway 17 — plage",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-096",
+      "name": "Highway 17 — pont",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-097",
+      "name": "Sandtraps — plage",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-098",
+      "name": "Sandtraps — phare",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-099",
+      "name": "Nova Prospekt — cellules",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_15_HL2_NOVA",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-100",
+      "name": "Entanglement — téléporteur",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-101",
+      "name": "Anticitizen One — rues",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-102",
+      "name": "Follow Freeman — Nexus",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-103",
+      "name": "Our Benefactors — transport",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_16_HL2_CITADEL",
+        "related_targets": [
+          "STG_16_HL2_CITADEL"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-104",
+      "name": "Dark Energy — réacteur",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_16_HL2_CITADEL",
+        "related_targets": [
+          "STG_16_HL2_CITADEL"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-105",
+      "name": "Airboat sans arme",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-106",
+      "name": "Airboat armé",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-107",
+      "name": "Scout Car buggy",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-108",
+      "name": "Train de Cité 17",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-109",
+      "name": "Razor Train",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-110",
+      "name": "Combine prison pod",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-111",
+      "name": "Combine sentry turret",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-112",
+      "name": "Ceiling turret",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-113",
+      "name": "Thumper",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-114",
+      "name": "Combine camera",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-115",
+      "name": "Mortar Synth",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-116",
+      "name": "Crab Synth",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-117",
+      "name": "Headcrab canister",
+      "source": "Half-Life 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_headcrab_canister_hl2",
+        "note": "Même objet ; vérifier modèle et usage décor"
+      }
+    },
+    {
+      "id": "AUD-118",
+      "name": "Undue Alarm",
+      "source": "Episode One",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_17_EP1_CORE",
+        "related_targets": [
+          "STG_17_EP1_CORE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-119",
+      "name": "Direct Intervention — cœur",
+      "source": "Episode One",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_17_EP1_CORE",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-120",
+      "name": "Lowlife — parking",
+      "source": "Episode One",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-121",
+      "name": "Urban Flight",
+      "source": "Episode One",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-122",
+      "name": "Exit 17 — gare",
+      "source": "Episode One",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_18_EP1_EVAC",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-123",
+      "name": "To the White Forest — pont",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-124",
+      "name": "This Vortal Coil — défense",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_19_EP2_ANTLION",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-125",
+      "name": "Freeman Pontifex — pont",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-126",
+      "name": "Riding Shotgun — ferme",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-127",
+      "name": "Under the Radar — auberge",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-128",
+      "name": "Our Mutual Fiend — silo",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-129",
+      "name": "T-Minus One — hangar",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_20_EP2_WHITEFOREST",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-130",
+      "name": "Muscle Car",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-131",
+      "name": "Magnusson Device dispenser",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-132",
+      "name": "White Forest rocket",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-133",
+      "name": "Combine Advisor pod",
+      "source": "Episode Two",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-134",
+      "name": "Zombie HLA",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-135",
+      "name": "Fast headcrab HLA — vérifier existence",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-136",
+      "name": "Headcrab HLA standard",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-137",
+      "name": "Poison Headcrab HLA",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "poison_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-138",
+      "name": "Vortigaunt HLA",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-139",
+      "name": "Antlion HLA",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "antlion_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-140",
+      "name": "Antlion blindé HLA",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "antlion_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-141",
+      "name": "Combine prison guard — vérifier variante",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-142",
+      "name": "Combine Hazmat — vérifier appellation",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-143",
+      "name": "Entanglement — atelier",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-144",
+      "name": "The Quarantine Zone — métro",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_22_HLA_QUARANTINE",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-145",
+      "name": "Is Or Will Be — station",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-146",
+      "name": "Superweapon — chantier",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-147",
+      "name": "The Northern Star — sous-sol",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_HLA_NORTHERN_STAR",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-148",
+      "name": "Arms Race",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-149",
+      "name": "Jeff — entrepôt",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_23_HLA_DISTILLERY",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-150",
+      "name": "Captivity — zoo",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_HLA_ZOO",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-151",
+      "name": "Revelations",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-152",
+      "name": "Breaking and Entering",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-153",
+      "name": "Point Extraction — Vault extérieur",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_24_HLA_VAULT",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-154",
+      "name": "Combine train",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-155",
+      "name": "Combine construction machinery",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-156",
+      "name": "Combine shield",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-157",
+      "name": "Combine wall turret",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-158",
+      "name": "Vault — structure extérieure",
+      "source": "Half-Life Alyx",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-159",
+      "name": "Companion Cube",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-160",
+      "name": "Weighted Storage Cube",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-161",
+      "name": "GLaDOS — cœurs séparés",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-162",
+      "name": "Morality Core",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-163",
+      "name": "Curiosity Core",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-164",
+      "name": "Intelligence Core",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-165",
+      "name": "Anger Core",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-166",
+      "name": "Chambres 00",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL1_RELAXATION",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-167",
+      "name": "Chambres 01",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-168",
+      "name": "Chambres 02",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-169",
+      "name": "Chambres 03",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-170",
+      "name": "Chambres 04",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-171",
+      "name": "Chambres 05",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-172",
+      "name": "Chambres 06",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-173",
+      "name": "Chambres 07",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-174",
+      "name": "Chambres 08",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-175",
+      "name": "Chambres 09",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-176",
+      "name": "Chambres 10",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-177",
+      "name": "Chambres 11",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-178",
+      "name": "Chambres 12",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-179",
+      "name": "Chambres 13",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-180",
+      "name": "Chambres 14",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-181",
+      "name": "Chambres 15",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-182",
+      "name": "Chambres 16",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-183",
+      "name": "Chambre 18",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-184",
+      "name": "Chambre 19",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-185",
+      "name": "Salle de GLaDOS",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "glados_portal1",
+        "related_targets": [
+          "glados_portal1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-186",
+      "name": "Parking final",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-187",
+      "name": "Escape — conduits",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL1_MAINTENANCE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-188",
+      "name": "Escape — bureaux",
+      "source": "Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL1_MAINTENANCE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-189",
+      "name": "Cave Johnson — portrait",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-190",
+      "name": "Caroline — portrait",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-191",
+      "name": "Oracle Turret",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-192",
+      "name": "Defective Turret — corps distinct",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "defective_turret_portal2",
+        "note": "Alias de sujet ; pas de nouvelle cible sans différence"
+      }
+    },
+    {
+      "id": "AUD-193",
+      "name": "Turret Opera — variantes",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-194",
+      "name": "Animal King Turret",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-195",
+      "name": "PotatOS",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-196",
+      "name": "Weighted Companion Cube",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-197",
+      "name": "Edgeless Safety Cube",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-198",
+      "name": "Discouragement Redirection Cube",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-199",
+      "name": "The Courtesy Call",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_RELAXATION",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-200",
+      "name": "The Cold Boot",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-201",
+      "name": "The Return",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-202",
+      "name": "The Surprise",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-203",
+      "name": "The Escape",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_TURRET_FACTORY",
+        "related_targets": [
+          "STG_EXT_PORTAL2_TURRET_FACTORY"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-204",
+      "name": "The Fall",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "related_targets": [
+          "STG_EXT_PORTAL2_OLD_APERTURE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-205",
+      "name": "The Reunion",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "related_targets": [
+          "STG_EXT_PORTAL2_OLD_APERTURE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-206",
+      "name": "The Itch",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-207",
+      "name": "The Part Where He Kills You",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "wheatley_portal2",
+        "related_targets": [
+          "wheatley_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-208",
+      "name": "Ancien Aperture 1950",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-209",
+      "name": "Ancien Aperture 1970",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-210",
+      "name": "Ancien Aperture 1980",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-211",
+      "name": "Moon — surface",
+      "source": "Portal 2",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-212",
+      "name": "Team Building",
+      "source": "Portal 2 Coop",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-213",
+      "name": "Mass and Velocity",
+      "source": "Portal 2 Coop",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-214",
+      "name": "Hard-Light Surfaces",
+      "source": "Portal 2 Coop",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-215",
+      "name": "Excursion Funnels",
+      "source": "Portal 2 Coop",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-216",
+      "name": "Mobility Gels",
+      "source": "Portal 2 Coop",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-217",
+      "name": "Calibration Course",
+      "source": "Portal 2 Coop",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_PORTAL2_COOP_HUB",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-218",
+      "name": "Chambres bonus 01",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-219",
+      "name": "Chambres bonus 02",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-220",
+      "name": "Chambres bonus 03",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-221",
+      "name": "Chambres bonus 04",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-222",
+      "name": "Chambres bonus 05",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-223",
+      "name": "Chambres bonus 06",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-224",
+      "name": "Chambres bonus 07",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-225",
+      "name": "Chambres bonus 08",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-226",
+      "name": "Chambres bonus 09",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-227",
+      "name": "Chambres bonus 10",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-228",
+      "name": "Chambres bonus 11",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-229",
+      "name": "Chambres bonus 12",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-230",
+      "name": "Chambres bonus 13",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-231",
+      "name": "Chambres bonus 14",
+      "source": "Portal Still Alive",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-232",
+      "name": "Chaîne de montage",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_DESKJOB_FACTORY",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-233",
+      "name": "Stand de tir",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-234",
+      "name": "Salle de réunion",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_DESKJOB_OFFICE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "AUD-235",
+      "name": "Sous-sol",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-236",
+      "name": "Final musical",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-237",
+      "name": "Toilettes armées — prototype",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "appliance_turret_deskjob",
+        "related_targets": [
+          "appliance_turret_deskjob"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-238",
+      "name": "Chaise de bureau",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-239",
+      "name": "Convoyeur industriel",
+      "source": "Aperture Desk Job",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-240",
+      "name": "Impact de balle métal",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-241",
+      "name": "Impact de balle béton",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-242",
+      "name": "Impact de balle organique",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-243",
+      "name": "Douille GoldSrc",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-244",
+      "name": "Douille Source",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-245",
+      "name": "Douille Source 2",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-246",
+      "name": "Explosion grenade HL1",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_hand_grenade_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-247",
+      "name": "Explosion grenade HL2",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_hand_grenade_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-248",
+      "name": "Explosion grenade HLA",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_combine_grenade_hla",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-249",
+      "name": "Impact roquette HL1",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_rpg_rocket_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-250",
+      "name": "Impact roquette HL2",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_rpg_rocket_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-251",
+      "name": "Décharge électrique Rollermine",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "rollermine_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-252",
+      "name": "Décharge Stalker",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "stalker_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-253",
+      "name": "Attaque acide Antlion HLA",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_antlion_spit_hla",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-254",
+      "name": "Explosion bombe Wheatley",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_aperture_bomb_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-255",
+      "name": "Impact laser Aperture",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_thermal_beam_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "AUD-256",
+      "name": "Dissolution Emancipation Grill",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-257",
+      "name": "Ouverture portail",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_portal_blue_portal1",
+        "related_targets": [
+          "fx_portal_blue_portal1",
+          "fx_portal_orange_portal1",
+          "fx_portals_solo_portal2",
+          "fx_portals_coop_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-258",
+      "name": "Fermeture portail",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_portal_blue_portal1",
+        "related_targets": [
+          "fx_portal_blue_portal1",
+          "fx_portal_orange_portal1",
+          "fx_portals_solo_portal2",
+          "fx_portals_coop_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-259",
+      "name": "Gel — éclaboussure",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_repulsion_gel_portal2",
+        "related_targets": [
+          "proj_repulsion_gel_portal2",
+          "proj_propulsion_gel_portal2",
+          "proj_conversion_gel_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-260",
+      "name": "Gel — surface persistante",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_repulsion_gel_portal2",
+        "related_targets": [
+          "proj_repulsion_gel_portal2",
+          "proj_propulsion_gel_portal2",
+          "proj_conversion_gel_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "AUD-261",
+      "name": "Décharge Advisor — télékinésie",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "advisor_extraction_ep2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-262",
+      "name": "Impact Magnusson",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_magnusson_device_ep2",
+        "note": "État impact enfant"
+      }
+    },
+    {
+      "id": "AUD-263",
+      "name": "Explosion capsule headcrab",
+      "source": "Half-Life / Portal",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_headcrab_canister_hl2",
+        "note": "État FX enfant, pas nouvelle famille"
+      }
+    },
+    {
+      "id": "AUD-264",
+      "name": "Air Exchange",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [
+        {
+          "id": "archive_air_exchange_hl2",
+          "category": "archive · Half-Life 2 — développement · documented_cut_content",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "archive_air_exchange_hl2",
+        "note": "Alias confirmé"
+      },
+      "version_decision": "archive_revision_comparison_required"
+    },
+    {
+      "id": "AUD-265",
+      "name": "Industrial 17",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-266",
+      "name": "Canals early",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_12_HL2_CANALS",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-267",
+      "name": "Borealis — intérieur",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_borealis_hl2_cut",
+        "note": "Sous-lieu, pas alias strict"
+      }
+    },
+    {
+      "id": "AUD-268",
+      "name": "Depot — prison",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_depot_early_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-269",
+      "name": "City 17 — concepts américains",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_citadel_early_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-270",
+      "name": "Citizens — combinaison respiratoire",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-271",
+      "name": "Child workers — concept",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-272",
+      "name": "Combine soldier early",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_alien_combine_soldier_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-273",
+      "name": "Combine sniper early",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_sniper_rifle_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-274",
+      "name": "Mortar Synth — concept distinct",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-275",
+      "name": "Crab Synth — concept distinct",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-276",
+      "name": "Combine APC early",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "apc_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-277",
+      "name": "Airboat early",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_jetski_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-278",
+      "name": "Digger",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-279",
+      "name": "Combine dropship early",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "dropship_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-280",
+      "name": "OICW",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-281",
+      "name": "AK-47 prototype",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-282",
+      "name": "MP5K prototype",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-283",
+      "name": "Combine sniper rifle — variantes",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_sniper_rifle_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "AUD-284",
+      "name": "Flamethrower prototype — attribution à vérifier",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_immolator_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-285",
+      "name": "Physgun prototype",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-286",
+      "name": "Binoculars prototype",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-287",
+      "name": "Gravity Gun early",
+      "source": "HL2 Beta / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-288",
+      "name": "Borealis — concept Episode Three",
+      "source": "Episode Three / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-289",
+      "name": "Alyx arctique — concept",
+      "source": "Episode Three / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-290",
+      "name": "Combine arctique — concept",
+      "source": "Episode Three / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-291",
+      "name": "Ice Gun — variantes",
+      "source": "Episode Three / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_icegun_ep3",
+        "note": "Variantes enfant à documenter"
+      }
+    },
+    {
+      "id": "AUD-292",
+      "name": "Blob — variantes",
+      "source": "Episode Three / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_blob_ep3",
+        "note": "Variantes enfant à documenter"
+      }
+    },
+    {
+      "id": "AUD-293",
+      "name": "Portal — chambres de démonstration",
+      "source": "Portal / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-294",
+      "name": "Portal 2 E3 — chambres",
+      "source": "Portal / archives",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "AUD-295",
+      "name": "F-Stop — environnement de test",
+      "source": "Portal / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-296",
+      "name": "F-Stop — objets redimensionnés",
+      "source": "Portal / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-297",
+      "name": "Portal 2 — ancien GLaDOS",
+      "source": "Portal / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_betty_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "AUD-298",
+      "name": "Portal 2 — ancienne Chell",
+      "source": "Portal / archives",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "archive_mel_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      }
+    },
+    {
+      "id": "EXT-001",
+      "name": "boot_camp",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-002",
+      "name": "bounce",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-003",
+      "name": "crossfire",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-004",
+      "name": "datacore",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-005",
+      "name": "frenzy",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-006",
+      "name": "gasworks",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-007",
+      "name": "lambda_bunker",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-008",
+      "name": "rapidcore",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-009",
+      "name": "snark_pit",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-010",
+      "name": "stalkyard",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-011",
+      "name": "subtransit",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-012",
+      "name": "undertow",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-013",
+      "name": "outcry",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-014",
+      "name": "rocket_frenzy",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [
+        {
+          "id": "STG_EXT_HLDM_ROCKET_FRENZY",
+          "category": "stage · Half-Life Deathmatch — 25th Anniversary · released_reference",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "STG_EXT_HLDM_ROCKET_FRENZY",
+        "note": "Doublon de EXT-019 ; édition HL25"
+      },
+      "version_decision": "map_revision_comparison_required"
+    },
+    {
+      "id": "EXT-015",
+      "name": "pool_party",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [
+        {
+          "id": "STG_EXT_HLDM_POOL_PARTY",
+          "category": "stage · Half-Life Deathmatch — 25th Anniversary · released_reference",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "STG_EXT_HLDM_POOL_PARTY",
+        "note": "Doublon de EXT-017 ; édition HL25"
+      },
+      "version_decision": "map_revision_comparison_required"
+    },
+    {
+      "id": "EXT-016",
+      "name": "contamination",
+      "source": "HL25",
+      "exact_name_matches": [
+        {
+          "id": "STG_EXT_HLDM_CONTAMINATION",
+          "category": "stage · Half-Life Deathmatch — 25th Anniversary · released_reference",
+          "png_count": 9
+        }
+      ],
+      "comparison": {
+        "target": "STG_EXT_HLDM_CONTAMINATION",
+        "note": "Alias confirmé"
+      },
+      "version_decision": "same_release_identity_candidate"
+    },
+    {
+      "id": "EXT-017",
+      "name": "pool_party",
+      "source": "HL25",
+      "exact_name_matches": [
+        {
+          "id": "STG_EXT_HLDM_POOL_PARTY",
+          "category": "stage · Half-Life Deathmatch — 25th Anniversary · released_reference",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "STG_EXT_HLDM_POOL_PARTY",
+        "note": "Alias confirmé"
+      },
+      "version_decision": "same_release_identity_candidate"
+    },
+    {
+      "id": "EXT-018",
+      "name": "disposal",
+      "source": "HL25",
+      "exact_name_matches": [
+        {
+          "id": "STG_EXT_HLDM_DISPOSAL",
+          "category": "stage · Half-Life Deathmatch — 25th Anniversary · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "STG_EXT_HLDM_DISPOSAL",
+        "note": "Alias confirmé"
+      },
+      "version_decision": "same_release_identity_candidate"
+    },
+    {
+      "id": "EXT-019",
+      "name": "rocket_frenzy",
+      "source": "HL25",
+      "exact_name_matches": [
+        {
+          "id": "STG_EXT_HLDM_ROCKET_FRENZY",
+          "category": "stage · Half-Life Deathmatch — 25th Anniversary · released_reference",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "STG_EXT_HLDM_ROCKET_FRENZY",
+        "note": "Alias confirmé"
+      },
+      "version_decision": "same_release_identity_candidate"
+    },
+    {
+      "id": "EXT-020",
+      "name": "dm_lockdown",
+      "source": "HL2 Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-021",
+      "name": "dm_overwatch",
+      "source": "HL2 Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-022",
+      "name": "dm_powerhouse",
+      "source": "HL2 Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-023",
+      "name": "dm_resistance",
+      "source": "HL2 Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-024",
+      "name": "dm_runoff",
+      "source": "HL2 Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-025",
+      "name": "dm_steamlab",
+      "source": "HL2 Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-026",
+      "name": "dm_underpass",
+      "source": "HL2 Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-027",
+      "name": "barney",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "barney_blueshift",
+        "related_targets": [
+          "barney_blueshift"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-028",
+      "name": "gina",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gina_decay",
+        "related_targets": [
+          "gina_decay"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-029",
+      "name": "gordon",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gordon_hl1",
+        "related_targets": [
+          "gordon_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-030",
+      "name": "helmet",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-031",
+      "name": "hgrunt",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "related_targets": [
+          "hecu_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-032",
+      "name": "recon",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-033",
+      "name": "robo",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-034",
+      "name": "scientist",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-035",
+      "name": "zombie",
+      "source": "HL Deathmatch",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "related_targets": [
+          "zombie_hl2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-036",
+      "name": "Gordon HEV HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gordon_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "EXT-037",
+      "name": "Barney HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-038",
+      "name": "Scientifique Glasses HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "costume_scientist_glasses_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-039",
+      "name": "Scientifique Einstein HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "costume_scientist_einstein_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-040",
+      "name": "Scientifique Luther HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "costume_scientist_luther_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-041",
+      "name": "Scientifique Slick HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "scientist_slick_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-042",
+      "name": "HECU HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-043",
+      "name": "Black Ops HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "black_ops_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-044",
+      "name": "Alien Grunt HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "alien_grunt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-045",
+      "name": "Vortigaunt HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-046",
+      "name": "Headcrab HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-047",
+      "name": "Zombie HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-048",
+      "name": "Bullsquid HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "bullsquid_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-049",
+      "name": "Houndeye HD",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "houndeye_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-050",
+      "name": "Gina PS2",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gina_decay",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-051",
+      "name": "Colette PS2",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "colette_decay",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-052",
+      "name": "Gordon PS2",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-053",
+      "name": "Barney PS2",
+      "source": "HD pack / console",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-054",
+      "name": "Gordon HEV",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-055",
+      "name": "Barney",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-056",
+      "name": "Scientifique homme",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-057",
+      "name": "Scientifique femme",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-058",
+      "name": "Eli",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "eli_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-059",
+      "name": "Kleiner",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "kleiner_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-060",
+      "name": "G-Man",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "gman_hl2",
+          "category": "character · Half-Life 2 · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "gman_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-061",
+      "name": "HECU",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-062",
+      "name": "Black Ops",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "black_ops_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-063",
+      "name": "Vortigaunt",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "vortigaunt_hl2",
+          "category": "character · Half-Life 2 · à documenter",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-064",
+      "name": "Alien Grunt",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "alien_grunt_hl1",
+          "category": "character · Half-Life · à documenter",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "alien_grunt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-065",
+      "name": "Alien Controller",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "alien_controller_hl1",
+          "category": "character · Half-Life · à documenter",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "alien_controller_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-066",
+      "name": "Headcrab",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "headcrab_hl1",
+          "category": "character · Half-Life · à documenter",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-067",
+      "name": "Zombie",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-068",
+      "name": "Bullsquid",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "bullsquid_hl1",
+          "category": "character · Half-Life · à documenter",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "bullsquid_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-069",
+      "name": "Houndeye",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "houndeye_hl1",
+          "category": "character · Half-Life · à documenter",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "houndeye_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-070",
+      "name": "Barnacle",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "barnacle_hl1",
+          "category": "character · Half-Life · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "barnacle_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-071",
+      "name": "Ichthyosaur",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "ichthyosaur_hl1",
+          "category": "character · Half-Life · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "ichthyosaur_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-072",
+      "name": "Snark",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "snark_hl1",
+          "category": "character · Half-Life · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "snark_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-073",
+      "name": "Leech",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-074",
+      "name": "Xen healing plant",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-075",
+      "name": "Gargantua",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gargantua_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-076",
+      "name": "Gonarch",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "gonarch_hl1",
+          "category": "boss · Half-Life 1998 · released_reference",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "gonarch_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-077",
+      "name": "Nihilanth",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "nihilanth_hl1",
+          "category": "boss · Half-Life 1998 · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "nihilanth_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-078",
+      "name": "Tentacle",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "tentacles_blastpit_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-079",
+      "name": "Apache",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "apache_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-080",
+      "name": "Osprey",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "osprey_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-081",
+      "name": "Tank",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "abrams_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-082",
+      "name": "APC",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "bradley_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-083",
+      "name": "Black Mesa Inbound",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_01_HL1_TRAM",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-084",
+      "name": "Anomalous Materials",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_02_HL1_TEST_CHAMBER",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-085",
+      "name": "Unforeseen Consequences",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-086",
+      "name": "Office Complex",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-087",
+      "name": "We've Got Hostiles",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-088",
+      "name": "Blast Pit",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_03_HL1_BLAST_PIT",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-089",
+      "name": "Power Up",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-090",
+      "name": "On A Rail",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-091",
+      "name": "Apprehension",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-092",
+      "name": "Residue Processing",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-093",
+      "name": "Questionable Ethics",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_HL1_QUESTIONABLE_ETHICS",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-094",
+      "name": "Surface Tension",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_EXT_HL1_SURFACE_DAM",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-095",
+      "name": "Forget About Freeman",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-096",
+      "name": "Lambda Core",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_04_HL1_LAMBDA",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-097",
+      "name": "Xen",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "STG_05_HL1_XEN",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-098",
+      "name": "Gonarch's Lair",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-099",
+      "name": "Interloper",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-100",
+      "name": "Nihilanth",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "nihilanth_hl1",
+          "category": "boss · Half-Life 1998 · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": null,
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-101",
+      "name": "Endgame",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-102",
+      "name": "Hivehand hornet",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_hornet_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-103",
+      "name": "Bullsquid acid",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_bullsquid_spit_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-104",
+      "name": "Houndeye shockwave",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_houndeye_sonic_ring_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-105",
+      "name": "Vortigaunt lightning",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_vortigaunt_zap_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-106",
+      "name": "Alien Controller orb",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_controller_orb_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-107",
+      "name": "Nihilanth orb",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_nihilanth_energy_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-108",
+      "name": "Gonarch mortar",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_gonarch_mortar_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-109",
+      "name": "Gargantua flame",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_gargantua_flame_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-110",
+      "name": "Tau beam",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_gauss_beam_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-111",
+      "name": "Gluon beam",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_gluon_beam_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-112",
+      "name": "RPG rocket",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_rpg_rocket_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-113",
+      "name": "Crossbow bolt",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_crossbow_bolt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-114",
+      "name": "Grenade",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "proj_hand_grenade_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-115",
+      "name": "Snark",
+      "source": "Black Mesa",
+      "exact_name_matches": [
+        {
+          "id": "snark_hl1",
+          "category": "character · Half-Life · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "proj_snark_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "version_decision": "separate_remake_candidate"
+    },
+    {
+      "id": "EXT-116",
+      "name": "Tripmine beam",
+      "source": "Black Mesa",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "fx_tripmine_laser_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-117",
+      "name": "Postcards",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-118",
+      "name": "Slingshot",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-119",
+      "name": "Longbow",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-120",
+      "name": "Xortex",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-121",
+      "name": "Human Medical Scan",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-122",
+      "name": "Solar System",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-123",
+      "name": "Robot Repair",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-124",
+      "name": "Secret Shop",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-125",
+      "name": "Robot Repair ATLAS",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "atlas_portal2",
+        "related_targets": [
+          "atlas_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-126",
+      "name": "Personality cores — Slingshot",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-127",
+      "name": "Stick figure archers",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-128",
+      "name": "Robot dog",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-129",
+      "name": "Shopkeeper — vérifier identité",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-130",
+      "name": "Longbow arrow",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-131",
+      "name": "Slingshot core",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-132",
+      "name": "Xortex player shot",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-133",
+      "name": "Xortex enemy shot",
+      "source": "The Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-134",
+      "name": "Robot de démonstration — variantes à identifier",
+      "source": "Aperture Hand Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-135",
+      "name": "Salle de démonstration",
+      "source": "Aperture Hand Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-136",
+      "name": "Zone de tests gestuels",
+      "source": "Aperture Hand Lab",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-137",
+      "name": "Gordon HEV",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-138",
+      "name": "Scientifiques",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-139",
+      "name": "Gardes",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "barney_blueshift",
+        "related_targets": [
+          "barney_blueshift"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      }
+    },
+    {
+      "id": "EXT-140",
+      "name": "HECU",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      }
+    },
+    {
+      "id": "EXT-141",
+      "name": "Vortigaunt",
+      "source": "Half-Life Source",
+      "exact_name_matches": [
+        {
+          "id": "vortigaunt_hl2",
+          "category": "character · Half-Life 2 · à documenter",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "vortigaunt_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "version_decision": "port_resource_comparison_required"
+    },
+    {
+      "id": "EXT-142",
+      "name": "Headcrab",
+      "source": "Half-Life Source",
+      "exact_name_matches": [
+        {
+          "id": "headcrab_hl1",
+          "category": "character · Half-Life · à documenter",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "headcrab_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "version_decision": "port_resource_comparison_required"
+    },
+    {
+      "id": "EXT-143",
+      "name": "Zombie",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      }
+    },
+    {
+      "id": "EXT-144",
+      "name": "Gargantua",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": {
+        "target": "gargantua_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      }
+    },
+    {
+      "id": "EXT-145",
+      "name": "Gonarch",
+      "source": "Half-Life Source",
+      "exact_name_matches": [
+        {
+          "id": "gonarch_hl1",
+          "category": "boss · Half-Life 1998 · released_reference",
+          "png_count": 2
+        }
+      ],
+      "comparison": {
+        "target": "gonarch_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "version_decision": "port_resource_comparison_required"
+    },
+    {
+      "id": "EXT-146",
+      "name": "Nihilanth",
+      "source": "Half-Life Source",
+      "exact_name_matches": [
+        {
+          "id": "nihilanth_hl1",
+          "category": "boss · Half-Life 1998 · released_reference",
+          "png_count": 1
+        }
+      ],
+      "comparison": {
+        "target": "nihilanth_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "version_decision": "port_resource_comparison_required"
+    },
+    {
+      "id": "EXT-147",
+      "name": "Eau Source",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "EXT-148",
+      "name": "Effets physiques Source",
+      "source": "Half-Life Source",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-01",
+      "name": "Olga",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-02",
+      "name": "The Scientist",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-03",
+      "name": "Russell's drone",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-04",
+      "name": "Bloater",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-05",
+      "name": "Revived Zombie",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-06",
+      "name": "Xen Clam",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-07",
+      "name": "Xen Cougher",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-08",
+      "name": "Antlion Grub",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-09",
+      "name": "Antlion Spitter",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-10",
+      "name": "Combine Worker",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "HLA-SRC-11",
+      "name": "Barnacle HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "barnacle_hl1"
+    },
+    {
+      "id": "HLA-SRC-12",
+      "name": "Snark HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "snark_hl1"
+    },
+    {
+      "id": "HLA-SRC-13",
+      "name": "Tentacle HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "tentacles_blastpit_hl1"
+    },
+    {
+      "id": "HLA-SRC-14",
+      "name": "City Scanner HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "city_scanner_hl2"
+    },
+    {
+      "id": "HLA-SRC-15",
+      "name": "Civil Protection HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "civil_protection_hl2"
+    },
+    {
+      "id": "HLA-SRC-16",
+      "name": "Combine Advisor HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "advisor_extraction_ep2"
+    },
+    {
+      "id": "HLA-SRC-17",
+      "name": "Combine Dropship HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "dropship_hl2"
+    },
+    {
+      "id": "HLA-SRC-18",
+      "name": "Hunter-Chopper HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "hunter_chopper_hl2"
+    },
+    {
+      "id": "HLA-SRC-19",
+      "name": "Manhack HLA",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "manhack_hl2"
+    },
+    {
+      "id": "HLA-SRC-20",
+      "name": "Fast Zombie HLA — contenu coupé",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "P2-SRC-01",
+      "name": "Mine de sel — fin Mass and Velocity",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "P2-SRC-02",
+      "name": "Usine de ponts de lumière",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "P2-SRC-03",
+      "name": "Puits de tests coopératifs",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "P2-SRC-04",
+      "name": "Annexe de relaxation étendue",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "STG_EXT_PORTAL2_COOP_VAULT"
+    },
+    {
+      "id": "P2-SRC-05",
+      "name": "Section F de fabrication des tourelles",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "STG_EXT_PORTAL2_TURRET_FACTORY"
+    },
+    {
+      "id": "P2-SRC-06",
+      "name": "Quai Borealis — ancien Aperture",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-01",
+      "name": "Team9",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-02",
+      "name": "The Hill",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-03",
+      "name": "Basement",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-04",
+      "name": "Datacore",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "EXT-004"
+    },
+    {
+      "id": "GS-SRC-05",
+      "name": "Debris",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-06",
+      "name": "Office",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-07",
+      "name": "Signal",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-08",
+      "name": "Skirmish",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-09",
+      "name": "Snark Pit",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "EXT-009"
+    },
+    {
+      "id": "GS-SRC-10",
+      "name": "Stalkyard",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "EXT-010"
+    },
+    {
+      "id": "GS-SRC-11",
+      "name": "Water Canal",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-12",
+      "name": "Waypoint",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-13",
+      "name": "Osprey — Incoming",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-14",
+      "name": "Laboratoire médical",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-15",
+      "name": "Hauts-fourneaux",
+      "source": "Opposing Force",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-16",
+      "name": "Hazard Course PC",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-17",
+      "name": "Laboratoires H-E",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-18",
+      "name": "Ascenseur secteur G",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "GS-SRC-19",
+      "name": "Canal de drainage",
+      "source": "Blue Shift",
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-01",
+      "name": "Halls3",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-02",
+      "name": "Avalon",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-03",
+      "name": "Blue Meanie",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-04",
+      "name": "Kandy Base",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-05",
+      "name": "Kandy One",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-06",
+      "name": "Lost Outpost",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-07",
+      "name": "Paradox Park",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-08",
+      "name": "Repent",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-09",
+      "name": "Rubble",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-10",
+      "name": "Untimely Demise",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-11",
+      "name": "Waste Disposal",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-12",
+      "name": "Xen Dance",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-13",
+      "name": "Black Mesa Biodomes",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-14",
+      "name": "Chasm",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-15",
+      "name": "Crash Site",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-16",
+      "name": "Gun Yard",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-17",
+      "name": "Hydro-Electric Dam",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-18",
+      "name": "HairBall",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-19",
+      "name": "Mortar",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-20",
+      "name": "Paradox Park - The Command Point Issue",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-21",
+      "name": "Power Struggle",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-22",
+      "name": "Repentagram x2",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-23",
+      "name": "The Wonderland",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-24",
+      "name": "Xen Dance",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "MP-SRC-12"
+    },
+    {
+      "id": "MP-SRC-25",
+      "name": "Water Gate",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-26",
+      "name": "Lockdown",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "EXT-020"
+    },
+    {
+      "id": "MP-SRC-27",
+      "name": "Truss Bridge",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-28",
+      "name": "Collapse City",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-29",
+      "name": "Sunset Coast",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-30",
+      "name": "Grit Lake",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-31",
+      "name": "Lost Town",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-32",
+      "name": "Dark Fortress",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-33",
+      "name": "Station C17",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-34",
+      "name": "Nexus Building",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-35",
+      "name": "Silent Sanctuary",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-36",
+      "name": "Steam Lab",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": "EXT-025"
+    },
+    {
+      "id": "MP-SRC-37",
+      "name": "Combine's Nest",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    },
+    {
+      "id": "MP-SRC-38",
+      "name": "Last Garden",
+      "source": null,
+      "exact_name_matches": [],
+      "comparison": null
+    }
+  ],
+  "version_decision_counts": {
+    "archive_revision_comparison_required": 1,
+    "map_revision_comparison_required": 2,
+    "same_release_identity_candidate": 4,
+    "separate_remake_candidate": 14,
+    "port_resource_comparison_required": 4
+  }
+}

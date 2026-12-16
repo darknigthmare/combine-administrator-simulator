@@ -1,0 +1,1646 @@
+{
+  "method": "Exact variant label matching only; not equivalent to historical state audit or visual certification",
+  "counts": {
+    "families": 66,
+    "states": 195,
+    "exact_variant_link": 27,
+    "without_exact_variant_link": 168,
+    "unmapped_candidates": 47
+  },
+  "rows": [
+    {
+      "id": "proj_rpg_rocket_hl1",
+      "name": "Roquette RPG — modèle HL1",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_rpg_rocket_hl1_h.png"
+          ]
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_mp5_grenade_hl1",
+      "name": "Grenade secondaire MP5",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261125_l/goldsrc/proj_mp5_grenade_hl1_body_l.png"
+          ]
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_hand_grenade_hl1",
+      "name": "Grenade à main HL1",
+      "required_states": [
+        {
+          "state": "thrown",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_hand_grenade_hl1_h.png"
+          ]
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_crossbow_bolt_hl1",
+      "name": "Carreau d’arbalète HL1",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_crossbow_bolt_hl1_h.png"
+          ]
+        },
+        {
+          "state": "embedded",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_hornet_hl1",
+      "name": "Frelon biologique Hivehand / Alien Grunt",
+      "required_states": [
+        {
+          "state": "red_type",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_hornet_hl1_h.png"
+          ]
+        },
+        {
+          "state": "orange_type",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_bullsquid_spit_hl1",
+      "name": "Crachat du Bullsquid",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_bullsquid_spit_hl1_h.png"
+          ]
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_bullsquid_spit_impact_hl1",
+      "name": "Impact du crachat Bullsquid",
+      "required_states": [
+        {
+          "state": "impact_start",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact_end",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/goldsrc/fx_bullsquid_spit_impact_hl1_impact_decal_spit1_l.png",
+          "variant": "impact_decal_spit1",
+          "visual_state_id": null
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_controller_orb_hl1",
+      "name": "Orbes de l’Alien Controller",
+      "required_states": [
+        {
+          "state": "energy_ball",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_controller_orb_hl1_h.png"
+          ]
+        },
+        {
+          "state": "head_ball",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_nihilanth_energy_hl1",
+      "name": "Décharge du Nihilanth",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/proj_nihilanth_energy_hl1_body_k.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_nihilanth_teleport_hl1",
+      "name": "Orbe de téléportation Nihilanth",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "teleport_arrival",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/proj_nihilanth_teleport_hl1_body_k.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_gonarch_mortar_hl1",
+      "name": "Mortier organique Gonarch",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_gonarch_mortar_hl1_h.png"
+          ]
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "debris",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_snark_hl1",
+      "name": "Snark lancé",
+      "required_states": [
+        {
+          "state": "thrown",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_snark_hl1_h.png"
+          ]
+        },
+        {
+          "state": "landing",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_satchel_hl1",
+      "name": "Charge télécommandée lancée",
+      "required_states": [
+        {
+          "state": "thrown",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "landed",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "detonation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_tripmine_laser_hl1",
+      "name": "Rayon de mine laser HL1",
+      "required_states": [
+        {
+          "state": "beam",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "broken",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/fx_tripmine_laser_hl1_beam_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "beam"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_gauss_beam_hl1",
+      "name": "Rayon Tau / Gauss",
+      "required_states": [
+        {
+          "state": "primary",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_i/effects/fx_gauss_primary_hl1_i.png"
+          ]
+        },
+        {
+          "state": "charged",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_gauss_beam_hl1_charged_o.png",
+          "variant": null,
+          "visual_state_id": "charged"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_gauss_beam_hl1_impact_hotglow_o.png",
+          "variant": null,
+          "visual_state_id": "impact"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_gauss_beam_hl1_charged_v2_o.png",
+          "variant": null,
+          "visual_state_id": "charged"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_gluon_beam_hl1",
+      "name": "Faisceau Gluon / Egon",
+      "required_states": [
+        {
+          "state": "beam",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "tip",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "fade",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/fx_gluon_beam_hl1_beam_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "beam"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_gluon_beam_hl1_tip_xspark1_o.png",
+          "variant": null,
+          "visual_state_id": "tip"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_gluon_beam_hl1_fade_flare_o.png",
+          "variant": null,
+          "visual_state_id": "fade"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_vortigaunt_zap_hl1",
+      "name": "Décharge Vortigaunt HL1",
+      "required_states": [
+        {
+          "state": "charge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "zap",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/fx_vortigaunt_zap_hl1_h.png"
+          ]
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_houndeye_sonic_ring_hl1",
+      "name": "Double anneau sonique Houndeye",
+      "required_states": [
+        {
+          "state": "solo_ring",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/fx_houndeye_sonic_ring_hl1_h.png"
+          ]
+        },
+        {
+          "state": "pack_color_variants",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "dissipation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_houndeye_sonic_ring_hl1_pack2_o.png",
+          "variant": null,
+          "visual_state_id": "pack_color_variants"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_houndeye_sonic_ring_hl1_pack4_o.png",
+          "variant": null,
+          "visual_state_id": "pack_color_variants"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_houndeye_sonic_ring_hl1_pack4_v2_o.png",
+          "variant": null,
+          "visual_state_id": "pack_color_variants"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_gargantua_flame_hl1",
+      "name": "Jets de flamme Gargantua",
+      "required_states": [
+        {
+          "state": "flame_start",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "flame_sustain",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "flame_end",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_gargantua_flame_hl1_flame_sustain_k.png",
+          "variant": null,
+          "visual_state_id": "flame_sustain"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_gargantua_stomp_hl1",
+      "name": "Onde au sol Gargantua",
+      "required_states": [
+        {
+          "state": "ground_wave",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "ground_impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_gargantua_stomp_hl1_ground_wave_particle_k.png",
+          "variant": null,
+          "visual_state_id": "ground_wave"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_bullet_tracer_hl1",
+      "name": "Traceur balistique GoldSrc",
+      "required_states": [
+        {
+          "state": "trace",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "wall_impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_shock_bolt_opfor",
+      "name": "Décharge Shock Roach / Shock Trooper",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/proj_shock_bolt_opfor_body_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_spore_opfor",
+      "name": "Spore du Spore Launcher",
+      "required_states": [
+        {
+          "state": "direct",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_spore_opfor_h.png"
+          ]
+        },
+        {
+          "state": "bounce",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_displacer_orb_opfor",
+      "name": "Orbe Displacer",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "displacement",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/goldsrc/proj_displacer_orb_opfor_body_resource_study_l.png",
+          "variant": "body_resource_study",
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_pit_drone_spine_opfor",
+      "name": "Épine Pit Drone",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_pit_drone_spine_opfor_h.png"
+          ]
+        },
+        {
+          "state": "embedded",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_voltigore_orb_opfor",
+      "name": "Décharge Voltigore",
+      "required_states": [
+        {
+          "state": "charge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/proj_voltigore_orb_opfor_charge_k.png",
+          "variant": null,
+          "visual_state_id": "charge"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_pit_worm_beam_opfor",
+      "name": "Faisceau oculaire Pit Worm",
+      "required_states": [
+        {
+          "state": "charge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "beam",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_pit_worm_beam_opfor_beam_k.png",
+          "variant": null,
+          "visual_state_id": "beam"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_gene_worm_spit_opfor",
+      "name": "Projection Gene Worm",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/goldsrc/proj_gene_worm_spit_opfor_cloud_resource_study_l.png",
+          "variant": "cloud_resource_study",
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_gonome_gut_opfor",
+      "name": "Projectile organique Gonome",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_rpg_rocket_hl2",
+      "name": "Missile RPG — modèle HL2",
+      "required_states": [
+        {
+          "state": "launch",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "flight",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_smg_grenade_hl2",
+      "name": "Grenade secondaire SMG1",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/projectile_smg1_grenade_hl2_f.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_hand_grenade_hl2",
+      "name": "Grenade à fragmentation HL2",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_hand_grenade_hl2_h.png"
+          ]
+        },
+        {
+          "state": "armed",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "detonation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_crossbow_bolt_hl2",
+      "name": "Carreau incandescent HL2",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_crossbow_bolt_hl2_h.png"
+          ]
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "embedded",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/projectile_crossbow_bolt_hl2_f.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_ar2_energy_ball_hl2",
+      "name": "Orbe d’énergie secondaire AR2",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_ar2_energy_ball_hl2_h.png"
+          ]
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "bounce",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "dissolve",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/projectile_ar2_ball_f.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_bugbait_hl2",
+      "name": "Phéropode lancé",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "rupture",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "signal",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/proj_bugbait_hl2_body_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_apc_missile_hl2",
+      "name": "Missile APC",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_helicopter_bomb_hl2",
+      "name": "Bombe Hunter-Chopper",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_helicopter_bomb_hl2_h.png"
+          ]
+        },
+        {
+          "state": "armed",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "detonation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_hunter_flechette_ep2",
+      "name": "Fléchette explosive Hunter",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_hunter_flechette_ep2_h.png"
+          ]
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "stuck",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "explosion",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/projectile_hunter_flechette_f.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_antlion_worker_spit_ep2",
+      "name": "Crachat de Fourmilion ouvrier",
+      "required_states": [
+        {
+          "state": "large",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "medium",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "small",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_magnusson_device_ep2",
+      "name": "Dispositif Magnusson",
+      "required_states": [
+        {
+          "state": "held",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "thrown",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "attached",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "detonation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/proj_magnusson_device_ep2_held_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "held"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_ar2_tracer_hl2",
+      "name": "Traceur de tir primaire AR2",
+      "required_states": [
+        {
+          "state": "trace",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "muzzle",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_ar2_tracer_hl2_trace_k.png",
+          "variant": null,
+          "visual_state_id": "trace"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_strider_warp_hl2",
+      "name": "Canon lourd Strider",
+      "required_states": [
+        {
+          "state": "charge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "shot",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_gunship_tracer_hl2",
+      "name": "Traceur bleu Gunship",
+      "required_states": [
+        {
+          "state": "trace",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "muzzle",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_gunship_tracer_hl2_trace_k.png",
+          "variant": null,
+          "visual_state_id": "trace"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_vortigaunt_zap_hl2",
+      "name": "Décharge Vortigaunt — épisodes",
+      "required_states": [
+        {
+          "state": "charge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "beam",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/fx/fx_vortigaunt_zap_episodic_beam_o.png",
+          "variant": null,
+          "visual_state_id": "beam"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_strider_tracer_hl2",
+      "name": "Traceur de canon léger Strider",
+      "required_states": [
+        {
+          "state": "trace",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_strider_tracer_hl2_trace_k.png",
+          "variant": null,
+          "visual_state_id": "trace"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_energy_pellet_portal1",
+      "name": "Boulette d’énergie haute puissance",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_energy_pellet_portal1_h.png"
+          ]
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "bounce",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "dissipation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_rocket_turret_missile_portal1",
+      "name": "Roquette Rocket Turret",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/proj_rocket_turret_missile_portal1_body_k.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_portal_blue_portal1",
+      "name": "Portail bleu Portal 1",
+      "required_states": [
+        {
+          "state": "opening",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "active_rim",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/fx_portal_blue_portal1_h.png"
+          ]
+        },
+        {
+          "state": "closing",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_portal_orange_portal1",
+      "name": "Portail orange Portal 1",
+      "required_states": [
+        {
+          "state": "opening",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "active_rim",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_i/effects/fx_portal_orange_active_rim_portal1_i.png"
+          ]
+        },
+        {
+          "state": "closing",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_portals_coop_portal2",
+      "name": "Portails de coopération ATLAS / P-body",
+      "required_states": [
+        {
+          "state": "atlas_blue",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "atlas_purple",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "pbody_yellow",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "pbody_red",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_portals_coop_portal2_atlas_blue_k.png",
+          "variant": null,
+          "visual_state_id": "atlas_blue"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_portals_coop_portal2_atlas_purple_k.png",
+          "variant": null,
+          "visual_state_id": "atlas_purple"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_portals_coop_portal2_pbody_red_k.png",
+          "variant": null,
+          "visual_state_id": "pbody_red"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_portals_coop_portal2_pbody_yellow_k.png",
+          "variant": null,
+          "visual_state_id": "pbody_yellow"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_thermal_beam_portal2",
+      "name": "Faisceau de découragement thermique",
+      "required_states": [
+        {
+          "state": "beam",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/fx_thermal_beam_portal2_h.png",
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/fx_thermal_beam_portal2_v2_h.png"
+          ]
+        },
+        {
+          "state": "source",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_hard_light_bridge_portal2",
+      "name": "Pont de lumière solide",
+      "required_states": [
+        {
+          "state": "surface",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/fx_hard_light_bridge_portal2_h.png"
+          ]
+        },
+        {
+          "state": "leading_edge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "ending_edge",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_excursion_funnel_portal2",
+      "name": "Tunnel d’excursion",
+      "required_states": [
+        {
+          "state": "normal",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "reverse",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/fx_excursion_funnel_portal2_normal_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "normal"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/fx_excursion_funnel_portal2_reverse_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "reverse"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_repulsion_gel_portal2",
+      "name": "Goutte de gel répulsif",
+      "required_states": [
+        {
+          "state": "droplet",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_repulsion_gel_portal2_h.png"
+          ]
+        },
+        {
+          "state": "splash",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "puddle",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_propulsion_gel_portal2",
+      "name": "Goutte de gel propulsif",
+      "required_states": [
+        {
+          "state": "droplet",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_propulsion_gel_portal2_h.png"
+          ]
+        },
+        {
+          "state": "splash",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "puddle",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_conversion_gel_portal2",
+      "name": "Goutte de gel de conversion",
+      "required_states": [
+        {
+          "state": "droplet",
+          "exact_variant_candidates": [
+            "assets/resonance/candidates/continuation_20261124_h/projectiles/proj_conversion_gel_portal2_h.png"
+          ]
+        },
+        {
+          "state": "splash",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "puddle",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "proj_aperture_bomb_portal2",
+      "name": "Bombe Aperture de Wheatley",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "flight",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "explosion",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/proj_aperture_bomb_portal2_body_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_combine_grenade_hla",
+      "name": "Grenade Combine HLA",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "armed",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "detonation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/proj_combine_grenade_hla_body_k.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_xen_grenade_hla",
+      "name": "Grenade Xen HLA",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "armed",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "detonation",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/proj_xen_grenade_hla_body_k.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_reviver_discharge_hla",
+      "name": "Décharge du Reviver / Lightning Dog",
+      "required_states": [
+        {
+          "state": "charge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "discharge",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/source_fx/fx_reviver_discharge_hla_discharge_l.png",
+          "variant": null,
+          "visual_state_id": "discharge"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_antlion_spit_hla",
+      "name": "Projectile de Fourmilion HLA",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [],
+      "certified": false
+    },
+    {
+      "id": "fx_deskjob_turret_tracer",
+      "name": "Effets de tir de tourelle électroménagère",
+      "required_states": [
+        {
+          "state": "muzzle",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trace",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_deskjob_turret_tracer_muzzle_k.png",
+          "variant": null,
+          "visual_state_id": "muzzle"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "device_tripmine_hl1",
+      "name": "Mine laser HL1 — boîtier posé",
+      "required_states": [
+        {
+          "state": "body",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "placement",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "armed",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trigger_or_deactivation",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "detonation_if_applicable",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/device_tripmine_hl1_body_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "body"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "proj_headcrab_canister_hl2",
+      "name": "Capsule de headcrabs — HL2",
+      "required_states": [
+        {
+          "state": "flight",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trail",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "opening",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/effects/proj_headcrab_canister_hl2_opening_resumed_j.png",
+          "variant": null,
+          "visual_state_id": "opening"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_pistol_fire_hl2",
+      "name": "Effets du tir de pistolet — HL2",
+      "required_states": [
+        {
+          "state": "muzzle",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "trace_if_visible_in_reference",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "impact",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "fade",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/source_fx/fx_pistol_fire_hl2_muzzle_l.png",
+          "variant": null,
+          "visual_state_id": "muzzle"
+        }
+      ],
+      "certified": false
+    },
+    {
+      "id": "fx_portals_solo_portal2",
+      "name": "Portails solo de Chell — Portal 2",
+      "required_states": [
+        {
+          "state": "blue",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "orange",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "emission",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "arrival",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "opening",
+          "exact_variant_candidates": []
+        },
+        {
+          "state": "closing",
+          "exact_variant_candidates": []
+        }
+      ],
+      "unmapped_candidates": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_portals_solo_portal2_blue_k.png",
+          "variant": null,
+          "visual_state_id": "blue"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/effects/fx_portals_solo_portal2_orange_k.png",
+          "variant": null,
+          "visual_state_id": "orange"
+        }
+      ],
+      "certified": false
+    }
+  ]
+}
