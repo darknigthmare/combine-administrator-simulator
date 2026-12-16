@@ -4817,3 +4817,6 @@ Complément archives : 81 notices et 11 révisions rapprochées par identifiant 
 
 
 [Contrôle des noms des 529 pistes](data/expansion_identity_name_review_20261216.json) : 25 correspondances nominales historiques et 504 sans correspondance exacte. Aucun rapprochement nominal ne prouve une identité de version ni une présence physique.
+
+
+Les 25 collisions nominales sont réparties en 14 candidats remake Black Mesa, 4 comparaisons de portage Source, 4 identités de publication HL25 possibles, 2 comparaisons de révision Deathmatch et 1 comparaison d’archive. Aucun alias physique ni suppression automatique.
