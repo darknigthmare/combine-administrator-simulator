@@ -3525,14 +3525,16 @@
       "name": "boot_camp",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "documented_multiplayer_map",
       "physical_presence": "unknown",
       "name_collision": {
         "other_ids": [
           "AUD-042"
         ],
         "decision": "Sources distinctes : ne pas fusionner automatiquement"
-      }
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-002",
@@ -3541,8 +3543,10 @@
       "name": "bounce",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-003",
@@ -3551,14 +3555,16 @@
       "name": "crossfire",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "documented_multiplayer_map",
       "physical_presence": "unknown",
       "name_collision": {
         "other_ids": [
           "AUD-070"
         ],
         "decision": "Sources distinctes : ne pas fusionner automatiquement"
-      }
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-004",
@@ -3567,8 +3573,10 @@
       "name": "datacore",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-005",
@@ -3577,8 +3585,10 @@
       "name": "frenzy",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-006",
@@ -3587,8 +3597,10 @@
       "name": "gasworks",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-007",
@@ -3597,8 +3609,10 @@
       "name": "lambda_bunker",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-008",
@@ -3607,8 +3621,10 @@
       "name": "rapidcore",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-009",
@@ -3617,8 +3633,10 @@
       "name": "snark_pit",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-010",
@@ -3627,8 +3645,10 @@
       "name": "stalkyard",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-011",
@@ -3637,8 +3657,10 @@
       "name": "subtransit",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-012",
@@ -3647,8 +3669,10 @@
       "name": "undertow",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-013",
@@ -3657,8 +3681,10 @@
       "name": "outcry",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "not_listed_needs_evidence",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Outcry absent de la liste consultée ; ne pas conclure à une carte officielle."
     },
     {
       "id": "EXT-014",
@@ -3670,14 +3696,16 @@
         "note": "Doublon de EXT-019 ; édition HL25"
       },
       "status": "related_existing_target",
-      "reference_status": "to_verify",
+      "reference_status": "documented_multiplayer_map",
       "physical_presence": "unknown",
       "name_collision": {
         "other_ids": [
           "EXT-019"
         ],
         "decision": "Sources distinctes : ne pas fusionner automatiquement"
-      }
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-015",
@@ -3689,14 +3717,16 @@
         "note": "Doublon de EXT-017 ; édition HL25"
       },
       "status": "related_existing_target",
-      "reference_status": "to_verify",
+      "reference_status": "documented_multiplayer_map",
       "physical_presence": "unknown",
       "name_collision": {
         "other_ids": [
           "EXT-017"
         ],
         "decision": "Sources distinctes : ne pas fusionner automatiquement"
-      }
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-016",
@@ -3708,8 +3738,10 @@
         "note": "Alias confirmé"
       },
       "status": "related_existing_target",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-017",
@@ -3721,14 +3753,16 @@
         "note": "Alias confirmé"
       },
       "status": "related_existing_target",
-      "reference_status": "to_verify",
+      "reference_status": "documented_multiplayer_map",
       "physical_presence": "unknown",
       "name_collision": {
         "other_ids": [
           "EXT-015"
         ],
         "decision": "Sources distinctes : ne pas fusionner automatiquement"
-      }
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-018",
@@ -3740,8 +3774,10 @@
         "note": "Alias confirmé"
       },
       "status": "related_existing_target",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-019",
@@ -3753,14 +3789,16 @@
         "note": "Alias confirmé"
       },
       "status": "related_existing_target",
-      "reference_status": "to_verify",
+      "reference_status": "documented_multiplayer_map",
       "physical_presence": "unknown",
       "name_collision": {
         "other_ids": [
           "EXT-014"
         ],
         "decision": "Sources distinctes : ne pas fusionner automatiquement"
-      }
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
     },
     {
       "id": "EXT-020",
