@@ -4748,3 +4748,8 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 <!-- END_APPENDED_CUT_CONTENT_20261127_P -->
+
+
+### Revue Portal 2 — 16 décembre
+
+[Parcours coopératifs et campagne](chapters/franchise_portal2_source_review_20261216.md) : 15 pistes annotées avec sources, six sous-zones supplémentaires à rapprocher. Aucun BSP ni PNG relu.
