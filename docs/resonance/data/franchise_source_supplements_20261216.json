@@ -12,7 +12,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-02",
@@ -25,7 +26,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-03",
@@ -38,7 +40,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-04",
@@ -51,7 +54,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-05",
@@ -64,7 +68,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-06",
@@ -77,7 +82,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-07",
@@ -90,7 +96,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-08",
@@ -103,7 +110,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-09",
@@ -116,7 +124,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-10",
@@ -129,7 +138,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-11",
@@ -142,7 +152,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "barnacle_hl1",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-12",
@@ -155,7 +168,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "snark_hl1",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-13",
@@ -168,7 +184,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "tentacles_blastpit_hl1",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-14",
@@ -181,7 +200,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "city_scanner_hl2",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-15",
@@ -194,7 +216,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "civil_protection_hl2",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-16",
@@ -207,7 +232,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "advisor_extraction_ep2",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-17",
@@ -220,7 +248,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "dropship_hl2",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-18",
@@ -233,7 +264,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "hunter_chopper_hl2",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-19",
@@ -246,7 +280,10 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "manhack_hl2",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "HLA-SRC-20",
@@ -259,7 +296,8 @@
       "chapter": "franchise_hla_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "P2-SRC-01",
@@ -270,7 +308,8 @@
       "chapter": "franchise_portal2_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "P2-SRC-02",
@@ -281,7 +320,8 @@
       "chapter": "franchise_portal2_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "P2-SRC-03",
@@ -292,7 +332,8 @@
       "chapter": "franchise_portal2_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "P2-SRC-04",
@@ -303,7 +344,10 @@
       "chapter": "franchise_portal2_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "STG_EXT_PORTAL2_COOP_VAULT",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "P2-SRC-05",
@@ -314,7 +358,10 @@
       "chapter": "franchise_portal2_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "STG_EXT_PORTAL2_TURRET_FACTORY",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "P2-SRC-06",
@@ -325,7 +372,8 @@
       "chapter": "franchise_portal2_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-01",
@@ -337,7 +385,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-02",
@@ -349,7 +398,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-03",
@@ -361,7 +411,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-04",
@@ -373,7 +424,10 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "EXT-004",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-05",
@@ -385,7 +439,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-06",
@@ -397,7 +452,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-07",
@@ -409,7 +465,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-08",
@@ -421,7 +478,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-09",
@@ -433,7 +491,10 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "EXT-009",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-10",
@@ -445,7 +506,10 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "EXT-010",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-11",
@@ -457,7 +521,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-12",
@@ -469,7 +534,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-13",
@@ -481,7 +547,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-14",
@@ -493,7 +560,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-15",
@@ -505,7 +573,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-16",
@@ -517,7 +586,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-17",
@@ -529,7 +599,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-18",
@@ -541,7 +612,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "GS-SRC-19",
@@ -553,7 +625,8 @@
       "chapter": "franchise_goldsrc_source_review_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-01",
@@ -565,7 +638,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-02",
@@ -577,7 +651,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "community_optional"
     },
     {
       "id": "MP-SRC-03",
@@ -589,7 +664,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-04",
@@ -601,7 +677,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-05",
@@ -613,7 +690,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-06",
@@ -625,7 +703,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-07",
@@ -637,7 +716,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-08",
@@ -649,7 +729,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-09",
@@ -661,7 +742,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-10",
@@ -673,7 +755,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-11",
@@ -685,7 +768,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-12",
@@ -697,7 +781,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-13",
@@ -709,7 +794,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-14",
@@ -721,7 +807,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-15",
@@ -733,7 +820,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-16",
@@ -745,7 +833,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-17",
@@ -757,7 +846,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-18",
@@ -769,7 +859,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-19",
@@ -781,7 +872,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-20",
@@ -793,7 +885,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-21",
@@ -805,7 +898,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-22",
@@ -817,7 +911,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-23",
@@ -829,7 +924,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-24",
@@ -841,7 +937,10 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "MP-SRC-12",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "franchise_candidate"
     },
     {
       "id": "MP-SRC-25",
@@ -853,7 +952,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-26",
@@ -865,7 +965,10 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "EXT-020",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-27",
@@ -877,7 +980,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-28",
@@ -889,7 +993,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-29",
@@ -901,7 +1006,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-30",
@@ -913,7 +1019,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-31",
@@ -925,7 +1032,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-32",
@@ -937,7 +1045,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-33",
@@ -949,7 +1058,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-34",
@@ -961,7 +1071,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-35",
@@ -973,7 +1084,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-36",
@@ -985,7 +1097,10 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "comparison_target": "EXT-025",
+      "comparison_status": "possible_cross_version_or_mode",
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-37",
@@ -997,7 +1112,8 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     },
     {
       "id": "MP-SRC-38",
@@ -1009,7 +1125,13 @@
       "chapter": "franchise_multiplayer_arcade_20261216.md",
       "physical_status": "unknown",
       "source_status": "secondary_reference_pending_primary",
-      "runtime_enabled": false
+      "runtime_enabled": false,
+      "scope": "arcade_proposed"
     }
-  ]
+  ],
+  "summary": {
+    "total": 83,
+    "comparison_links": 17,
+    "physical_confirmed": 0
+  }
 }
