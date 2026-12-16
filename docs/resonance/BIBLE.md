@@ -4768,3 +4768,8 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 ### Consolidation des revues — 16 décembre
 
 [Registre des 83 pistes complémentaires](data/franchise_source_supplements_20261216.json) : 17 comparaisons proposées. Total documentaire brut : 340 historiques + 446 pistes initiales + 83 compléments + 70 créations = 939. Aucun statut physique hérité. Avalon et Survivor restent des périmètres distincts.
+
+
+### Index transversal de production
+
+[Index unique des 939 entrées documentaires](data/franchise_master_index_20261216.json) : identifiants uniques contrôlés, 250 cibles avec candidat historique, 90 sans candidat enregistré, 529 pistes de présence inconnue et 70 concepts originaux. Les liens de rapprochement pointent vers des identifiants existants ; aucune certification visuelle implicite.
