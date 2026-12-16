@@ -2,6 +2,8 @@
 
 ## Addendum du 15–16 décembre 2026 — audit franchise
 
+[Revue des sources Half-Life: Alyx](chapters/franchise_hla_source_review_20261216.md) : 10 pistes annotées, 20 pistes complémentaires à rapprocher ; Fast Headcrab reclassé en archive proposée.
+
 [File nominative des 250 pistes sans rapprochement](production/FRANCHISE_UNRESOLVED_20261216.md), classée par jeu et preuve attendue. Les 180 parents possibles restent à valider.
 
 [Inventaire nominatif et file d’élargissement](chapters/franchise_audit_20261215.md) : 340 cibles historiques reproduites, dont 250 avec candidat et 90 sans PNG, et 298 pistes supplémentaires à rapprocher. Ces pistes ne sont pas déclarées manquantes avant vérification des alias, sources et fichiers. Aucun changement de gameplay ou de certification 1:1.
