@@ -3,7 +3,8 @@
   "counts": {
     "targets": 18,
     "with_png": 18,
-    "with_extension_contract": 16
+    "with_extension_contract": 16,
+    "with_any_contract": 18
   },
   "rows": [
     {
@@ -377,7 +378,15 @@
           "bytes": 471516
         }
       ],
-      "contract": null,
+      "contract": {
+        "identity_lock": "Modèle multijoueur officiel, avec yeux teintables; conserver sa silhouette publiée, sans armure inventée.",
+        "owner_id": "skeleton_hl25_multiplayer",
+        "source_game": "Half-Life Deathmatch — 25th Anniversary / Further Data",
+        "source_ids": [
+          "hl25_official"
+        ],
+        "file": "catalogue_extension_20261124.json"
+      },
       "certified": false
     },
     {
@@ -392,7 +401,15 @@
           "bytes": 516736
         }
       ],
-      "contract": null,
+      "contract": {
+        "identity_lock": "Reproduire le modèle multijoueur publié; ne pas substituer une illustration du comic à sa géométrie GoldSrc.",
+        "owner_id": "too_much_coffee_man_hl25_multiplayer",
+        "source_game": "Half-Life Deathmatch — 25th Anniversary / Further Data",
+        "source_ids": [
+          "hl25_official"
+        ],
+        "file": "catalogue_extension_20261124.json"
+      },
       "certified": false
     }
   ]
