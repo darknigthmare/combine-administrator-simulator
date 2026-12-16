@@ -2354,8 +2354,10 @@
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-200",
@@ -2364,8 +2366,10 @@
       "name": "The Cold Boot",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-201",
@@ -2374,8 +2378,10 @@
       "name": "The Return",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-202",
@@ -2384,8 +2390,10 @@
       "name": "The Surprise",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-203",
@@ -2400,8 +2408,10 @@
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-204",
@@ -2416,8 +2426,10 @@
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-205",
@@ -2432,8 +2444,10 @@
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-206",
@@ -2442,8 +2456,10 @@
       "name": "The Itch",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-207",
@@ -2458,8 +2474,10 @@
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-208",
@@ -2517,8 +2535,10 @@
       "name": "Team Building",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-213",
@@ -2527,8 +2547,10 @@
       "name": "Mass and Velocity",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-214",
@@ -2537,8 +2559,10 @@
       "name": "Hard-Light Surfaces",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-215",
@@ -2547,8 +2571,10 @@
       "name": "Excursion Funnels",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-216",
@@ -2557,8 +2583,10 @@
       "name": "Mobility Gels",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-217",
@@ -2570,8 +2598,10 @@
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
     },
     {
       "id": "AUD-218",
