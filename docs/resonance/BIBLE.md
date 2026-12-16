@@ -4758,3 +4758,8 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 ### Revue GoldSrc — 16 décembre
 
 [Deathmatch, PS2 et sous-zones de campagne](chapters/franchise_goldsrc_source_review_20261216.md) : 19 pistes annotées et 19 complémentaires ; Outcry non confirmé. Aucun BSP relu.
+
+
+### Revue multijoueur et arcade — 16 décembre
+
+[Cartes Deathmatch, CTF et Survivor](chapters/franchise_multiplayer_arcade_20261216.md) : 38 pistes supplémentaires, dont Avalon communautaire ; neuf pistes existantes annotées. Survivor est un périmètre proposé.
