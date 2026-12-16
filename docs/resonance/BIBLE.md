@@ -4820,3 +4820,6 @@ Complément archives : 81 notices et 11 révisions rapprochées par identifiant 
 
 
 Les 25 collisions nominales sont réparties en 14 candidats remake Black Mesa, 4 comparaisons de portage Source, 4 identités de publication HL25 possibles, 2 comparaisons de révision Deathmatch et 1 comparaison d’archive. Aucun alias physique ni suppression automatique.
+
+
+[Collisions internes par édition](data/expansion_same_edition_collisions_20261216.json) : 2 groupes, 4 entrées à examiner par identité et rôle avant fusion. Aucun dédoublonnage automatique.
