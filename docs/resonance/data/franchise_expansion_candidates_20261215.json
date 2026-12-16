@@ -293,8 +293,14 @@
       "source": "Half-Life 1998",
       "category": "stage",
       "name": "Surface Tension — falaise",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_HL1_SURFACE_DAM",
+        "related_targets": [
+          "STG_EXT_HL1_SURFACE_DAM"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -371,8 +377,14 @@
       "source": "Half-Life 1998",
       "category": "stage",
       "name": "Endgame — tram",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_01_HL1_TRAM",
+        "related_targets": [
+          "STG_01_HL1_TRAM"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -427,7 +439,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
     },
     {
       "id": "AUD-033",
@@ -437,7 +450,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
     },
     {
       "id": "AUD-034",
@@ -447,7 +461,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
     },
     {
       "id": "AUD-035",
@@ -1086,8 +1101,14 @@
       "source": "Half-Life 2",
       "category": "stage",
       "name": "Point Insertion — appartements",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_11_HL2_STATION",
+        "related_targets": [
+          "STG_11_HL2_STATION"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1212,8 +1233,14 @@
       "source": "Half-Life 2",
       "category": "stage",
       "name": "Our Benefactors — transport",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_16_HL2_CITADEL",
+        "related_targets": [
+          "STG_16_HL2_CITADEL"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1222,8 +1249,14 @@
       "source": "Half-Life 2",
       "category": "stage",
       "name": "Dark Energy — réacteur",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_16_HL2_CITADEL",
+        "related_targets": [
+          "STG_16_HL2_CITADEL"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1285,7 +1318,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
     },
     {
       "id": "AUD-111",
@@ -1295,7 +1329,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
     },
     {
       "id": "AUD-112",
@@ -1305,7 +1340,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
     },
     {
       "id": "AUD-113",
@@ -1315,7 +1351,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
     },
     {
       "id": "AUD-114",
@@ -1325,7 +1362,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
     },
     {
       "id": "AUD-115",
@@ -1335,7 +1373,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "synth"
     },
     {
       "id": "AUD-116",
@@ -1345,7 +1384,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "synth"
     },
     {
       "id": "AUD-117",
@@ -1365,8 +1405,14 @@
       "source": "Episode One",
       "category": "stage",
       "name": "Undue Alarm",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_17_EP1_CORE",
+        "related_targets": [
+          "STG_17_EP1_CORE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1510,7 +1556,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
     },
     {
       "id": "AUD-132",
@@ -1520,7 +1567,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
     },
     {
       "id": "AUD-133",
@@ -1530,7 +1578,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
     },
     {
       "id": "AUD-134",
@@ -1553,7 +1602,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "production_gate": "blocked_pending_identity_evidence"
     },
     {
       "id": "AUD-136",
@@ -1628,7 +1678,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "production_gate": "blocked_pending_identity_evidence"
     },
     {
       "id": "AUD-142",
@@ -1638,7 +1689,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "production_gate": "blocked_pending_identity_evidence"
     },
     {
       "id": "AUD-143",
@@ -1783,7 +1835,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
     },
     {
       "id": "AUD-156",
@@ -1793,7 +1846,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "equipment"
     },
     {
       "id": "AUD-157",
@@ -1803,7 +1857,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
     },
     {
       "id": "AUD-158",
@@ -1813,7 +1868,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "structure"
     },
     {
       "id": "AUD-159",
@@ -1823,7 +1879,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
     },
     {
       "id": "AUD-160",
@@ -1833,7 +1890,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
     },
     {
       "id": "AUD-161",
@@ -2098,8 +2156,14 @@
       "source": "Portal",
       "category": "stage",
       "name": "Salle de GLaDOS",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "glados_portal1",
+        "related_targets": [
+          "glados_portal1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2147,7 +2211,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "portrait"
     },
     {
       "id": "AUD-190",
@@ -2157,7 +2222,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "portrait"
     },
     {
       "id": "AUD-191",
@@ -2232,7 +2298,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
     },
     {
       "id": "AUD-197",
@@ -2242,7 +2309,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
     },
     {
       "id": "AUD-198",
@@ -2252,7 +2320,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
     },
     {
       "id": "AUD-199",
@@ -2302,8 +2371,14 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "The Escape",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_TURRET_FACTORY",
+        "related_targets": [
+          "STG_EXT_PORTAL2_TURRET_FACTORY"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2312,8 +2387,14 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "The Fall",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "related_targets": [
+          "STG_EXT_PORTAL2_OLD_APERTURE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2322,8 +2403,14 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "The Reunion",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "related_targets": [
+          "STG_EXT_PORTAL2_OLD_APERTURE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2342,8 +2429,14 @@
       "source": "Portal 2",
       "category": "stage",
       "name": "The Part Where He Kills You",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "wheatley_portal2",
+        "related_targets": [
+          "wheatley_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2660,8 +2753,14 @@
       "source": "Aperture Desk Job",
       "category": "vehicle",
       "name": "Toilettes armées — prototype",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "appliance_turret_deskjob",
+        "related_targets": [
+          "appliance_turret_deskjob"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2673,7 +2772,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
     },
     {
       "id": "AUD-239",
@@ -2683,7 +2783,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
     },
     {
       "id": "AUD-240",
@@ -2890,8 +2991,17 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Ouverture portail",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_portal_blue_portal1",
+        "related_targets": [
+          "fx_portal_blue_portal1",
+          "fx_portal_orange_portal1",
+          "fx_portals_solo_portal2",
+          "fx_portals_coop_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2900,8 +3010,17 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Fermeture portail",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_portal_blue_portal1",
+        "related_targets": [
+          "fx_portal_blue_portal1",
+          "fx_portal_orange_portal1",
+          "fx_portals_solo_portal2",
+          "fx_portals_coop_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2910,8 +3029,16 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Gel — éclaboussure",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_repulsion_gel_portal2",
+        "related_targets": [
+          "proj_repulsion_gel_portal2",
+          "proj_propulsion_gel_portal2",
+          "proj_conversion_gel_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2920,8 +3047,16 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Gel — surface persistante",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_repulsion_gel_portal2",
+        "related_targets": [
+          "proj_repulsion_gel_portal2",
+          "proj_propulsion_gel_portal2",
+          "proj_conversion_gel_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3651,8 +3786,14 @@
       "source": "HL Deathmatch",
       "category": "character",
       "name": "barney",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "barney_blueshift",
+        "related_targets": [
+          "barney_blueshift"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -3667,8 +3808,14 @@
       "source": "HL Deathmatch",
       "category": "character",
       "name": "gina",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gina_decay",
+        "related_targets": [
+          "gina_decay"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3677,8 +3824,14 @@
       "source": "HL Deathmatch",
       "category": "character",
       "name": "gordon",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gordon_hl1",
+        "related_targets": [
+          "gordon_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3697,8 +3850,14 @@
       "source": "HL Deathmatch",
       "category": "character",
       "name": "hgrunt",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "related_targets": [
+          "hecu_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3727,8 +3886,14 @@
       "source": "HL Deathmatch",
       "category": "character",
       "name": "scientist",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3737,8 +3902,14 @@
       "source": "HL Deathmatch",
       "category": "character",
       "name": "zombie",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "related_targets": [
+          "zombie_hl2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4026,8 +4197,14 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Scientifique homme",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4291,7 +4468,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "interactive_flora"
     },
     {
       "id": "EXT-075",
@@ -4980,8 +5158,14 @@
       "source": "The Lab",
       "category": "character",
       "name": "Robot Repair ATLAS",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "atlas_portal2",
+        "related_targets": [
+          "atlas_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -5023,7 +5207,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "production_gate": "blocked_pending_identity_evidence"
     },
     {
       "id": "EXT-130",
@@ -5119,8 +5304,14 @@
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Scientifiques",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -5129,8 +5320,14 @@
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Gardes",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "barney_blueshift",
+        "related_targets": [
+          "barney_blueshift"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -5277,7 +5474,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "environment_fx"
     },
     {
       "id": "EXT-148",
@@ -5287,7 +5485,8 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "proposed_category": "physics_fx"
     }
   ],
   "exact_name_collisions": [
@@ -5605,8 +5804,9 @@
   "summary": {
     "total": 446,
     "related": 16,
-    "possible_parent": 154,
-    "unverified": 276,
-    "collision_groups": 25
+    "possible_parent": 180,
+    "unverified": 250,
+    "collision_groups": 25,
+    "proposed_category_corrections": 29
   }
 }
