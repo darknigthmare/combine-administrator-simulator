@@ -4773,3 +4773,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 ### Index transversal de production
 
 [Index unique des 939 entrées documentaires](data/franchise_master_index_20261216.json) : identifiants uniques contrôlés, 250 cibles avec candidat historique, 90 sans candidat enregistré, 529 pistes de présence inconnue et 70 concepts originaux. Les liens de rapprochement pointent vers des identifiants existants ; aucune certification visuelle implicite.
+
+
+[Contrats du lot P1 — 17 cibles commercialisées sans PNG](production/P1_RELEASED_ASSET_CONTRACTS_20261216.md). Sept libellés de sous-zones GoldSrc corrigés dans l’index transversal ; catégories des compléments normalisées. Aucun nouveau candidat graphique.
