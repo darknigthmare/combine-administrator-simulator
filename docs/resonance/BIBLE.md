@@ -4805,3 +4805,6 @@ Complément stages : 26 entrées d’extension rapprochées ; 0 stages sans entr
 
 
 [Correspondances des personnages et ennemis](data/character_contract_crosswalk_20261216.json) : 86 cibles, 24 fiches combattants, 12 réserves, 50 entrées d’extension (recouvrements possibles), 0 sans entrée dans les manifestes examinés. Aucun nouveau PNG ni test.
+
+
+[Correspondances des costumes](data/costume_contract_crosswalk_20261216.json) : 18 cibles historiques, 18 avec candidat PNG, 16 avec fiche du catalogue d’extension du 20 novembre. Les recolorations ne sont pas automatiquement des costumes distincts ; revue visuelle requise.
