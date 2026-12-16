@@ -4787,3 +4787,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 [Historique des tentatives des 90 cibles sans PNG](data/franchise_missing_attempt_history_20261216.json) : 13 cibles avec tentative enregistrée, 77 sans tentative associée. Les refus ne doivent pas être contournés ; les références doivent être validées avant production.
+
+
+[Décisions de production des 90 manquants](production/MISSING_TARGET_DECISIONS_20261216.md) : 13 cibles avec refus antérieur, 6 cibles commercialisées sans tentative, 71 archives sans tentative. Aucun contournement ni nouvelle génération.
