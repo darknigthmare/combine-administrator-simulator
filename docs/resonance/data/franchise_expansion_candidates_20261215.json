@@ -1591,8 +1591,10 @@
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Classic Zombie",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-135",
@@ -1601,9 +1603,12 @@
       "name": "Fast headcrab HLA — vérifier existence",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "archive_unused",
       "physical_presence": "unknown",
-      "production_gate": "blocked_pending_identity_evidence"
+      "production_gate": "archive_only",
+      "reference_note": "Fast Headcrab inutilisé, pas ennemi de campagne",
+      "reference_url": "https://combineoverwiki.net/wiki/Fast_Headcrab",
+      "proposed_category": "archive"
     },
     {
       "id": "AUD-136",
@@ -1615,8 +1620,10 @@
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Classic Headcrab",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-137",
@@ -1628,8 +1635,10 @@
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Poison Headcrab",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-138",
@@ -1641,8 +1650,10 @@
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Vortigaunt",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-139",
@@ -1654,8 +1665,10 @@
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Antlion Soldier",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-140",
@@ -1667,8 +1680,10 @@
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
       },
       "status": "possible_parent",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "needs_distinction",
+      "physical_presence": "unknown",
+      "reference_note": "Comparer Antlion Soldier et Antlion Spitter ; blindé non confirmé comme classe distincte",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-141",
@@ -1677,9 +1692,11 @@
       "name": "Combine prison guard — vérifier variante",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "needs_distinction",
       "physical_presence": "unknown",
-      "production_gate": "blocked_pending_identity_evidence"
+      "production_gate": "blocked_pending_identity_evidence",
+      "reference_note": "Prison guard non confirmé comme classe distincte",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-142",
@@ -1688,9 +1705,11 @@
       "name": "Combine Hazmat — vérifier appellation",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "released_identity",
       "physical_presence": "unknown",
-      "production_gate": "blocked_pending_identity_evidence"
+      "production_gate": "model_reference_required",
+      "reference_note": "Combine Hazmat Worker",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-143",
@@ -1856,9 +1875,11 @@
       "name": "Combine wall turret",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "released_identity",
       "physical_presence": "unknown",
-      "proposed_category": "machine"
+      "proposed_category": "machine",
+      "reference_note": "Combine Sentry Gun ; montage mural à vérifier",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
     },
     {
       "id": "AUD-158",
