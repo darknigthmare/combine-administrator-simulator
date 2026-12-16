@@ -4799,3 +4799,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 Complément stages : 26 entrées d’extension rapprochées ; 0 stages sans entrée dans les trois manifestes examinés. Une entrée d’extension ne vaut pas contrat complet de six couches.
+
+
+[Correspondances des boss et véhicules](data/boss_contract_crosswalk_20261216.json) : 28 cibles, 24 contrats de base, 4 entrées d’extension, 0 sans entrée dans ces deux catalogues, 4 déclarées dans la liste runtime. Aucun test ni PNG nouveau.
