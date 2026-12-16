@@ -19,8 +19,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "Garde de sécurité générique",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -29,8 +32,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "Zombie scientifique",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -88,8 +94,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "Baby Headcrab",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -98,8 +107,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "HECU commandant",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -108,8 +120,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "HECU cagoule",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -118,8 +133,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "HECU casque",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -128,8 +146,11 @@
       "source": "Half-Life 1998",
       "category": "character",
       "name": "HECU radio",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -205,8 +226,11 @@
       "source": "Half-Life 1998",
       "category": "stage",
       "name": "Power Up",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gargantua_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -305,8 +329,11 @@
       "source": "Half-Life 1998",
       "category": "stage",
       "name": "Gonarch's Lair",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gonarch_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -321,8 +348,11 @@
       "source": "Half-Life 1998",
       "category": "stage",
       "name": "Nihilanth — chambre",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "nihilanth_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -424,8 +454,11 @@
       "source": "Opposing Force",
       "category": "character",
       "name": "Drill Instructor",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -434,8 +467,11 @@
       "source": "Opposing Force",
       "category": "character",
       "name": "HECU squad leader",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -444,8 +480,11 @@
       "source": "Opposing Force",
       "category": "character",
       "name": "Zombie HECU",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -454,8 +493,11 @@
       "source": "Opposing Force",
       "category": "character",
       "name": "Zombie garde",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -464,8 +506,11 @@
       "source": "Opposing Force",
       "category": "character",
       "name": "Black Ops sniper",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -474,8 +519,11 @@
       "source": "Opposing Force",
       "category": "character",
       "name": "Black Ops démolition",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -484,8 +532,11 @@
       "source": "Opposing Force",
       "category": "character",
       "name": "Black Ops pilote",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -580,8 +631,11 @@
       "source": "Opposing Force",
       "category": "stage",
       "name": "Pit of Worms",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "pit_worm_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -610,8 +664,11 @@
       "source": "Opposing Force",
       "category": "stage",
       "name": "Worlds Collide",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "gene_worm_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -716,8 +773,11 @@
       "source": "Decay",
       "category": "character",
       "name": "Alien Slave jouable — Xen Attacks",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -908,8 +968,11 @@
       "source": "Half-Life 2",
       "category": "character",
       "name": "Vortigaunt captif",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -918,8 +981,11 @@
       "source": "Half-Life 2",
       "category": "character",
       "name": "Fast Headcrab",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fast_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -928,8 +994,11 @@
       "source": "Half-Life 2",
       "category": "character",
       "name": "Poison Headcrab",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "poison_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -938,8 +1007,11 @@
       "source": "Half-Life 2",
       "category": "character",
       "name": "Headcrab standard HL2",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -988,8 +1060,11 @@
       "source": "Half-Life 2",
       "category": "character",
       "name": "Breen — écran de propagande",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "breen_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -998,8 +1073,11 @@
       "source": "Half-Life 2",
       "category": "character",
       "name": "Metro Cop sans masque",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "civil_protection_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1459,8 +1537,11 @@
       "source": "Half-Life Alyx",
       "category": "character",
       "name": "Zombie HLA",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1479,8 +1560,11 @@
       "source": "Half-Life Alyx",
       "category": "character",
       "name": "Headcrab HLA standard",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1489,8 +1573,11 @@
       "source": "Half-Life Alyx",
       "category": "character",
       "name": "Poison Headcrab HLA",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "poison_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1499,8 +1586,11 @@
       "source": "Half-Life Alyx",
       "category": "character",
       "name": "Vortigaunt HLA",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1509,8 +1599,11 @@
       "source": "Half-Life Alyx",
       "category": "character",
       "name": "Antlion HLA",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "antlion_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1519,8 +1612,11 @@
       "source": "Half-Life Alyx",
       "category": "character",
       "name": "Antlion blindé HLA",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "antlion_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1744,8 +1840,11 @@
       "source": "Portal",
       "category": "character",
       "name": "GLaDOS — cœurs séparés",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1754,8 +1853,11 @@
       "source": "Portal",
       "category": "character",
       "name": "Morality Core",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1764,8 +1866,11 @@
       "source": "Portal",
       "category": "character",
       "name": "Curiosity Core",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1774,8 +1879,11 @@
       "source": "Portal",
       "category": "character",
       "name": "Intelligence Core",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -1784,8 +1892,11 @@
       "source": "Portal",
       "category": "character",
       "name": "Anger Core",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2053,8 +2164,11 @@
       "source": "Portal 2",
       "category": "character",
       "name": "Oracle Turret",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2076,8 +2190,11 @@
       "source": "Portal 2",
       "category": "character",
       "name": "Turret Opera — variantes",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2086,8 +2203,11 @@
       "source": "Portal 2",
       "category": "character",
       "name": "Animal King Turret",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2096,8 +2216,11 @@
       "source": "Portal 2",
       "category": "character",
       "name": "PotatOS",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2627,8 +2750,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Explosion grenade HL1",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_hand_grenade_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2637,8 +2763,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Explosion grenade HL2",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_hand_grenade_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2647,8 +2776,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Explosion grenade HLA",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_combine_grenade_hla",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2657,8 +2789,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Impact roquette HL1",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_rpg_rocket_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2667,8 +2802,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Impact roquette HL2",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_rpg_rocket_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2677,8 +2815,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Décharge électrique Rollermine",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "rollermine_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2687,8 +2828,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Décharge Stalker",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "stalker_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2710,8 +2854,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Explosion bombe Wheatley",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_aperture_bomb_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -2720,8 +2867,11 @@
       "source": "Half-Life / Portal",
       "category": "projectile",
       "name": "Impact laser Aperture",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_thermal_beam_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -3747,8 +3897,11 @@
       "source": "HD pack / console",
       "category": "character",
       "name": "Zombie HD",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4028,8 +4181,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Zombie",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4071,8 +4227,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Barnacle",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "barnacle_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4081,8 +4240,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Ichthyosaur",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "ichthyosaur_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4091,8 +4253,11 @@
       "source": "Black Mesa",
       "category": "character",
       "name": "Snark",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "snark_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4191,8 +4356,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "Tentacle",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "tentacles_blastpit_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4201,8 +4369,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "Apache",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "apache_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4211,8 +4382,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "Osprey",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "osprey_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4221,8 +4395,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "Tank",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "abrams_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4231,8 +4408,11 @@
       "source": "Black Mesa",
       "category": "boss",
       "name": "APC",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "bradley_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4519,8 +4699,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Hivehand hornet",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_hornet_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4529,8 +4712,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Bullsquid acid",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_bullsquid_spit_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4539,8 +4725,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Houndeye shockwave",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_houndeye_sonic_ring_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4549,8 +4738,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Vortigaunt lightning",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_vortigaunt_zap_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4559,8 +4751,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Alien Controller orb",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_controller_orb_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4569,8 +4764,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Nihilanth orb",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_nihilanth_energy_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4579,8 +4777,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Gonarch mortar",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_gonarch_mortar_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4589,8 +4790,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Gargantua flame",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_gargantua_flame_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4599,8 +4803,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Tau beam",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_gauss_beam_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4609,8 +4816,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Gluon beam",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_gluon_beam_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4619,8 +4829,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "RPG rocket",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_rpg_rocket_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4642,8 +4855,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Grenade",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_hand_grenade_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4652,8 +4868,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Snark",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "proj_snark_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -4668,8 +4887,11 @@
       "source": "Black Mesa",
       "category": "projectile",
       "name": "Tripmine beam",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "fx_tripmine_laser_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown"
     },
@@ -4974,8 +5196,11 @@
       "source": "Half-Life Source",
       "category": "variant",
       "name": "Zombie",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
       "physical_presence": "unknown",
       "name_collision": {
@@ -5380,8 +5605,8 @@
   "summary": {
     "total": 446,
     "related": 16,
-    "possible_parent": 79,
-    "unverified": 351,
+    "possible_parent": 154,
+    "unverified": 276,
     "collision_groups": 25
   }
 }
