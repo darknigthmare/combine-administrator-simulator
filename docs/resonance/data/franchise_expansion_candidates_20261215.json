@@ -3165,7 +3165,9 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-265",
@@ -3175,17 +3177,24 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-266",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Canals early",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "STG_12_HL2_CANALS",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-267",
@@ -3198,7 +3207,9 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-268",
@@ -3211,17 +3222,24 @@
       },
       "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-269",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "City 17 — concepts américains",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_citadel_early_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-270",
@@ -3231,7 +3249,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-271",
@@ -3241,27 +3261,39 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-272",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Combine soldier early",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_alien_combine_soldier_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-273",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Combine sniper early",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_sniper_rifle_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-274",
@@ -3271,7 +3303,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-275",
@@ -3281,27 +3315,39 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-276",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Combine APC early",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "apc_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-277",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Airboat early",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_jetski_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-278",
@@ -3311,17 +3357,24 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-279",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Combine dropship early",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "dropship_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-280",
@@ -3331,7 +3384,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-281",
@@ -3341,7 +3396,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-282",
@@ -3351,7 +3408,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-283",
@@ -3364,17 +3423,24 @@
       },
       "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-284",
       "source": "HL2 Beta / archives",
       "category": "archive",
       "name": "Flamethrower prototype — attribution à vérifier",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_immolator_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-285",
@@ -3384,7 +3450,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-286",
@@ -3394,7 +3462,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-287",
@@ -3404,37 +3474,54 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-288",
       "source": "Episode Three / archives",
       "category": "archive",
       "name": "Borealis — concept Episode Three",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-289",
       "source": "Episode Three / archives",
       "category": "archive",
       "name": "Alyx arctique — concept",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-290",
       "source": "Episode Three / archives",
       "category": "archive",
       "name": "Combine arctique — concept",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-291",
@@ -3447,7 +3534,9 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-292",
@@ -3460,7 +3549,9 @@
       },
       "status": "related_existing_target",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-293",
@@ -3470,7 +3561,9 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-294",
@@ -3480,47 +3573,69 @@
       "link": null,
       "status": "unverified",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-295",
       "source": "Portal / archives",
       "category": "archive",
       "name": "F-Stop — environnement de test",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-296",
       "source": "Portal / archives",
       "category": "archive",
       "name": "F-Stop — objets redimensionnés",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-297",
       "source": "Portal / archives",
       "category": "archive",
       "name": "Portal 2 — ancien GLaDOS",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_betty_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "AUD-298",
       "source": "Portal / archives",
       "category": "archive",
       "name": "Portal 2 — ancienne Chell",
-      "link": null,
-      "status": "unverified",
+      "link": {
+        "target": "archive_mel_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
       "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
     },
     {
       "id": "EXT-001",
@@ -5911,8 +6026,8 @@
   "summary": {
     "total": 446,
     "related": 16,
-    "possible_parent": 180,
-    "unverified": 250,
+    "possible_parent": 195,
+    "unverified": 235,
     "collision_groups": 25,
     "proposed_category_corrections": 29
   }
