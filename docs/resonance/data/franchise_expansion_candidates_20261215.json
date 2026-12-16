@@ -1372,9 +1372,11 @@
       "name": "Mortar Synth",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "released_noncombat_identity",
       "physical_presence": "unknown",
-      "proposed_category": "synth"
+      "proposed_category": "synth",
+      "reference_url": "https://combineoverwiki.net/wiki/Mortar_Synth",
+      "reference_note": "Apparition non combattue dans la Citadelle ; combat original à distinguer du prototype"
     },
     {
       "id": "AUD-116",
@@ -1383,9 +1385,11 @@
       "name": "Crab Synth",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
+      "reference_status": "released_noncombat_identity",
       "physical_presence": "unknown",
-      "proposed_category": "synth"
+      "proposed_category": "synth",
+      "reference_url": "https://combineoverwiki.net/wiki/Crab_Synth",
+      "reference_note": "Apparition non combattue dans la Citadelle ; combat original à distinguer du prototype"
     },
     {
       "id": "AUD-117",
@@ -3807,8 +3811,10 @@
       "name": "dm_lockdown",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
     },
     {
       "id": "EXT-021",
@@ -3817,8 +3823,10 @@
       "name": "dm_overwatch",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
     },
     {
       "id": "EXT-022",
@@ -3827,8 +3835,10 @@
       "name": "dm_powerhouse",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
     },
     {
       "id": "EXT-023",
@@ -3837,8 +3847,10 @@
       "name": "dm_resistance",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
     },
     {
       "id": "EXT-024",
@@ -3847,8 +3859,10 @@
       "name": "dm_runoff",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
     },
     {
       "id": "EXT-025",
@@ -3857,8 +3871,10 @@
       "name": "dm_steamlab",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
     },
     {
       "id": "EXT-026",
@@ -3867,8 +3883,10 @@
       "name": "dm_underpass",
       "link": null,
       "status": "unverified",
-      "reference_status": "to_verify",
-      "physical_presence": "unknown"
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
     },
     {
       "id": "EXT-027",
