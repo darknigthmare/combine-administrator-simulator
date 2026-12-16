@@ -1,0 +1,3172 @@
+{
+  "scope": "50 historical stages compared to base stages.json only; extensions may have separate contracts",
+  "counts": {
+    "stages": 50,
+    "base_contracts": 24,
+    "without_base_contract": 26,
+    "layer_contracts": 144,
+    "props": 96
+  },
+  "rows": [
+    {
+      "id": "STG_01_HL1_TRAM",
+      "name": "Terminus du tram de Black Mesa",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "pénombre du tunnel",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "réseau de poutres lointaines",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "rame immobilisée au quai opposé",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "paroi de quai et portes de service",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "quai de combat continu en béton",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "extrémités de garde-corps hors silhouettes",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL1_TRAM_01",
+          "description": "signal de quai",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_TRAM_02",
+          "description": "chariot de maintenance",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_TRAM_03",
+          "description": "panneau directionnel sans texte",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_TRAM_04",
+          "description": "porte industrielle",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_i/stages/stage_tram_hl1_master_i.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_02_HL1_TEST_CHAMBER",
+      "name": "Chambre du spectromètre",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "coque sombre supérieure",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "structure cylindrique et passerelles hautes",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "réacteur et chambre instrumentale",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "console latérale et rail du chariot",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "passerelle de combat plane devant la chambre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "câbles aux deux marges basses",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL1_TEST_CHAMBER_01",
+          "description": "chariot porte-échantillon",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_TEST_CHAMBER_02",
+          "description": "cristal de test isolé",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_TEST_CHAMBER_03",
+          "description": "console instrumentale",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_TEST_CHAMBER_04",
+          "description": "voyant de sécurité",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/stage_black_mesa_testchamber_master.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/layer_black_mesa_floor.png",
+          "variant": null,
+          "layer_id": "L04_ground",
+          "category": "stage_layer_candidate"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_03_HL1_BLAST_PIT",
+      "name": "Passerelle de Blast Pit",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "voûte industrielle noire",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "superstructure du silo",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "tuyauteries et réservoirs",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "garde-corps du puits fermé",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "passerelle de combat renforcée et continue",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "conduites tronquées aux angles",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL1_BLAST_PIT_01",
+          "description": "vanne rouge",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_BLAST_PIT_02",
+          "description": "grille amovible",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_BLAST_PIT_03",
+          "description": "réservoir latéral",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_BLAST_PIT_04",
+          "description": "boîtier de commande",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_blastpit_hl1_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/stage_blastpit_hl1_master_f.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_04_HL1_LAMBDA",
+      "name": "Anneau Lambda",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "cavité sombre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "anneaux supérieurs",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "cœur et bobines du téléporteur",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "consoles périphériques",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "plateforme de service continue",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "câbles et conduits hors centre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL1_LAMBDA_01",
+          "description": "bobine énergétique",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_LAMBDA_02",
+          "description": "console de transfert",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_LAMBDA_03",
+          "description": "caisse scientifique",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_LAMBDA_04",
+          "description": "balise de téléportation",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_lambda_hl1_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_05_HL1_XEN",
+      "name": "Îlot frontière de Xen",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel extraterrestre du jeu original",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "îles minuscules lointaines",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "rochers suspendus intermédiaires",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "végétation et formations rocheuses en retrait",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "terrasse rocheuse de combat continue",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "petites excroissances aux coins inférieurs",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL1_XEN_01",
+          "description": "cristal de Xen",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_XEN_02",
+          "description": "plante lumineuse",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_XEN_03",
+          "description": "rocher organique",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL1_XEN_04",
+          "description": "membrane de sol",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_xen_hl1_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/stage_xen_hl1_master_f.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_06_OP4_CARGO",
+      "name": "Dépôt sous occupation",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel désertique",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "collines et tours",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "hangar lointain",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "containers du dépôt",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "bande de béton plane",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "angles de caisse hors piste",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_OP4_CARGO_01",
+          "description": "caisse militaire",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_OP4_CARGO_02",
+          "description": "baril",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_OP4_CARGO_03",
+          "description": "projecteur sur pied",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_OP4_CARGO_04",
+          "description": "palette de fret",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_op4_cargo_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_07_OP4_GENE_WORM",
+      "name": "Chambre du portail Race X",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "obscurité du puits",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "portail profond",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "architecture de la chambre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "dispositifs techniques et rebords",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "coursive de service continue",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "grilles et câbles aux marges",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_OP4_GENE_WORM_01",
+          "description": "émetteur scientifique",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_OP4_GENE_WORM_02",
+          "description": "projecteur",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_OP4_GENE_WORM_03",
+          "description": "console de chambre",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_OP4_GENE_WORM_04",
+          "description": "caisson blindé",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_op4_gene_worm_chamber_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_08_BS_FREIGHT",
+      "name": "Cour de fret de Calhoun",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel poussiéreux",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "relief désertique",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "portiques ferroviaires",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "wagons et entrepôts",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "quai de fret plat",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "bord de palette dans les coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_BS_FREIGHT_01",
+          "description": "caisse de fret",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_BS_FREIGHT_02",
+          "description": "transpalette",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_BS_FREIGHT_03",
+          "description": "signal ferroviaire",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_BS_FREIGHT_04",
+          "description": "porte de wagon",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_freight_blueshift_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_09_BS_ROSENBERG",
+      "name": "Laboratoire de Rosenberg",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "plafond sombre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "charpente du laboratoire",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "machine de téléportation",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "panneaux de contrôle",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "passerelle de laboratoire continue",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "petits câbles aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_BS_ROSENBERG_01",
+          "description": "console de laboratoire",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_BS_ROSENBERG_02",
+          "description": "capsule technique",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_BS_ROSENBERG_03",
+          "description": "bouteille de gaz",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_BS_ROSENBERG_04",
+          "description": "moniteur sans texte",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_rosenberg_blueshift_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_10_DECAY_GAMMA",
+      "name": "Installation de transfert Gamma",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "plafond noir",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "structures porteuses",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "dispositif de transfert",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "consoles jumelles",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "plateforme scientifique plane",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "câbles aux marges",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_DECAY_GAMMA_01",
+          "description": "terminal gauche",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_DECAY_GAMMA_02",
+          "description": "terminal droit",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_DECAY_GAMMA_03",
+          "description": "boîtier de champ",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_DECAY_GAMMA_04",
+          "description": "caisson de cristal",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_decay_gamma_ps2_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_11_HL2_STATION",
+      "name": "Parvis de la gare de Cité 17",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel gris urbain",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "silhouette de la Citadelle à l’horizon",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "toits et immeubles lointains",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "façade néoclassique de la gare et postes Combine latéraux",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "parvis pavé de combat continu et dégagé",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "bordures basses aux marges",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL2_STATION_01",
+          "description": "banc de gare",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_STATION_02",
+          "description": "valise",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_STATION_03",
+          "description": "barrière Combine",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_STATION_04",
+          "description": "borne de contrôle",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/stage_city17_station_master.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/layer_city17_distant_skyline.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_layer_candidate"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_12_HL2_CANALS",
+      "name": "Écluse des canaux",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel urbain",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_canals_sky_e"
+          ],
+          "selected_candidate_asset_id": "layer_canals_sky_e",
+          "candidate_note": "Fichier candidat et revue statique seulement; generated/verified restent faux jusqu’à validation des raccords et de la parallaxe."
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "tours et cheminées",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_canals_far_city_e"
+          ],
+          "selected_candidate_asset_id": "layer_canals_far_city_e",
+          "candidate_note": "Fichier candidat et revue statique seulement; generated/verified restent faux jusqu’à validation des raccords et de la parallaxe."
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "pont et usine",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_canals_mid_structure_e",
+            "layer_canals_mid_structure_v2_e"
+          ],
+          "selected_candidate_asset_id": "layer_canals_mid_structure_v2_e",
+          "candidate_note": "Fichier candidat et revue statique seulement; generated/verified restent faux jusqu’à validation des raccords et de la parallaxe."
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "canal inférieur et muret",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_canals_near_water_e"
+          ],
+          "selected_candidate_asset_id": "layer_canals_near_water_e",
+          "candidate_note": "Fichier candidat et revue statique seulement; generated/verified restent faux jusqu’à validation des raccords et de la parallaxe."
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "chemin de halage plat",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_canals_floor_d"
+          ],
+          "candidate_note": "Fichier candidat seulement; generated/verified restent faux jusqu’à validation de la couche complète."
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "herbes et tuyaux aux bords",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_canals_foreground_f"
+          ],
+          "selected_candidate_asset_id": "layer_canals_foreground_f",
+          "candidate_note": "Fichier candidat présent et composition statique contrôlée; raccords, calage et parallaxe restent à valider."
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL2_CANALS_01",
+          "description": "pneu",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_CANALS_02",
+          "description": "bidon",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_CANALS_03",
+          "description": "vanne d’écluse",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_CANALS_04",
+          "description": "panneau usé",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_d/stage_canals_master_d.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_d/layer_canals_floor_d.png",
+          "variant": null,
+          "layer_id": "L04_ground",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/layer_canals_sky_e.png",
+          "variant": null,
+          "layer_id": "L00_ambience",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/layer_canals_far_city_e.png",
+          "variant": null,
+          "layer_id": "L01_far",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/layer_canals_mid_structure_e.png",
+          "variant": null,
+          "layer_id": "L02_mid",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/layer_canals_near_water_e.png",
+          "variant": null,
+          "layer_id": "L03_near",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/layer_canals_mid_structure_v2_e.png",
+          "variant": null,
+          "layer_id": "L02_mid",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/layer_canals_foreground_f.png",
+          "variant": null,
+          "layer_id": "L05_foreground",
+          "category": "stage_layer_candidate"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_13_HL2_BME",
+      "name": "Cour de Black Mesa East",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel couvert",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "falaises et forêt",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "bâtiment de résistance",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "grillage et matériaux de récupération",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "cour de combat plane",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "câbles et petits débris aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL2_BME_01",
+          "description": "caisse de récupération",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_BME_02",
+          "description": "panier métallique",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_BME_03",
+          "description": "baril",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_BME_04",
+          "description": "matériel de laboratoire",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_i/stages/stage_black_mesa_east_hl2_master_i.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_14_HL2_RAVENHOLM",
+      "name": "Rue de Ravenholm",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel nocturne",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_ravenholm_sky_e"
+          ],
+          "selected_candidate_asset_id": "layer_ravenholm_sky_e",
+          "candidate_note": "Fichier candidat et revue statique seulement; generated/verified restent faux jusqu’à validation des raccords et de la parallaxe."
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "silhouettes de toits et cheminée",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_ravenholm_far_f"
+          ],
+          "selected_candidate_asset_id": "layer_ravenholm_far_f",
+          "candidate_note": "Fichier candidat présent et composition statique contrôlée; raccords, calage et parallaxe restent à valider."
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "façades lointaines",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_ravenholm_mid_f"
+          ],
+          "selected_candidate_asset_id": "layer_ravenholm_mid_f",
+          "candidate_note": "Fichier candidat présent et composition statique contrôlée; raccords, calage et parallaxe restent à valider."
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "façades proches et atelier",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_ravenholm_near_f"
+          ],
+          "selected_candidate_asset_id": "layer_ravenholm_near_f",
+          "candidate_note": "Fichier candidat présent et composition statique contrôlée; raccords, calage et parallaxe restent à valider."
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "portion de rue plane sans fosse",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_ravenholm_floor_e"
+          ],
+          "selected_candidate_asset_id": "layer_ravenholm_floor_e",
+          "candidate_note": "Fichier candidat et revue statique seulement; generated/verified restent faux jusqu’à validation des raccords et de la parallaxe."
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "grillage brisé et débris aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false,
+          "candidate_asset_ids": [
+            "layer_ravenholm_foreground_f"
+          ],
+          "selected_candidate_asset_id": "layer_ravenholm_foreground_f",
+          "candidate_note": "Fichier candidat présent et composition statique contrôlée; raccords, calage et parallaxe restent à valider."
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL2_RAVENHOLM_01",
+          "description": "lame de scie séparée",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_RAVENHOLM_02",
+          "description": "moteur suspendu",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_RAVENHOLM_03",
+          "description": "bonbonne",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_RAVENHOLM_04",
+          "description": "lampadaire",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_d/stage_ravenholm_master_d.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/layer_ravenholm_sky_e.png",
+          "variant": null,
+          "layer_id": "L00_ambience",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_e/layer_ravenholm_floor_e.png",
+          "variant": null,
+          "layer_id": "L04_ground",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/layer_ravenholm_far_f.png",
+          "variant": null,
+          "layer_id": "L01_far",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/layer_ravenholm_mid_f.png",
+          "variant": null,
+          "layer_id": "L02_mid",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/layer_ravenholm_near_f.png",
+          "variant": null,
+          "layer_id": "L03_near",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/layer_ravenholm_foreground_f.png",
+          "variant": null,
+          "layer_id": "L05_foreground",
+          "category": "stage_layer_candidate"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_15_HL2_NOVA",
+      "name": "Cour de Nova Prospekt",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel côtier froid",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "tours et horizon",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "murs de prison et miradors",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "barrière et machinerie Combine",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "cour bétonnée continue",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "grillage proche hors silhouettes",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL2_NOVA_01",
+          "description": "projecteur de prison",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_NOVA_02",
+          "description": "barrière métallique",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_NOVA_03",
+          "description": "caisson Combine",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_NOVA_04",
+          "description": "porte de cellule",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/stage_nova_courtyard_hl2_master_f.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_16_HL2_CITADEL",
+      "name": "Plateforme de la Citadelle",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "vide industriel profond",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "piliers très lointains",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "ascenseurs et structures verticales",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "machines de transport et parois",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "plateforme de combat plane aux bords fermés",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "montants aux marges extrêmes",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HL2_CITADEL_01",
+          "description": "capsule de transport",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_CITADEL_02",
+          "description": "console Combine",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_CITADEL_03",
+          "description": "rail lumineux",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HL2_CITADEL_04",
+          "description": "montant industriel",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_citadel_hl2_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_17_EP1_CORE",
+      "name": "Accès au cœur instable",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "vide assombri",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "structures lointaines déformées",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "cœur énergétique en arrière-plan",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "passerelles fissurées hors collision",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "plateforme de service continue",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "petits câbles bas aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_EP1_CORE_01",
+          "description": "bobine endommagée",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP1_CORE_02",
+          "description": "console de régulation",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP1_CORE_03",
+          "description": "panneau Combine",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP1_CORE_04",
+          "description": "câble arraché",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_core_ep1_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_18_EP1_EVAC",
+      "name": "Quai d’évacuation",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel de crise",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "ville éloignée",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "charpentes ferroviaires",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "rame d’évacuation arrière",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "quai plane",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "bagages aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_EP1_EVAC_01",
+          "description": "valise civile",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP1_EVAC_02",
+          "description": "banc usé",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP1_EVAC_03",
+          "description": "signal de sortie",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP1_EVAC_04",
+          "description": "porte de rame",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_ep1_evac_platform_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_19_EP2_ANTLION",
+      "name": "Galerie des fourmis lions",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "cavité sombre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "galeries lointaines",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "formations minérales et lueurs organiques",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "parois et accès de galerie",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "terrasse rocheuse plane",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "excroissances aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_EP2_ANTLION_01",
+          "description": "cristal minéral",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP2_ANTLION_02",
+          "description": "sécrétion lumineuse",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP2_ANTLION_03",
+          "description": "étai de mine",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP2_ANTLION_04",
+          "description": "rail de chantier",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_antlion_gallery_ep2_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_20_EP2_WHITEFOREST",
+      "name": "Hangar de White Forest",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel forestier",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "collines et forêt",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "installations de lancement",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "charpente et portes du hangar",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "sol de hangar continu",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "outils bas aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_EP2_WHITEFOREST_01",
+          "description": "caisse de résistance",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP2_WHITEFOREST_02",
+          "description": "chariot d’atelier",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP2_WHITEFOREST_03",
+          "description": "panneau de maintenance",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_EP2_WHITEFOREST_04",
+          "description": "bidon de carburant",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_b/stage_whiteforest_ep2_hangar_master.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_b/stage_whiteforest_ep2_hangar_master_v2.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master_revision"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_21_HLA_BALCONY",
+      "name": "Toits de Cité 17",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel froid",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "Citadelle de cette époque",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "toits et antennes intermédiaires",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "façades de l’immeuble",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "terrasse de combat élargie et sécurisée",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "garde-corps aux marges",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HLA_BALCONY_01",
+          "description": "antenne",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_BALCONY_02",
+          "description": "seau",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_BALCONY_03",
+          "description": "radio civile",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_BALCONY_04",
+          "description": "caisse de terrasse",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_balcony_hla_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_22_HLA_QUARANTINE",
+      "name": "Rue de la zone de quarantaine",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "ciel laiteux",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "structures urbaines lointaines",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "façades contaminées",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "barrière de quarantaine et épaves arrière",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "bande de rue plane",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "petites pousses organiques hors centre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HLA_QUARANTINE_01",
+          "description": "barrière de quarantaine",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_QUARANTINE_02",
+          "description": "caisse de collecte",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_QUARANTINE_03",
+          "description": "pousse de Xen",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_QUARANTINE_04",
+          "description": "panneau d’avertissement sans texte",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_hla_quarantine_street_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_23_HLA_DISTILLERY",
+      "name": "Distillerie en quarantaine",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "charpente sombre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "réservoirs lointains",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "cuves et passerelles",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "table de bouteilles arrière",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "bande de sol industriel dégagée",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "tuyaux hors centre",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HLA_DISTILLERY_01",
+          "description": "bouteille vide",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_DISTILLERY_02",
+          "description": "cuve",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_DISTILLERY_03",
+          "description": "vanne de vapeur",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_DISTILLERY_04",
+          "description": "caisse de verrerie",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_hla_distillery_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_24_HLA_VAULT",
+      "name": "Intérieur du Vault",
+      "contract_exists": true,
+      "layer_contracts": [
+        {
+          "id": "L00_ambience",
+          "parallax": 0,
+          "content": "vide lumineux contrôlé",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L01_far",
+          "parallax": 0.12,
+          "content": "fragments architecturaux très éloignés",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L02_mid",
+          "parallax": 0.3,
+          "content": "pièces suspendues",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L03_near",
+          "parallax": 0.55,
+          "content": "cloisons et meubles décalés en profondeur",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L04_ground",
+          "parallax": 1,
+          "content": "dalle de combat plane malgré le décor impossible",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        },
+        {
+          "id": "L05_foreground",
+          "parallax": 1.1,
+          "content": "fragments très bas aux coins",
+          "separate_image": true,
+          "generated": false,
+          "verified": false
+        }
+      ],
+      "props": [
+        {
+          "id": "PRP_HLA_VAULT_01",
+          "description": "fragment de mur",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_VAULT_02",
+          "description": "porte suspendue",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_VAULT_03",
+          "description": "élément de sol",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        },
+        {
+          "id": "PRP_HLA_VAULT_04",
+          "description": "luminaire",
+          "status": "spécifié",
+          "collision": "aucune par défaut"
+        }
+      ],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_hla_vault_apartment_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": {
+        "flat_ground": true,
+        "ground_y_logical_px": 880,
+        "arena_width_logical_px": 2560,
+        "viewport_logical_px": [
+          1920,
+          1080
+        ],
+        "hazards": false,
+        "random_gameplay": false,
+        "transitions_during_round": false
+      },
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HL1_SURFACE_DAM",
+      "name": "Barrage de Surface Tension",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_surface_dam_hl1_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_surface_dam_hl1_master_j_v2.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HL1_QUESTIONABLE_ETHICS",
+      "name": "Laboratoires de Questionable Ethics",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/recovered/stage_questionable_ethics_hl1_master_h_recovered.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_UPLINK_COMMUNICATIONS",
+      "name": "Centre de communications Uplink",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_uplink_communications_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLDM_CONTAMINATION",
+      "name": "Contamination",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_contamination_hl25_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_sky_o.png",
+          "variant": null,
+          "layer_id": "L00_ambience",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_canyon_o.png",
+          "variant": null,
+          "layer_id": "L01_far",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_buildings_o.png",
+          "variant": null,
+          "layer_id": "L02_mid",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_catwalks_rails_o.png",
+          "variant": null,
+          "layer_id": "L03_near",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_catwalks_rails_v2_o.png",
+          "variant": null,
+          "layer_id": "L03_near",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_floor_o.png",
+          "variant": null,
+          "layer_id": "L04_ground",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_front_edge_o.png",
+          "variant": null,
+          "layer_id": "L05_foreground",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261127_o/layers/layer_contamination_hl25_front_edge_v2_o.png",
+          "variant": null,
+          "layer_id": "L05_foreground",
+          "category": "stage_layer_candidate"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLDM_POOL_PARTY",
+      "name": "Pool Party",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_pool_party_hl25_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/stage_hldm_pool_party_master_f.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLDM_ROCKET_FRENZY",
+      "name": "Rocket Frenzy",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_rocket_frenzy_hl25_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/stage_hldm_rocket_frenzy_master_f.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_BS_XEN_RELAY",
+      "name": "Relais de Xen — Blue Shift",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_bs_xen_focal_point_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_DECAY_DORMITORIES",
+      "name": "Dortoirs niveau 3 — Domestic Violence",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_decay_dormitories_ps2_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_LOSTCOAST_MONASTERY",
+      "name": "Monastère de Lost Coast",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/stage_lostcoast_monastery_master_f.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLA_NORTHERN_STAR",
+      "name": "Hôtel Northern Star",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_northern_star_hla_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLA_ZOO",
+      "name": "Zoo de Cité 17",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_hla_zoo_captivity_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL1_RELAXATION",
+      "name": "Relaxation Vault — Portal",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_i/stages/stage_relaxation_vault_portal1_master_i.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL1_TEST17",
+      "name": "Salle 17 et incinérateur",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_test17_portal1_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL1_MAINTENANCE",
+      "name": "Maintenance — The Escape",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_portal1_maintenance_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL2_RELAXATION",
+      "name": "Chambre de relaxation délabrée",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_j/stages/stage_relaxation_portal2_master_j.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL2_OLD_APERTURE",
+      "name": "Ancien Aperture — sphère de tests",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_f/stage_old_aperture_portal2_master_f.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL2_TURRET_FACTORY",
+      "name": "Chaîne de fabrication des tourelles",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_c/stage_portal2_turret_factory_master_c.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261120_c/layer_portal2_turret_factory_floor_c.png",
+          "variant": null,
+          "layer_id": "L5",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/layers/layer_portal2_turret_factory_assembly_line_l.png",
+          "variant": null,
+          "layer_id": "L4",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/layers/layer_portal2_turret_factory_atmosphere_l.png",
+          "variant": null,
+          "layer_id": "L1",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/layers/layer_portal2_turret_factory_distant_trusses_l.png",
+          "variant": null,
+          "layer_id": "L2",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/layers/layer_portal2_turret_factory_foreground_edge_l.png",
+          "variant": null,
+          "layer_id": "L6",
+          "category": "stage_layer_candidate"
+        },
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_l/layers/layer_portal2_turret_factory_industrial_walls_l.png",
+          "variant": null,
+          "layer_id": "L3",
+          "category": "stage_layer_candidate"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL2_COOP_HUB",
+      "name": "Hub de la coopération",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_portal2_coop_hub_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL2_COOP_VAULT",
+      "name": "Voûte des sujets humains",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_portal2_human_vault_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_PORTAL2_PEER_REVIEW",
+      "name": "Art Therapy — Peer Review",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_portal2_peer_review_chamber4_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_DESKJOB_FACTORY",
+      "name": "Poste de contrôle des produits",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_deskjob_factory_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_DESKJOB_OFFICE",
+      "name": "Bureau de Cave Johnson",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261125_k/stages/stage_deskjob_cave_office_master_k.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLDM_DISPOSAL",
+      "name": "Disposal",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_disposal_hl25_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLDM_DOUBLE_CROSS",
+      "name": "Double Cross",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_double_cross_hl25_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLDM_RUST_MILL",
+      "name": "Rust Mill",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_rust_mill_hl25_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    },
+    {
+      "id": "STG_EXT_HLDM_XEN_DM",
+      "name": "Xen DM",
+      "contract_exists": false,
+      "layer_contracts": [],
+      "props": [],
+      "candidate_files": [
+        {
+          "path": "assets/resonance/candidates/continuation_20261124_h/stages/stage_xen_dm_hl25_master_h.png",
+          "variant": null,
+          "layer_id": null,
+          "category": "stage_master"
+        }
+      ],
+      "competitive": null,
+      "certified": false
+    }
+  ]
+}
