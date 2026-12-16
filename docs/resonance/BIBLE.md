@@ -4790,3 +4790,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 [Décisions de production des 90 manquants](production/MISSING_TARGET_DECISIONS_20261216.md) : 13 cibles avec refus antérieur, 6 cibles commercialisées sans tentative, 71 archives sans tentative. Aucun contournement ni nouvelle génération.
+
+
+[Correspondances des états VFX](data/fx_state_crosswalk_20261216.json) : 195 états contractuels, 27 liens exacts de libellé, 168 sans lien exact. Ce contrôle ne remplace pas l’audit historique des états. [Blocages P1](data/p1_fx_reference_blockers_20261216.json) : APC partage le modèle RPG déjà refusé ; cinq autres familles nécessitent des captures visuelles. Aucun nouveau PNG.
