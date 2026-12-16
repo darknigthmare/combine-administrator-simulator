@@ -4784,3 +4784,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 [File de recherche des 73 archives sans PNG](production/ARCHIVE_RESEARCH_QUEUE_20261216.md) : exigences par catégorie et provenance. Index transversal synchronisé avec les derniers rapprochements et verrous de recherche.
+
+
+[Historique des tentatives des 90 cibles sans PNG](data/franchise_missing_attempt_history_20261216.json) : 13 cibles avec tentative enregistrée, 77 sans tentative associée. Les refus ne doivent pas être contournés ; les références doivent être validées avant production.
