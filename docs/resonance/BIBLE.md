@@ -4793,3 +4793,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 [Correspondances des états VFX](data/fx_state_crosswalk_20261216.json) : 195 états contractuels, 27 liens exacts de libellé, 168 sans lien exact. Ce contrôle ne remplace pas l’audit historique des états. [Blocages P1](data/p1_fx_reference_blockers_20261216.json) : APC partage le modèle RPG déjà refusé ; cinq autres familles nécessitent des captures visuelles. Aucun nouveau PNG.
+
+
+[Correspondances des 50 stages](data/stage_contract_crosswalk_20261216.json) : 24 contrats du manifeste de base, 144 couches et 96 accessoires spécifiés ; 26 stages hors manifeste de base, à comparer aux contrats d’extension. Aucun nouveau PNG ni certification.
