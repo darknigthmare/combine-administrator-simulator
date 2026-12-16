@@ -4781,3 +4781,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 ### Archives — contrôle de révision
 
 15 liens comparatifs supplémentaires ; les pistes d’archives exigent une référence primaire de révision avant production et restent désactivées. Les comparaisons ne sont pas des alias.
+
+
+[File de recherche des 73 archives sans PNG](production/ARCHIVE_RESEARCH_QUEUE_20261216.md) : exigences par catégorie et provenance. Index transversal synchronisé avec les derniers rapprochements et verrous de recherche.
