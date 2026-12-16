@@ -4796,3 +4796,6 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 [Correspondances des 50 stages](data/stage_contract_crosswalk_20261216.json) : 24 contrats du manifeste de base, 144 couches et 96 accessoires spécifiés ; 26 stages hors manifeste de base, à comparer aux contrats d’extension. Aucun nouveau PNG ni certification.
+
+
+Complément stages : 26 entrées d’extension rapprochées ; 0 stages sans entrée dans les trois manifestes examinés. Une entrée d’extension ne vaut pas contrat complet de six couches.
