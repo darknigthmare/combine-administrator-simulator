@@ -4763,3 +4763,8 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 ### Revue multijoueur et arcade — 16 décembre
 
 [Cartes Deathmatch, CTF et Survivor](chapters/franchise_multiplayer_arcade_20261216.md) : 38 pistes supplémentaires, dont Avalon communautaire ; neuf pistes existantes annotées. Survivor est un périmètre proposé.
+
+
+### Consolidation des revues — 16 décembre
+
+[Registre des 83 pistes complémentaires](data/franchise_source_supplements_20261216.json) : 17 comparaisons proposées. Total documentaire brut : 340 historiques + 446 pistes initiales + 83 compléments + 70 créations = 939. Aucun statut physique hérité. Avalon et Survivor restent des périmètres distincts.
