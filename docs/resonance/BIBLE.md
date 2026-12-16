@@ -4753,3 +4753,8 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 ### Revue Portal 2 — 16 décembre
 
 [Parcours coopératifs et campagne](chapters/franchise_portal2_source_review_20261216.md) : 15 pistes annotées avec sources, six sous-zones supplémentaires à rapprocher. Aucun BSP ni PNG relu.
+
+
+### Revue GoldSrc — 16 décembre
+
+[Deathmatch, PS2 et sous-zones de campagne](chapters/franchise_goldsrc_source_review_20261216.md) : 19 pistes annotées et 19 complémentaires ; Outcry non confirmé. Aucun BSP relu.
