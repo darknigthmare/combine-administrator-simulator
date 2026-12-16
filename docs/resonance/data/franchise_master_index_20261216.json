@@ -3080,7 +3080,9 @@
       "link": {
         "target": "gordon_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-002",
@@ -3093,7 +3095,9 @@
       "link": {
         "target": "barney_blueshift",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-003",
@@ -3106,7 +3110,9 @@
       "link": {
         "target": "zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-004",
@@ -3119,7 +3125,9 @@
       "link": {
         "target": "vortigaunt_hl2",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-005",
@@ -3129,7 +3137,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-006",
@@ -3139,7 +3149,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-007",
@@ -3149,7 +3161,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-008",
@@ -3162,7 +3176,9 @@
       "link": {
         "target": "headcrab_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-009",
@@ -3175,7 +3191,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-010",
@@ -3188,7 +3206,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-011",
@@ -3201,7 +3221,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-012",
@@ -3214,7 +3236,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-013",
@@ -3227,7 +3251,9 @@
       "link": {
         "target": "STG_02_HL1_TEST_CHAMBER",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-014",
@@ -3237,7 +3263,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-015",
@@ -3247,7 +3275,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-016",
@@ -3257,7 +3287,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-017",
@@ -3270,7 +3302,9 @@
       "link": {
         "target": "gargantua_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-018",
@@ -3280,7 +3314,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-019",
@@ -3290,7 +3326,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-020",
@@ -3300,7 +3338,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-021",
@@ -3316,7 +3356,9 @@
           "STG_EXT_HL1_SURFACE_DAM"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-022",
@@ -3326,7 +3368,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-023",
@@ -3336,7 +3380,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-024",
@@ -3349,7 +3395,9 @@
       "link": {
         "target": "gonarch_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-025",
@@ -3362,7 +3410,9 @@
       "link": {
         "target": "nihilanth_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-026",
@@ -3372,7 +3422,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-027",
@@ -3388,7 +3440,9 @@
           "STG_01_HL1_TRAM"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-028",
@@ -3401,7 +3455,9 @@
       "link": {
         "target": "STG_01_HL1_TRAM",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-029",
@@ -3411,7 +3467,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-030",
@@ -3421,7 +3479,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-031",
@@ -3431,7 +3491,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-032",
@@ -3441,7 +3503,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-033",
@@ -3451,7 +3515,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-034",
@@ -3461,7 +3527,9 @@
       "source": "Half-Life 1998",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-035",
@@ -3474,7 +3542,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-036",
@@ -3487,7 +3557,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-037",
@@ -3500,7 +3572,9 @@
       "link": {
         "target": "zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-038",
@@ -3513,7 +3587,9 @@
       "link": {
         "target": "zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-039",
@@ -3526,7 +3602,9 @@
       "link": {
         "target": "black_ops_male_op4",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-040",
@@ -3539,7 +3617,9 @@
       "link": {
         "target": "black_ops_male_op4",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-041",
@@ -3552,7 +3632,9 @@
       "link": {
         "target": "black_ops_male_op4",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-042",
@@ -3562,7 +3644,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-043",
@@ -3572,7 +3656,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-044",
@@ -3582,7 +3668,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-045",
@@ -3592,7 +3680,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-046",
@@ -3602,7 +3692,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-047",
@@ -3612,7 +3704,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-048",
@@ -3622,7 +3716,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-049",
@@ -3632,7 +3728,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-050",
@@ -3645,7 +3743,9 @@
       "link": {
         "target": "pit_worm_op4",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-051",
@@ -3655,7 +3755,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-052",
@@ -3665,7 +3767,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-053",
@@ -3678,7 +3782,9 @@
       "link": {
         "target": "gene_worm_op4",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-054",
@@ -3688,7 +3794,9 @@
       "source": "Opposing Force",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-055",
@@ -3698,7 +3806,9 @@
       "source": "Blue Shift",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-056",
@@ -3708,7 +3818,9 @@
       "source": "Blue Shift",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-057",
@@ -3718,7 +3830,9 @@
       "source": "Blue Shift",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-058",
@@ -3731,7 +3845,9 @@
       "link": {
         "target": "STG_08_BS_FREIGHT",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-059",
@@ -3744,7 +3860,9 @@
       "link": {
         "target": "STG_EXT_BS_XEN_RELAY",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-060",
@@ -3754,7 +3872,9 @@
       "source": "Blue Shift",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-061",
@@ -3764,7 +3884,9 @@
       "source": "Blue Shift",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-062",
@@ -3774,7 +3896,9 @@
       "source": "Blue Shift",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-063",
@@ -3787,7 +3911,9 @@
       "link": {
         "target": "vortigaunt_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-064",
@@ -3797,7 +3923,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-065",
@@ -3807,7 +3935,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-066",
@@ -3817,7 +3947,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-067",
@@ -3827,7 +3959,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-068",
@@ -3840,7 +3974,9 @@
       "link": {
         "target": "STG_EXT_DECAY_DORMITORIES",
         "note": "Sous-lieu à comparer"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-069",
@@ -3850,7 +3986,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-070",
@@ -3860,7 +3998,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-071",
@@ -3870,7 +4010,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-072",
@@ -3880,7 +4022,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-073",
@@ -3890,7 +4034,9 @@
       "source": "Decay",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-074",
@@ -3900,7 +4046,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-075",
@@ -3910,7 +4058,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-076",
@@ -3920,7 +4070,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-077",
@@ -3930,7 +4082,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-078",
@@ -3940,7 +4094,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-079",
@@ -3950,7 +4106,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-080",
@@ -3963,7 +4121,9 @@
       "link": {
         "target": "odessa_hl2",
         "note": "Même identité ; variante éventuelle à préciser"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-081",
@@ -3976,7 +4136,9 @@
       "link": {
         "target": "vortigaunt_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-082",
@@ -3989,7 +4151,9 @@
       "link": {
         "target": "fast_zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-083",
@@ -4002,7 +4166,9 @@
       "link": {
         "target": "poison_zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-084",
@@ -4015,7 +4181,9 @@
       "link": {
         "target": "headcrab_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-085",
@@ -4025,7 +4193,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-086",
@@ -4035,7 +4205,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-087",
@@ -4045,7 +4217,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-088",
@@ -4055,7 +4229,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-089",
@@ -4068,7 +4244,9 @@
       "link": {
         "target": "breen_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-090",
@@ -4081,7 +4259,9 @@
       "link": {
         "target": "civil_protection_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-091",
@@ -4097,7 +4277,9 @@
           "STG_11_HL2_STATION"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-092",
@@ -4107,7 +4289,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-093",
@@ -4120,7 +4304,9 @@
       "link": {
         "target": "STG_12_HL2_CANALS",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-094",
@@ -4130,7 +4316,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-095",
@@ -4140,7 +4328,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-096",
@@ -4150,7 +4340,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-097",
@@ -4160,7 +4352,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-098",
@@ -4170,7 +4364,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-099",
@@ -4183,7 +4379,9 @@
       "link": {
         "target": "STG_15_HL2_NOVA",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-100",
@@ -4193,7 +4391,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-101",
@@ -4203,7 +4403,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-102",
@@ -4213,7 +4415,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-103",
@@ -4229,7 +4433,9 @@
           "STG_16_HL2_CITADEL"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-104",
@@ -4245,7 +4451,9 @@
           "STG_16_HL2_CITADEL"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-105",
@@ -4255,7 +4463,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-106",
@@ -4265,7 +4475,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-107",
@@ -4275,7 +4487,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-108",
@@ -4285,7 +4499,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-109",
@@ -4295,7 +4511,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-110",
@@ -4305,7 +4523,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-111",
@@ -4315,7 +4535,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-112",
@@ -4325,7 +4547,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-113",
@@ -4335,7 +4559,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-114",
@@ -4345,7 +4571,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-115",
@@ -4355,7 +4583,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "released_noncombat_identity",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-116",
@@ -4365,7 +4595,9 @@
       "source": "Half-Life 2",
       "physical_status": "unknown",
       "reference_status": "released_noncombat_identity",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-117",
@@ -4378,7 +4610,9 @@
       "link": {
         "target": "proj_headcrab_canister_hl2",
         "note": "Même objet ; vérifier modèle et usage décor"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-118",
@@ -4394,7 +4628,9 @@
           "STG_17_EP1_CORE"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-119",
@@ -4407,7 +4643,9 @@
       "link": {
         "target": "STG_17_EP1_CORE",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-120",
@@ -4417,7 +4655,9 @@
       "source": "Episode One",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-121",
@@ -4427,7 +4667,9 @@
       "source": "Episode One",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-122",
@@ -4440,7 +4682,9 @@
       "link": {
         "target": "STG_18_EP1_EVAC",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-123",
@@ -4450,7 +4694,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-124",
@@ -4463,7 +4709,9 @@
       "link": {
         "target": "STG_19_EP2_ANTLION",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-125",
@@ -4473,7 +4721,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-126",
@@ -4483,7 +4733,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-127",
@@ -4493,7 +4745,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-128",
@@ -4503,7 +4757,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-129",
@@ -4516,7 +4772,9 @@
       "link": {
         "target": "STG_20_EP2_WHITEFOREST",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-130",
@@ -4526,7 +4784,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-131",
@@ -4536,7 +4796,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-132",
@@ -4546,7 +4808,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-133",
@@ -4556,7 +4820,9 @@
       "source": "Episode Two",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-134",
@@ -4569,7 +4835,9 @@
       "link": {
         "target": "zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-135",
@@ -4579,7 +4847,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "archive_unused",
-      "link": null
+      "link": null,
+      "production_gate": "archive_only",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-136",
@@ -4592,7 +4862,9 @@
       "link": {
         "target": "headcrab_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-137",
@@ -4605,7 +4877,9 @@
       "link": {
         "target": "poison_zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-138",
@@ -4618,7 +4892,9 @@
       "link": {
         "target": "vortigaunt_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-139",
@@ -4631,7 +4907,9 @@
       "link": {
         "target": "antlion_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-140",
@@ -4644,7 +4922,9 @@
       "link": {
         "target": "antlion_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-141",
@@ -4654,7 +4934,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "needs_distinction",
-      "link": null
+      "link": null,
+      "production_gate": "blocked_pending_identity_evidence",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-142",
@@ -4664,7 +4946,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "released_identity",
-      "link": null
+      "link": null,
+      "production_gate": "model_reference_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-143",
@@ -4674,7 +4958,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-144",
@@ -4687,7 +4973,9 @@
       "link": {
         "target": "STG_22_HLA_QUARANTINE",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-145",
@@ -4697,7 +4985,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-146",
@@ -4707,7 +4997,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-147",
@@ -4720,7 +5012,9 @@
       "link": {
         "target": "STG_EXT_HLA_NORTHERN_STAR",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-148",
@@ -4730,7 +5024,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-149",
@@ -4743,7 +5039,9 @@
       "link": {
         "target": "STG_23_HLA_DISTILLERY",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-150",
@@ -4756,7 +5054,9 @@
       "link": {
         "target": "STG_EXT_HLA_ZOO",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-151",
@@ -4766,7 +5066,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-152",
@@ -4776,7 +5078,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-153",
@@ -4789,7 +5093,9 @@
       "link": {
         "target": "STG_24_HLA_VAULT",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-154",
@@ -4799,7 +5105,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-155",
@@ -4809,7 +5117,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-156",
@@ -4819,7 +5129,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-157",
@@ -4829,7 +5141,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "released_identity",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-158",
@@ -4839,7 +5153,9 @@
       "source": "Half-Life Alyx",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-159",
@@ -4849,7 +5165,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-160",
@@ -4859,7 +5177,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-161",
@@ -4872,7 +5192,9 @@
       "link": {
         "target": "glados_portal1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-162",
@@ -4885,7 +5207,9 @@
       "link": {
         "target": "glados_portal1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-163",
@@ -4898,7 +5222,9 @@
       "link": {
         "target": "glados_portal1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-164",
@@ -4911,7 +5237,9 @@
       "link": {
         "target": "glados_portal1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-165",
@@ -4924,7 +5252,9 @@
       "link": {
         "target": "glados_portal1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-166",
@@ -4937,7 +5267,9 @@
       "link": {
         "target": "STG_EXT_PORTAL1_RELAXATION",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-167",
@@ -4947,7 +5279,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-168",
@@ -4957,7 +5291,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-169",
@@ -4967,7 +5303,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-170",
@@ -4977,7 +5315,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-171",
@@ -4987,7 +5327,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-172",
@@ -4997,7 +5339,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-173",
@@ -5007,7 +5351,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-174",
@@ -5017,7 +5363,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-175",
@@ -5027,7 +5375,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-176",
@@ -5037,7 +5387,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-177",
@@ -5047,7 +5399,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-178",
@@ -5057,7 +5411,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-179",
@@ -5067,7 +5423,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-180",
@@ -5077,7 +5435,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-181",
@@ -5087,7 +5447,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-182",
@@ -5097,7 +5459,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-183",
@@ -5107,7 +5471,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-184",
@@ -5117,7 +5483,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-185",
@@ -5133,7 +5501,9 @@
           "glados_portal1"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-186",
@@ -5143,7 +5513,9 @@
       "source": "Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-187",
@@ -5156,7 +5528,9 @@
       "link": {
         "target": "STG_EXT_PORTAL1_MAINTENANCE",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-188",
@@ -5169,7 +5543,9 @@
       "link": {
         "target": "STG_EXT_PORTAL1_MAINTENANCE",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-189",
@@ -5179,7 +5555,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-190",
@@ -5189,7 +5567,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-191",
@@ -5202,7 +5582,9 @@
       "link": {
         "target": "sentry_turret_portal2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-192",
@@ -5215,7 +5597,9 @@
       "link": {
         "target": "defective_turret_portal2",
         "note": "Alias de sujet ; pas de nouvelle cible sans différence"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-193",
@@ -5228,7 +5612,9 @@
       "link": {
         "target": "sentry_turret_portal2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-194",
@@ -5241,7 +5627,9 @@
       "link": {
         "target": "sentry_turret_portal2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-195",
@@ -5254,7 +5642,9 @@
       "link": {
         "target": "glados_portal1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-196",
@@ -5264,7 +5654,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-197",
@@ -5274,7 +5666,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-198",
@@ -5284,7 +5678,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-199",
@@ -5297,7 +5693,9 @@
       "link": {
         "target": "STG_EXT_PORTAL2_RELAXATION",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-200",
@@ -5307,7 +5705,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-201",
@@ -5317,7 +5717,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-202",
@@ -5327,7 +5729,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-203",
@@ -5343,7 +5747,9 @@
           "STG_EXT_PORTAL2_TURRET_FACTORY"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-204",
@@ -5359,7 +5765,9 @@
           "STG_EXT_PORTAL2_OLD_APERTURE"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-205",
@@ -5375,7 +5783,9 @@
           "STG_EXT_PORTAL2_OLD_APERTURE"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-206",
@@ -5385,7 +5795,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-207",
@@ -5401,7 +5813,9 @@
           "wheatley_portal2"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-208",
@@ -5414,7 +5828,9 @@
       "link": {
         "target": "STG_EXT_PORTAL2_OLD_APERTURE",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-209",
@@ -5427,7 +5843,9 @@
       "link": {
         "target": "STG_EXT_PORTAL2_OLD_APERTURE",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-210",
@@ -5440,7 +5858,9 @@
       "link": {
         "target": "STG_EXT_PORTAL2_OLD_APERTURE",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-211",
@@ -5450,7 +5870,9 @@
       "source": "Portal 2",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-212",
@@ -5460,7 +5882,9 @@
       "source": "Portal 2 Coop",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-213",
@@ -5470,7 +5894,9 @@
       "source": "Portal 2 Coop",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-214",
@@ -5480,7 +5906,9 @@
       "source": "Portal 2 Coop",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-215",
@@ -5490,7 +5918,9 @@
       "source": "Portal 2 Coop",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-216",
@@ -5500,7 +5930,9 @@
       "source": "Portal 2 Coop",
       "physical_status": "unknown",
       "reference_status": "documented_campaign_section",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-217",
@@ -5513,7 +5945,9 @@
       "link": {
         "target": "STG_EXT_PORTAL2_COOP_HUB",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-218",
@@ -5523,7 +5957,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-219",
@@ -5533,7 +5969,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-220",
@@ -5543,7 +5981,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-221",
@@ -5553,7 +5993,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-222",
@@ -5563,7 +6005,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-223",
@@ -5573,7 +6017,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-224",
@@ -5583,7 +6029,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-225",
@@ -5593,7 +6041,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-226",
@@ -5603,7 +6053,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-227",
@@ -5613,7 +6065,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-228",
@@ -5623,7 +6077,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-229",
@@ -5633,7 +6089,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-230",
@@ -5643,7 +6101,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-231",
@@ -5653,7 +6113,9 @@
       "source": "Portal Still Alive",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-232",
@@ -5666,7 +6128,9 @@
       "link": {
         "target": "STG_EXT_DESKJOB_FACTORY",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-233",
@@ -5676,7 +6140,9 @@
       "source": "Aperture Desk Job",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-234",
@@ -5689,7 +6155,9 @@
       "link": {
         "target": "STG_EXT_DESKJOB_OFFICE",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-235",
@@ -5699,7 +6167,9 @@
       "source": "Aperture Desk Job",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-236",
@@ -5709,7 +6179,9 @@
       "source": "Aperture Desk Job",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-237",
@@ -5725,7 +6197,9 @@
           "appliance_turret_deskjob"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-238",
@@ -5735,7 +6209,9 @@
       "source": "Aperture Desk Job",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-239",
@@ -5745,7 +6221,9 @@
       "source": "Aperture Desk Job",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-240",
@@ -5755,7 +6233,9 @@
       "source": "Half-Life / Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-241",
@@ -5765,7 +6245,9 @@
       "source": "Half-Life / Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-242",
@@ -5775,7 +6257,9 @@
       "source": "Half-Life / Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-243",
@@ -5785,7 +6269,9 @@
       "source": "Half-Life / Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-244",
@@ -5795,7 +6281,9 @@
       "source": "Half-Life / Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-245",
@@ -5805,7 +6293,9 @@
       "source": "Half-Life / Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-246",
@@ -5818,7 +6308,9 @@
       "link": {
         "target": "proj_hand_grenade_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-247",
@@ -5831,7 +6323,9 @@
       "link": {
         "target": "proj_hand_grenade_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-248",
@@ -5844,7 +6338,9 @@
       "link": {
         "target": "proj_combine_grenade_hla",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-249",
@@ -5857,7 +6353,9 @@
       "link": {
         "target": "proj_rpg_rocket_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-250",
@@ -5870,7 +6368,9 @@
       "link": {
         "target": "proj_rpg_rocket_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-251",
@@ -5883,7 +6383,9 @@
       "link": {
         "target": "rollermine_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-252",
@@ -5896,7 +6398,9 @@
       "link": {
         "target": "stalker_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-253",
@@ -5909,7 +6413,9 @@
       "link": {
         "target": "proj_antlion_spit_hla",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-254",
@@ -5922,7 +6428,9 @@
       "link": {
         "target": "proj_aperture_bomb_portal2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-255",
@@ -5935,7 +6443,9 @@
       "link": {
         "target": "fx_thermal_beam_portal2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-256",
@@ -5945,7 +6455,9 @@
       "source": "Half-Life / Portal",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-257",
@@ -5964,7 +6476,9 @@
           "fx_portals_coop_portal2"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-258",
@@ -5983,7 +6497,9 @@
           "fx_portals_coop_portal2"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-259",
@@ -6001,7 +6517,9 @@
           "proj_conversion_gel_portal2"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-260",
@@ -6019,7 +6537,9 @@
           "proj_conversion_gel_portal2"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-261",
@@ -6032,7 +6552,9 @@
       "link": {
         "target": "advisor_extraction_ep2",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-262",
@@ -6045,7 +6567,9 @@
       "link": {
         "target": "proj_magnusson_device_ep2",
         "note": "État impact enfant"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-263",
@@ -6058,7 +6582,9 @@
       "link": {
         "target": "proj_headcrab_canister_hl2",
         "note": "État FX enfant, pas nouvelle famille"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "AUD-264",
@@ -6071,7 +6597,9 @@
       "link": {
         "target": "archive_air_exchange_hl2",
         "note": "Alias confirmé"
-      }
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-265",
@@ -6081,7 +6609,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-266",
@@ -6091,7 +6621,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "STG_12_HL2_CANALS",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-267",
@@ -6104,7 +6639,9 @@
       "link": {
         "target": "archive_borealis_hl2_cut",
         "note": "Sous-lieu, pas alias strict"
-      }
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-268",
@@ -6117,7 +6654,9 @@
       "link": {
         "target": "archive_depot_early_hl2",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-269",
@@ -6127,7 +6666,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_citadel_early_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-270",
@@ -6137,7 +6681,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-271",
@@ -6147,7 +6693,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-272",
@@ -6157,7 +6705,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_alien_combine_soldier_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-273",
@@ -6167,7 +6720,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_sniper_rifle_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-274",
@@ -6177,7 +6735,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-275",
@@ -6187,7 +6747,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-276",
@@ -6197,7 +6759,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "apc_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-277",
@@ -6207,7 +6774,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_jetski_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-278",
@@ -6217,7 +6789,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-279",
@@ -6227,7 +6801,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "dropship_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-280",
@@ -6237,7 +6816,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-281",
@@ -6247,7 +6828,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-282",
@@ -6257,7 +6840,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-283",
@@ -6270,7 +6855,9 @@
       "link": {
         "target": "archive_sniper_rifle_hl2",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-284",
@@ -6280,7 +6867,12 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_immolator_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-285",
@@ -6290,7 +6882,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-286",
@@ -6300,7 +6894,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-287",
@@ -6310,7 +6906,9 @@
       "source": "HL2 Beta / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-288",
@@ -6320,7 +6918,12 @@
       "source": "Episode Three / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-289",
@@ -6330,7 +6933,12 @@
       "source": "Episode Three / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-290",
@@ -6340,7 +6948,12 @@
       "source": "Episode Three / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-291",
@@ -6353,7 +6966,9 @@
       "link": {
         "target": "archive_icegun_ep3",
         "note": "Variantes enfant à documenter"
-      }
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-292",
@@ -6366,7 +6981,9 @@
       "link": {
         "target": "archive_blob_ep3",
         "note": "Variantes enfant à documenter"
-      }
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-293",
@@ -6376,7 +6993,9 @@
       "source": "Portal / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-294",
@@ -6386,7 +7005,9 @@
       "source": "Portal / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-295",
@@ -6396,7 +7017,12 @@
       "source": "Portal / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-296",
@@ -6406,7 +7032,12 @@
       "source": "Portal / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-297",
@@ -6416,7 +7047,12 @@
       "source": "Portal / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_betty_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "AUD-298",
@@ -6426,7 +7062,12 @@
       "source": "Portal / archives",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": {
+        "target": "archive_mel_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "production_gate": "primary_revision_required",
+      "runtime_enabled": false
     },
     {
       "id": "EXT-001",
@@ -6436,7 +7077,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-002",
@@ -6446,7 +7089,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-003",
@@ -6456,7 +7101,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-004",
@@ -6466,7 +7113,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-005",
@@ -6476,7 +7125,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-006",
@@ -6486,7 +7137,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-007",
@@ -6496,7 +7149,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-008",
@@ -6506,7 +7161,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-009",
@@ -6516,7 +7173,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-010",
@@ -6526,7 +7185,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-011",
@@ -6536,7 +7197,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-012",
@@ -6546,7 +7209,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-013",
@@ -6556,7 +7221,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "not_listed_needs_evidence",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-014",
@@ -6569,7 +7236,9 @@
       "link": {
         "target": "STG_EXT_HLDM_ROCKET_FRENZY",
         "note": "Doublon de EXT-019 ; édition HL25"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-015",
@@ -6582,7 +7251,9 @@
       "link": {
         "target": "STG_EXT_HLDM_POOL_PARTY",
         "note": "Doublon de EXT-017 ; édition HL25"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-016",
@@ -6595,7 +7266,9 @@
       "link": {
         "target": "STG_EXT_HLDM_CONTAMINATION",
         "note": "Alias confirmé"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-017",
@@ -6608,7 +7281,9 @@
       "link": {
         "target": "STG_EXT_HLDM_POOL_PARTY",
         "note": "Alias confirmé"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-018",
@@ -6621,7 +7296,9 @@
       "link": {
         "target": "STG_EXT_HLDM_DISPOSAL",
         "note": "Alias confirmé"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-019",
@@ -6634,7 +7311,9 @@
       "link": {
         "target": "STG_EXT_HLDM_ROCKET_FRENZY",
         "note": "Alias confirmé"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-020",
@@ -6644,7 +7323,9 @@
       "source": "HL2 Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-021",
@@ -6654,7 +7335,9 @@
       "source": "HL2 Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-022",
@@ -6664,7 +7347,9 @@
       "source": "HL2 Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-023",
@@ -6674,7 +7359,9 @@
       "source": "HL2 Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-024",
@@ -6684,7 +7371,9 @@
       "source": "HL2 Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-025",
@@ -6694,7 +7383,9 @@
       "source": "HL2 Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-026",
@@ -6704,7 +7395,9 @@
       "source": "HL2 Deathmatch",
       "physical_status": "unknown",
       "reference_status": "documented_multiplayer_map",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-027",
@@ -6720,7 +7413,9 @@
           "barney_blueshift"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-028",
@@ -6736,7 +7431,9 @@
           "gina_decay"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-029",
@@ -6752,7 +7449,9 @@
           "gordon_hl1"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-030",
@@ -6762,7 +7461,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-031",
@@ -6778,7 +7479,9 @@
           "hecu_hl1"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-032",
@@ -6788,7 +7491,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-033",
@@ -6798,7 +7503,9 @@
       "source": "HL Deathmatch",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-034",
@@ -6814,7 +7521,9 @@
           "scientist_slick_hl1"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-035",
@@ -6830,7 +7539,9 @@
           "zombie_hl2"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-036",
@@ -6843,7 +7554,9 @@
       "link": {
         "target": "gordon_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-037",
@@ -6856,7 +7569,9 @@
       "link": {
         "target": "barney_blueshift",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-038",
@@ -6869,7 +7584,9 @@
       "link": {
         "target": "costume_scientist_glasses_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-039",
@@ -6882,7 +7599,9 @@
       "link": {
         "target": "costume_scientist_einstein_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-040",
@@ -6895,7 +7614,9 @@
       "link": {
         "target": "costume_scientist_luther_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-041",
@@ -6908,7 +7629,9 @@
       "link": {
         "target": "scientist_slick_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-042",
@@ -6921,7 +7644,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-043",
@@ -6934,7 +7659,9 @@
       "link": {
         "target": "black_ops_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-044",
@@ -6947,7 +7674,9 @@
       "link": {
         "target": "alien_grunt_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-045",
@@ -6960,7 +7689,9 @@
       "link": {
         "target": "vortigaunt_hl2",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-046",
@@ -6973,7 +7704,9 @@
       "link": {
         "target": "headcrab_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-047",
@@ -6986,7 +7719,9 @@
       "link": {
         "target": "zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-048",
@@ -6999,7 +7734,9 @@
       "link": {
         "target": "bullsquid_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-049",
@@ -7012,7 +7749,9 @@
       "link": {
         "target": "houndeye_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-050",
@@ -7025,7 +7764,9 @@
       "link": {
         "target": "gina_decay",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-051",
@@ -7038,7 +7779,9 @@
       "link": {
         "target": "colette_decay",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-052",
@@ -7051,7 +7794,9 @@
       "link": {
         "target": "gordon_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-053",
@@ -7064,7 +7809,9 @@
       "link": {
         "target": "barney_blueshift",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-054",
@@ -7077,7 +7824,9 @@
       "link": {
         "target": "gordon_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-055",
@@ -7090,7 +7839,9 @@
       "link": {
         "target": "barney_blueshift",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-056",
@@ -7106,7 +7857,9 @@
           "scientist_slick_hl1"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-057",
@@ -7116,7 +7869,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-058",
@@ -7129,7 +7884,9 @@
       "link": {
         "target": "eli_hl2",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-059",
@@ -7142,7 +7899,9 @@
       "link": {
         "target": "kleiner_hl2",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-060",
@@ -7155,7 +7914,9 @@
       "link": {
         "target": "gman_hl2",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-061",
@@ -7168,7 +7929,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-062",
@@ -7181,7 +7944,9 @@
       "link": {
         "target": "black_ops_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-063",
@@ -7194,7 +7959,9 @@
       "link": {
         "target": "vortigaunt_hl2",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-064",
@@ -7207,7 +7974,9 @@
       "link": {
         "target": "alien_grunt_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-065",
@@ -7220,7 +7989,9 @@
       "link": {
         "target": "alien_controller_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-066",
@@ -7233,7 +8004,9 @@
       "link": {
         "target": "headcrab_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-067",
@@ -7246,7 +8019,9 @@
       "link": {
         "target": "zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-068",
@@ -7259,7 +8034,9 @@
       "link": {
         "target": "bullsquid_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-069",
@@ -7272,7 +8049,9 @@
       "link": {
         "target": "houndeye_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-070",
@@ -7285,7 +8064,9 @@
       "link": {
         "target": "barnacle_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-071",
@@ -7298,7 +8079,9 @@
       "link": {
         "target": "ichthyosaur_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-072",
@@ -7311,7 +8094,9 @@
       "link": {
         "target": "snark_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-073",
@@ -7321,7 +8106,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-074",
@@ -7331,7 +8118,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-075",
@@ -7344,7 +8133,9 @@
       "link": {
         "target": "gargantua_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-076",
@@ -7357,7 +8148,9 @@
       "link": {
         "target": "gonarch_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-077",
@@ -7370,7 +8163,9 @@
       "link": {
         "target": "nihilanth_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-078",
@@ -7383,7 +8178,9 @@
       "link": {
         "target": "tentacles_blastpit_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-079",
@@ -7396,7 +8193,9 @@
       "link": {
         "target": "apache_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-080",
@@ -7409,7 +8208,9 @@
       "link": {
         "target": "osprey_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-081",
@@ -7422,7 +8223,9 @@
       "link": {
         "target": "abrams_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-082",
@@ -7435,7 +8238,9 @@
       "link": {
         "target": "bradley_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-083",
@@ -7448,7 +8253,9 @@
       "link": {
         "target": "STG_01_HL1_TRAM",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-084",
@@ -7461,7 +8268,9 @@
       "link": {
         "target": "STG_02_HL1_TEST_CHAMBER",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-085",
@@ -7471,7 +8280,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-086",
@@ -7481,7 +8292,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-087",
@@ -7491,7 +8304,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-088",
@@ -7504,7 +8319,9 @@
       "link": {
         "target": "STG_03_HL1_BLAST_PIT",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-089",
@@ -7514,7 +8331,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-090",
@@ -7524,7 +8343,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-091",
@@ -7534,7 +8355,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-092",
@@ -7544,7 +8367,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-093",
@@ -7557,7 +8382,9 @@
       "link": {
         "target": "STG_EXT_HL1_QUESTIONABLE_ETHICS",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-094",
@@ -7570,7 +8397,9 @@
       "link": {
         "target": "STG_EXT_HL1_SURFACE_DAM",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-095",
@@ -7580,7 +8409,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-096",
@@ -7593,7 +8424,9 @@
       "link": {
         "target": "STG_04_HL1_LAMBDA",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-097",
@@ -7606,7 +8439,9 @@
       "link": {
         "target": "STG_05_HL1_XEN",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-098",
@@ -7616,7 +8451,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-099",
@@ -7626,7 +8463,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-100",
@@ -7636,7 +8475,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-101",
@@ -7646,7 +8487,9 @@
       "source": "Black Mesa",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-102",
@@ -7659,7 +8502,9 @@
       "link": {
         "target": "proj_hornet_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-103",
@@ -7672,7 +8517,9 @@
       "link": {
         "target": "proj_bullsquid_spit_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-104",
@@ -7685,7 +8532,9 @@
       "link": {
         "target": "fx_houndeye_sonic_ring_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-105",
@@ -7698,7 +8547,9 @@
       "link": {
         "target": "fx_vortigaunt_zap_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-106",
@@ -7711,7 +8562,9 @@
       "link": {
         "target": "proj_controller_orb_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-107",
@@ -7724,7 +8577,9 @@
       "link": {
         "target": "proj_nihilanth_energy_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-108",
@@ -7737,7 +8592,9 @@
       "link": {
         "target": "proj_gonarch_mortar_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-109",
@@ -7750,7 +8607,9 @@
       "link": {
         "target": "fx_gargantua_flame_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-110",
@@ -7763,7 +8622,9 @@
       "link": {
         "target": "fx_gauss_beam_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-111",
@@ -7776,7 +8637,9 @@
       "link": {
         "target": "fx_gluon_beam_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-112",
@@ -7789,7 +8652,9 @@
       "link": {
         "target": "proj_rpg_rocket_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-113",
@@ -7802,7 +8667,9 @@
       "link": {
         "target": "proj_crossbow_bolt_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-114",
@@ -7815,7 +8682,9 @@
       "link": {
         "target": "proj_hand_grenade_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-115",
@@ -7828,7 +8697,9 @@
       "link": {
         "target": "proj_snark_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-116",
@@ -7841,7 +8712,9 @@
       "link": {
         "target": "fx_tripmine_laser_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-117",
@@ -7851,7 +8724,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-118",
@@ -7861,7 +8736,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-119",
@@ -7871,7 +8748,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-120",
@@ -7881,7 +8760,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-121",
@@ -7891,7 +8772,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-122",
@@ -7901,7 +8784,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-123",
@@ -7911,7 +8796,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-124",
@@ -7921,7 +8808,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-125",
@@ -7937,7 +8826,9 @@
           "atlas_portal2"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-126",
@@ -7947,7 +8838,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-127",
@@ -7957,7 +8850,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-128",
@@ -7967,7 +8862,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-129",
@@ -7977,7 +8874,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": "blocked_pending_identity_evidence",
+      "runtime_enabled": false
     },
     {
       "id": "EXT-130",
@@ -7987,7 +8886,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-131",
@@ -7997,7 +8898,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-132",
@@ -8007,7 +8910,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-133",
@@ -8017,7 +8922,9 @@
       "source": "The Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-134",
@@ -8027,7 +8934,9 @@
       "source": "Aperture Hand Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-135",
@@ -8037,7 +8946,9 @@
       "source": "Aperture Hand Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-136",
@@ -8047,7 +8958,9 @@
       "source": "Aperture Hand Lab",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-137",
@@ -8060,7 +8973,9 @@
       "link": {
         "target": "gordon_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-138",
@@ -8076,7 +8991,9 @@
           "scientist_slick_hl1"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-139",
@@ -8092,7 +9009,9 @@
           "barney_blueshift"
         ],
         "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-140",
@@ -8105,7 +9024,9 @@
       "link": {
         "target": "hecu_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-141",
@@ -8118,7 +9039,9 @@
       "link": {
         "target": "vortigaunt_hl2",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-142",
@@ -8131,7 +9054,9 @@
       "link": {
         "target": "headcrab_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-143",
@@ -8144,7 +9069,9 @@
       "link": {
         "target": "zombie_hl2",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-144",
@@ -8157,7 +9084,9 @@
       "link": {
         "target": "gargantua_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-145",
@@ -8170,7 +9099,9 @@
       "link": {
         "target": "gonarch_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-146",
@@ -8183,7 +9114,9 @@
       "link": {
         "target": "nihilanth_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-147",
@@ -8193,7 +9126,9 @@
       "source": "Half-Life Source",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "EXT-148",
@@ -8203,7 +9138,9 @@
       "source": "Half-Life Source",
       "physical_status": "unknown",
       "reference_status": "to_verify",
-      "link": null
+      "link": null,
+      "production_gate": null,
+      "runtime_enabled": false
     },
     {
       "id": "HLA-SRC-01",
