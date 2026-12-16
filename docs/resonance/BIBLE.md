@@ -4814,3 +4814,6 @@ Complément costumes : 18/18 fiches retrouvées dans les deux extensions. [Corre
 
 
 Complément archives : 81 notices et 11 révisions rapprochées par identifiant ; 0 cibles sans entrée dans le catalogue du 27 novembre. Les preuves historiques ne constituent pas une nouvelle certification.
+
+
+[Contrôle des noms des 529 pistes](data/expansion_identity_name_review_20261216.json) : 25 correspondances nominales historiques et 504 sans correspondance exacte. Aucun rapprochement nominal ne prouve une identité de version ni une présence physique.
