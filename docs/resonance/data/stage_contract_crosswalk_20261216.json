@@ -5,7 +5,9 @@
     "base_contracts": 24,
     "without_base_contract": 26,
     "layer_contracts": 144,
-    "props": 96
+    "props": 96,
+    "extension_entries": 26,
+    "without_any_catalogue_entry": 0
   },
   "rows": [
     {
@@ -2645,7 +2647,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Choisir le barrage du jeu original; voie 2D ajoutée comme adaptation, volumes du remake Black Mesa exclus.",
+        "reference_status": "community_bitmap_inspected_layout_adaptation_not_certified",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HL1_QUESTIONABLE_ETHICS",
@@ -2662,7 +2671,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Choisir une salle et une carte précises; ne pas mélanger avec le spectromètre déjà catalogué.",
+        "reference_status": "community_bitmap_inspected_layout_adaptation_not_certified",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_UPLINK_COMMUNICATIONS",
@@ -2679,7 +2695,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Capture de la mini-campagne officielle Uplink; un lieu identifié plutôt qu’un laboratoire générique.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLDM_CONTAMINATION",
@@ -2744,7 +2767,57 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Relever la carte Valve contamination; la géométrie de combat 2D reste originale.",
+        "reference_status": "bitmap_inspected_generation_comparison_pending",
+        "official_map_name": null,
+        "layer_contract": [
+          {
+            "id": "L00_ambience",
+            "name_fr": "Ciel mauve et pêche",
+            "parallax": 0,
+            "production_status": "candidate_present",
+            "selected_asset_id": "layer_contamination_hl25_sky_o"
+          },
+          {
+            "id": "L01_far",
+            "name_fr": "Falaises du canyon",
+            "parallax": 0.12,
+            "production_status": "candidate_present",
+            "selected_asset_id": "layer_contamination_hl25_canyon_o"
+          },
+          {
+            "id": "L02_mid",
+            "name_fr": "Bâtiments industriels principaux",
+            "parallax": 0.3,
+            "production_status": "candidate_present",
+            "selected_asset_id": "layer_contamination_hl25_buildings_o"
+          },
+          {
+            "id": "L03_near",
+            "name_fr": "Passerelles proches et garde-corps",
+            "parallax": 0.55,
+            "production_status": "candidate_present",
+            "selected_asset_id": "layer_contamination_hl25_catwalks_rails_v2_o"
+          },
+          {
+            "id": "L04_ground",
+            "name_fr": "Sol de combat",
+            "parallax": 1,
+            "production_status": "candidate_present",
+            "selected_asset_id": "layer_contamination_hl25_floor_o"
+          },
+          {
+            "id": "L05_foreground",
+            "name_fr": "Liseré inférieur du premier plan",
+            "parallax": 1.1,
+            "production_status": "candidate_present",
+            "selected_asset_id": "layer_contamination_hl25_front_edge_v2_o"
+          }
+        ]
+      }
     },
     {
       "id": "STG_EXT_HLDM_POOL_PARTY",
@@ -2767,7 +2840,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Relever la carte officielle pool_party; préserver les piscines de soin et la référence Xen choisie.",
+        "reference_status": "capture_required",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLDM_ROCKET_FRENZY",
@@ -2790,7 +2870,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Capture de la carte officielle rocket_frenzy; ne pas la confondre avec le stage Blast Pit existant.",
+        "reference_status": "capture_required",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_BS_XEN_RELAY",
@@ -2807,7 +2894,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Utiliser le lieu visité pendant Focal Point; géométrie propre à Blue Shift, distincte du Xen HL1 générique.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_DECAY_DORMITORIES",
@@ -2824,7 +2918,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Référence PS2 ht05dorms; ne pas utiliser le port amateur PC comme preuve de l’apparence d’origine.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_LOSTCOAST_MONASTERY",
@@ -2841,7 +2942,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Lieu de la démo officielle; préserver le relevé des matériaux et l’éclairage choisi.",
+        "reference_status": "capture_required",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLA_NORTHERN_STAR",
@@ -2858,7 +2966,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Capture de l’hôtel; choisir un espace identifiable et inscrire tout élargissement de sol comme adaptation 2D.",
+        "reference_status": "community_bitmap_inspected_layout_adaptation_not_certified",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLA_ZOO",
@@ -2875,7 +2990,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Référence du chapitre Captivity; ne pas remplacer par le quartier de quarantaine général déjà au catalogue.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL1_RELAXATION",
@@ -2892,7 +3014,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Apparence initiale Portal 1, environnement clinique intact. La version délabrée Portal 2 est une autre référence.",
+        "reference_status": "capture_required",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL1_TEST17",
@@ -2909,7 +3038,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Sélectionner une vue de la salle source avec dispositifs séparés. Aucun numéro de salle inventé.",
+        "reference_status": "community_bitmap_inspected_layout_adaptation_not_certified",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL1_MAINTENANCE",
@@ -2926,7 +3062,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Couloirs techniques de Portal 1; échelle et trame des murs à capturer avant maître et plans.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL2_RELAXATION",
@@ -2943,7 +3086,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Chambre du début de Portal 2; vieillissement source, pas de combinaison arbitraire avec Portal 1.",
+        "reference_status": "community_bitmap_inspected_layout_adaptation_not_certified",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL2_OLD_APERTURE",
@@ -2960,7 +3110,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Choisir une sphère et une période du secteur ancien; ambiance différente du laboratoire moderne.",
+        "reference_status": "capture_required",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL2_TURRET_FACTORY",
@@ -3013,7 +3170,51 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Secteur industriel de fabrication Portal 2, captures officielles Steam 08 et 09: bras orange, tapis et puits mécanique. Projection latérale recomposée et explicitement adaptée, sans confusion avec une chambre blanche ni le hub coop.",
+        "reference_status": "bitmap_inspected_generation_comparison_pending",
+        "official_map_name": null,
+        "layer_contract": [
+          {
+            "id": "L1",
+            "name_fr": "Atmosphère du puits",
+            "parallax": 0,
+            "production_status": "planned_not_generated"
+          },
+          {
+            "id": "L2",
+            "name_fr": "Charpentes et passerelles lointaines",
+            "parallax": 0.12,
+            "production_status": "planned_not_generated"
+          },
+          {
+            "id": "L3",
+            "name_fr": "Parois industrielles",
+            "parallax": 0.3,
+            "production_status": "planned_not_generated"
+          },
+          {
+            "id": "L4",
+            "name_fr": "Chaîne et bras en arrière-plan",
+            "parallax": 0.55,
+            "production_status": "planned_not_generated"
+          },
+          {
+            "id": "L5",
+            "name_fr": "Sol de combat",
+            "parallax": 1,
+            "production_status": "candidate_present"
+          },
+          {
+            "id": "L6",
+            "name_fr": "Bordure de premier plan",
+            "parallax": 1.1,
+            "production_status": "planned_not_generated"
+          }
+        ]
+      }
     },
     {
       "id": "STG_EXT_PORTAL2_COOP_HUB",
@@ -3030,7 +3231,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Référence du hub coop officiel; pas de chambre communautaire présentée comme carte Valve.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL2_COOP_VAULT",
@@ -3047,7 +3255,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Lieu de conclusion de la campagne coop; stage vide et sujets de stase en arrière-plan optionnel séparé.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_PORTAL2_PEER_REVIEW",
@@ -3064,7 +3279,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Une carte officielle de Peer Review à sélectionner; capture exacte requise, pas de salle générique certifiée.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_DESKJOB_FACTORY",
@@ -3081,7 +3303,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Atelier et établi de Desk Job; conserver sa continuité à part et produire un panorama sans personnage.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_DESKJOB_OFFICE",
@@ -3098,7 +3327,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261120.json",
+        "identity_lock": "Bureau final; tête de Cave livrée séparément comme acteur, pas peinte dans la couche de collision.",
+        "reference_status": "reference_images_inspected_candidate_unvalidated",
+        "official_map_name": null,
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLDM_DISPOSAL",
@@ -3115,7 +3351,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261124.json",
+        "identity_lock": "Installation radioactive de Processing Area 3; relever la carte officielle. Le plan latéral de combat reste une adaptation.",
+        "reference_status": "capture_required",
+        "official_map_name": "disposal",
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLDM_DOUBLE_CROSS",
@@ -3132,7 +3375,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261124.json",
+        "identity_lock": "Carte Further Data republiée; préserver sa géométrie de référence. Ne pas la confondre avec Crossfire.",
+        "reference_status": "capture_required",
+        "official_map_name": "doublecross",
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLDM_RUST_MILL",
@@ -3149,7 +3399,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261124.json",
+        "identity_lock": "Carte Further Data republiée; capturer le secteur choisi avant adaptation latérale.",
+        "reference_status": "capture_required",
+        "official_map_name": "rust_mill",
+        "layer_contract": null
+      }
     },
     {
       "id": "STG_EXT_HLDM_XEN_DM",
@@ -3166,7 +3423,14 @@
         }
       ],
       "competitive": null,
-      "certified": false
+      "certified": false,
+      "extension_contract": {
+        "file": "catalogue_extension_20261124.json",
+        "identity_lock": "Carte Further Data republiée; ne pas la remplacer par Pool Party ou l’îlot campagne de Xen.",
+        "reference_status": "capture_required",
+        "official_map_name": "xen_dm",
+        "layer_contract": null
+      }
     }
   ]
 }
