@@ -4811,3 +4811,6 @@ Complément stages : 26 entrées d’extension rapprochées ; 0 stages sans entr
 
 
 Complément costumes : 18/18 fiches retrouvées dans les deux extensions. [Correspondances des archives](data/archive_contract_crosswalk_20261216.json) : 92 cibles, 8 profils détaillés et 3 reports explicitement documentés dans le contrat du 20 novembre. Ce périmètre ne couvre pas tous les autres catalogues d’archives.
+
+
+Complément archives : 81 notices et 11 révisions rapprochées par identifiant ; 0 cibles sans entrée dans le catalogue du 27 novembre. Les preuves historiques ne constituent pas une nouvelle certification.
