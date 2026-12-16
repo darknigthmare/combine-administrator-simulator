@@ -1,0 +1,50 @@
+{
+  "method": "Same source label and normalized name, no automatic merge",
+  "groups": 2,
+  "entries": 4,
+  "rows": [
+    {
+      "source": "Black Mesa",
+      "name": "Snark",
+      "entries": [
+        {
+          "id": "EXT-072",
+          "category": "character",
+          "link": {
+            "target": "snark_hl1",
+            "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+          }
+        },
+        {
+          "id": "EXT-115",
+          "category": "projectile",
+          "link": {
+            "target": "proj_snark_hl1",
+            "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+          }
+        }
+      ],
+      "decision": "review_same_edition_identity_and_role_before_merge"
+    },
+    {
+      "source": "Black Mesa",
+      "name": "Nihilanth",
+      "entries": [
+        {
+          "id": "EXT-077",
+          "category": "boss",
+          "link": {
+            "target": "nihilanth_hl1",
+            "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+          }
+        },
+        {
+          "id": "EXT-100",
+          "category": "stage",
+          "link": null
+        }
+      ],
+      "decision": "review_same_edition_identity_and_role_before_merge"
+    }
+  ]
+}
