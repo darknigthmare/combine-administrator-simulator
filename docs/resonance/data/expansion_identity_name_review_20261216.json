@@ -2222,7 +2222,8 @@
       "comparison": {
         "target": "archive_air_exchange_hl2",
         "note": "Alias confirmé"
-      }
+      },
+      "version_decision": "archive_revision_comparison_required"
     },
     {
       "id": "AUD-265",
@@ -2627,7 +2628,8 @@
       "comparison": {
         "target": "STG_EXT_HLDM_ROCKET_FRENZY",
         "note": "Doublon de EXT-019 ; édition HL25"
-      }
+      },
+      "version_decision": "map_revision_comparison_required"
     },
     {
       "id": "EXT-015",
@@ -2643,7 +2645,8 @@
       "comparison": {
         "target": "STG_EXT_HLDM_POOL_PARTY",
         "note": "Doublon de EXT-017 ; édition HL25"
-      }
+      },
+      "version_decision": "map_revision_comparison_required"
     },
     {
       "id": "EXT-016",
@@ -2659,7 +2662,8 @@
       "comparison": {
         "target": "STG_EXT_HLDM_CONTAMINATION",
         "note": "Alias confirmé"
-      }
+      },
+      "version_decision": "same_release_identity_candidate"
     },
     {
       "id": "EXT-017",
@@ -2675,7 +2679,8 @@
       "comparison": {
         "target": "STG_EXT_HLDM_POOL_PARTY",
         "note": "Alias confirmé"
-      }
+      },
+      "version_decision": "same_release_identity_candidate"
     },
     {
       "id": "EXT-018",
@@ -2691,7 +2696,8 @@
       "comparison": {
         "target": "STG_EXT_HLDM_DISPOSAL",
         "note": "Alias confirmé"
-      }
+      },
+      "version_decision": "same_release_identity_candidate"
     },
     {
       "id": "EXT-019",
@@ -2707,7 +2713,8 @@
       "comparison": {
         "target": "STG_EXT_HLDM_ROCKET_FRENZY",
         "note": "Alias confirmé"
-      }
+      },
+      "version_decision": "same_release_identity_candidate"
     },
     {
       "id": "EXT-020",
@@ -3111,7 +3118,8 @@
       "comparison": {
         "target": "gman_hl2",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-061",
@@ -3147,7 +3155,8 @@
       "comparison": {
         "target": "vortigaunt_hl2",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-064",
@@ -3163,7 +3172,8 @@
       "comparison": {
         "target": "alien_grunt_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-065",
@@ -3179,7 +3189,8 @@
       "comparison": {
         "target": "alien_controller_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-066",
@@ -3195,7 +3206,8 @@
       "comparison": {
         "target": "headcrab_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-067",
@@ -3221,7 +3233,8 @@
       "comparison": {
         "target": "bullsquid_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-069",
@@ -3237,7 +3250,8 @@
       "comparison": {
         "target": "houndeye_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-070",
@@ -3253,7 +3267,8 @@
       "comparison": {
         "target": "barnacle_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-071",
@@ -3269,7 +3284,8 @@
       "comparison": {
         "target": "ichthyosaur_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-072",
@@ -3285,7 +3301,8 @@
       "comparison": {
         "target": "snark_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-073",
@@ -3325,7 +3342,8 @@
       "comparison": {
         "target": "gonarch_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-077",
@@ -3341,7 +3359,8 @@
       "comparison": {
         "target": "nihilanth_hl1",
         "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-078",
@@ -3544,7 +3563,8 @@
           "png_count": 1
         }
       ],
-      "comparison": null
+      "comparison": null,
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-101",
@@ -3697,7 +3717,8 @@
       "comparison": {
         "target": "proj_snark_hl1",
         "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
-      }
+      },
+      "version_decision": "separate_remake_candidate"
     },
     {
       "id": "EXT-116",
@@ -3915,7 +3936,8 @@
       "comparison": {
         "target": "vortigaunt_hl2",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "version_decision": "port_resource_comparison_required"
     },
     {
       "id": "EXT-142",
@@ -3931,7 +3953,8 @@
       "comparison": {
         "target": "headcrab_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "version_decision": "port_resource_comparison_required"
     },
     {
       "id": "EXT-143",
@@ -3967,7 +3990,8 @@
       "comparison": {
         "target": "gonarch_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "version_decision": "port_resource_comparison_required"
     },
     {
       "id": "EXT-146",
@@ -3983,7 +4007,8 @@
       "comparison": {
         "target": "nihilanth_hl1",
         "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
-      }
+      },
+      "version_decision": "port_resource_comparison_required"
     },
     {
       "id": "EXT-147",
@@ -4580,5 +4605,12 @@
       "exact_name_matches": [],
       "comparison": null
     }
-  ]
+  ],
+  "version_decision_counts": {
+    "archive_revision_comparison_required": 1,
+    "map_revision_comparison_required": 2,
+    "same_release_identity_candidate": 4,
+    "separate_remake_candidate": 14,
+    "port_resource_comparison_required": 4
+  }
 }
