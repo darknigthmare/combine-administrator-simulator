@@ -1,5 +1,20 @@
 # Half Life Resonance
 
+## Addendum du 15–16 décembre 2026 — audit franchise
+
+[Revue des sources Half-Life: Alyx](chapters/franchise_hla_source_review_20261216.md) : 10 pistes annotées, 20 pistes complémentaires à rapprocher ; Fast Headcrab reclassé en archive proposée.
+
+[File nominative des 250 pistes sans rapprochement](production/FRANCHISE_UNRESOLVED_20261216.md), classée par jeu et preuve attendue. Les 195 parents possibles restent à valider.
+
+[Inventaire nominatif et file d’élargissement](chapters/franchise_audit_20261215.md) : 340 cibles historiques reproduites, dont 250 avec candidat et 90 sans PNG, et 298 pistes supplémentaires à rapprocher. Ces pistes ne sont pas déclarées manquantes avant vérification des alias, sources et fichiers. Aucun changement de gameplay ou de certification 1:1.
+
+Compléments : [148 pistes éditions, Deathmatch et spin-offs](chapters/franchise_editions_audit_20261215.md) · [70 fiches originales Blackout — Ligne morte](chapters/blackout_original_roster_20261215.md). [Passe de rapprochement : 16 liens et corrections de catégories](chapters/franchise_reconciliation_20261215.md). [Registre structuré des 446 pistes](data/franchise_expansion_candidates_20261215.json) : 16 rapprochements documentés, 180 parents possibles et 25 groupes de noms identiques à distinguer par édition ou catégorie. Aucun statut physique déduit. 29 corrections de catégorie proposées ; les états de portails et gels peuvent dépendre de plusieurs familles.
+
+[Preuves techniques par cible (JSON)](data/franchise_asset_evidence_20261215.json) : les 340 cibles concordent avec le registre et l’audit historique du 27 novembre après utilisation des `target_ids` explicites. Aucun écart de comptage ni chemin absent de l’audit ; un accessoire partagé hors catalogue (chargeur HEV). Ce rapprochement ne constitue pas une nouvelle lecture physique des PNG.
+
+[File prioritaire des 90 cibles sans PNG](production/FRANCHISE_PRIORITY_QUEUE_20261215.md) · [Checklist de production et recette par cible](data/franchise_production_checklist_20261215.json) : 2 103 contrôles proposés sur les 340 cibles historiques, sans double comptage avec les 694 tâches antérieures.
+
+
 Bible du mode annexe de combat 2D — version 1.13 — 27 novembre 2026
 
 
@@ -4733,3 +4748,78 @@ Aucun livre non consulté, modèle non ouvert, animation non observée ou fichie
 
 
 <!-- END_APPENDED_CUT_CONTENT_20261127_P -->
+
+
+### Revue Portal 2 — 16 décembre
+
+[Parcours coopératifs et campagne](chapters/franchise_portal2_source_review_20261216.md) : 15 pistes annotées avec sources, six sous-zones supplémentaires à rapprocher. Aucun BSP ni PNG relu.
+
+
+### Revue GoldSrc — 16 décembre
+
+[Deathmatch, PS2 et sous-zones de campagne](chapters/franchise_goldsrc_source_review_20261216.md) : 19 pistes annotées et 19 complémentaires ; Outcry non confirmé. Aucun BSP relu.
+
+
+### Revue multijoueur et arcade — 16 décembre
+
+[Cartes Deathmatch, CTF et Survivor](chapters/franchise_multiplayer_arcade_20261216.md) : 38 pistes supplémentaires, dont Avalon communautaire ; neuf pistes existantes annotées. Survivor est un périmètre proposé.
+
+
+### Consolidation des revues — 16 décembre
+
+[Registre des 83 pistes complémentaires](data/franchise_source_supplements_20261216.json) : 17 comparaisons proposées. Total documentaire brut : 340 historiques + 446 pistes initiales + 83 compléments + 70 créations = 939. Aucun statut physique hérité. Avalon et Survivor restent des périmètres distincts.
+
+
+### Index transversal de production
+
+[Index unique des 939 entrées documentaires](data/franchise_master_index_20261216.json) : identifiants uniques contrôlés, 250 cibles avec candidat historique, 90 sans candidat enregistré, 529 pistes de présence inconnue et 70 concepts originaux. Les liens de rapprochement pointent vers des identifiants existants ; aucune certification visuelle implicite.
+
+
+[Contrats du lot P1 — 17 cibles commercialisées sans PNG](production/P1_RELEASED_ASSET_CONTRACTS_20261216.md). Sept libellés de sous-zones GoldSrc corrigés dans l’index transversal ; catégories des compléments normalisées. Aucun nouveau candidat graphique.
+
+
+### Archives — contrôle de révision
+
+15 liens comparatifs supplémentaires ; les pistes d’archives exigent une référence primaire de révision avant production et restent désactivées. Les comparaisons ne sont pas des alias.
+
+
+[File de recherche des 73 archives sans PNG](production/ARCHIVE_RESEARCH_QUEUE_20261216.md) : exigences par catégorie et provenance. Index transversal synchronisé avec les derniers rapprochements et verrous de recherche.
+
+
+[Historique des tentatives des 90 cibles sans PNG](data/franchise_missing_attempt_history_20261216.json) : 13 cibles avec tentative enregistrée, 77 sans tentative associée. Les refus ne doivent pas être contournés ; les références doivent être validées avant production.
+
+
+[Décisions de production des 90 manquants](production/MISSING_TARGET_DECISIONS_20261216.md) : 13 cibles avec refus antérieur, 6 cibles commercialisées sans tentative, 71 archives sans tentative. Aucun contournement ni nouvelle génération.
+
+
+[Correspondances des états VFX](data/fx_state_crosswalk_20261216.json) : 195 états contractuels, 27 liens exacts de libellé, 168 sans lien exact. Ce contrôle ne remplace pas l’audit historique des états. [Blocages P1](data/p1_fx_reference_blockers_20261216.json) : APC partage le modèle RPG déjà refusé ; cinq autres familles nécessitent des captures visuelles. Aucun nouveau PNG.
+
+
+[Correspondances des 50 stages](data/stage_contract_crosswalk_20261216.json) : 24 contrats du manifeste de base, 144 couches et 96 accessoires spécifiés ; 26 stages hors manifeste de base, à comparer aux contrats d’extension. Aucun nouveau PNG ni certification.
+
+
+Complément stages : 26 entrées d’extension rapprochées ; 0 stages sans entrée dans les trois manifestes examinés. Une entrée d’extension ne vaut pas contrat complet de six couches.
+
+
+[Correspondances des boss et véhicules](data/boss_contract_crosswalk_20261216.json) : 28 cibles, 24 contrats de base, 4 entrées d’extension, 0 sans entrée dans ces deux catalogues, 4 déclarées dans la liste runtime. Aucun test ni PNG nouveau.
+
+
+[Correspondances des personnages et ennemis](data/character_contract_crosswalk_20261216.json) : 86 cibles, 24 fiches combattants, 12 réserves, 50 entrées d’extension (recouvrements possibles), 0 sans entrée dans les manifestes examinés. Aucun nouveau PNG ni test.
+
+
+[Correspondances des costumes](data/costume_contract_crosswalk_20261216.json) : 18 cibles historiques, 18 avec candidat PNG, 16 avec fiche du catalogue d’extension du 20 novembre. Les recolorations ne sont pas automatiquement des costumes distincts ; revue visuelle requise.
+
+
+Complément costumes : 18/18 fiches retrouvées dans les deux extensions. [Correspondances des archives](data/archive_contract_crosswalk_20261216.json) : 92 cibles, 8 profils détaillés et 3 reports explicitement documentés dans le contrat du 20 novembre. Ce périmètre ne couvre pas tous les autres catalogues d’archives.
+
+
+Complément archives : 81 notices et 11 révisions rapprochées par identifiant ; 0 cibles sans entrée dans le catalogue du 27 novembre. Les preuves historiques ne constituent pas une nouvelle certification.
+
+
+[Contrôle des noms des 529 pistes](data/expansion_identity_name_review_20261216.json) : 25 correspondances nominales historiques et 504 sans correspondance exacte. Aucun rapprochement nominal ne prouve une identité de version ni une présence physique.
+
+
+Les 25 collisions nominales sont réparties en 14 candidats remake Black Mesa, 4 comparaisons de portage Source, 4 identités de publication HL25 possibles, 2 comparaisons de révision Deathmatch et 1 comparaison d’archive. Aucun alias physique ni suppression automatique.
+
+
+[Collisions internes par édition](data/expansion_same_edition_collisions_20261216.json) : 2 groupes, 4 entrées à examiner par identité et rôle avant fusion. Aucun dédoublonnage automatique.

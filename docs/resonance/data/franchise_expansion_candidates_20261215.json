@@ -1,0 +1,6034 @@
+{
+  "scope": "446 pistes documentaires, aucun statut physique déduit",
+  "records": [
+    {
+      "id": "AUD-001",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Scientifique combinaison HEV",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-002",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Garde de sécurité générique",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-003",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Zombie scientifique",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-004",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Alien Slave captif",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-005",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Leech",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-073"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-006",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Cockroach",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-007",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Rat",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-008",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "Baby Headcrab",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-009",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "HECU commandant",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-010",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "HECU cagoule",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-011",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "HECU casque",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-012",
+      "source": "Half-Life 1998",
+      "category": "character",
+      "name": "HECU radio",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-013",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Anomalous Materials",
+      "link": {
+        "target": "STG_02_HL1_TEST_CHAMBER",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-084"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-014",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Unforeseen Consequences",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-085"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-015",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Office Complex",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-086"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-016",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "We've Got Hostiles",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-087"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-017",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Power Up",
+      "link": {
+        "target": "gargantua_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-089"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-018",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "On A Rail",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-090"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-019",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Apprehension",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-091"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-020",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Residue Processing",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-092"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-021",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Surface Tension — falaise",
+      "link": {
+        "target": "STG_EXT_HL1_SURFACE_DAM",
+        "related_targets": [
+          "STG_EXT_HL1_SURFACE_DAM"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-022",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Forget About Freeman",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-095"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-023",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Interloper — usine",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-024",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Gonarch's Lair",
+      "link": {
+        "target": "gonarch_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-098"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-025",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Nihilanth — chambre",
+      "link": {
+        "target": "nihilanth_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-026",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Hazard Course",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-027",
+      "source": "Half-Life 1998",
+      "category": "stage",
+      "name": "Endgame — tram",
+      "link": {
+        "target": "STG_01_HL1_TRAM",
+        "related_targets": [
+          "STG_01_HL1_TRAM"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-028",
+      "source": "Half-Life 1998",
+      "category": "vehicle",
+      "name": "Tram Black Mesa",
+      "link": {
+        "target": "STG_01_HL1_TRAM",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-029",
+      "source": "Half-Life 1998",
+      "category": "vehicle",
+      "name": "Train On A Rail",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-030",
+      "source": "Half-Life 1998",
+      "category": "vehicle",
+      "name": "Chariot élévateur",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-031",
+      "source": "Half-Life 1998",
+      "category": "vehicle",
+      "name": "Camion militaire",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-032",
+      "source": "Half-Life 1998",
+      "category": "vehicle",
+      "name": "Tourelle militaire fixe",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
+    },
+    {
+      "id": "AUD-033",
+      "source": "Half-Life 1998",
+      "category": "vehicle",
+      "name": "Mini-tourelle",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
+    },
+    {
+      "id": "AUD-034",
+      "source": "Half-Life 1998",
+      "category": "vehicle",
+      "name": "Sentry gun",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
+    },
+    {
+      "id": "AUD-035",
+      "source": "Opposing Force",
+      "category": "character",
+      "name": "Drill Instructor",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-036",
+      "source": "Opposing Force",
+      "category": "character",
+      "name": "HECU squad leader",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-037",
+      "source": "Opposing Force",
+      "category": "character",
+      "name": "Zombie HECU",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-038",
+      "source": "Opposing Force",
+      "category": "character",
+      "name": "Zombie garde",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-039",
+      "source": "Opposing Force",
+      "category": "character",
+      "name": "Black Ops sniper",
+      "link": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-040",
+      "source": "Opposing Force",
+      "category": "character",
+      "name": "Black Ops démolition",
+      "link": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-041",
+      "source": "Opposing Force",
+      "category": "character",
+      "name": "Black Ops pilote",
+      "link": {
+        "target": "black_ops_male_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-042",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Boot Camp",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-001"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-043",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Welcome to Black Mesa",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-044",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "We Are Pulling Out",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-045",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Missing in Action",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-046",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Friendly Fire",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-047",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "We Are Not Alone",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-048",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Crush Depth",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-049",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Vicarious Reality",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-050",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Pit of Worms",
+      "link": {
+        "target": "pit_worm_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-051",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Foxtrot Uniform",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-052",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "The Package",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-053",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Worlds Collide",
+      "link": {
+        "target": "gene_worm_op4",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-054",
+      "source": "Opposing Force",
+      "category": "stage",
+      "name": "Conclusion",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-055",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "Living Quarters Outbound",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-056",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "Insecurity",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-057",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "Duty Calls",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-058",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "Captive Freight — hangar",
+      "link": {
+        "target": "STG_08_BS_FREIGHT",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-059",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "Focal Point",
+      "link": {
+        "target": "STG_EXT_BS_XEN_RELAY",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-060",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "Power Struggle",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-061",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "A Leap of Faith",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-062",
+      "source": "Blue Shift",
+      "category": "stage",
+      "name": "Deliverance",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-063",
+      "source": "Decay",
+      "category": "character",
+      "name": "Alien Slave jouable — Xen Attacks",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-064",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Dual Access",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-065",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Hazardous Course",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-066",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Surface Call",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-067",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Resonance",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-068",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Domestic Violence — appartements",
+      "link": {
+        "target": "STG_EXT_DECAY_DORMITORIES",
+        "note": "Sous-lieu à comparer"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-069",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Code Green",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-070",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Crossfire",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-003"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "AUD-071",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Intensity",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-072",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Rift",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-073",
+      "source": "Decay",
+      "category": "stage",
+      "name": "Xen Attacks",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-074",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Citoyen homme",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-075",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Citoyenne",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-076",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Réfugié",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-077",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Rebelle homme",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-078",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Rebelle femme",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-079",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Rebelle medic",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-080",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Rebelle Odessa",
+      "link": {
+        "target": "odessa_hl2",
+        "note": "Même identité ; variante éventuelle à préciser"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-081",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Vortigaunt captif",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-082",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Fast Headcrab",
+      "link": {
+        "target": "fast_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-083",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Poison Headcrab",
+      "link": {
+        "target": "poison_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-084",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Headcrab standard HL2",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-085",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Leech HL2",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-086",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Corbeau",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-087",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Pigeon",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-088",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Mouette",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-089",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Breen — écran de propagande",
+      "link": {
+        "target": "breen_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-090",
+      "source": "Half-Life 2",
+      "category": "character",
+      "name": "Metro Cop sans masque",
+      "link": {
+        "target": "civil_protection_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-091",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Point Insertion — appartements",
+      "link": {
+        "target": "STG_11_HL2_STATION",
+        "related_targets": [
+          "STG_11_HL2_STATION"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-092",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "A Red Letter Day — laboratoire Kleiner",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-093",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Route Kanal — égouts",
+      "link": {
+        "target": "STG_12_HL2_CANALS",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-094",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Water Hazard — barrage",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-095",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Highway 17 — plage",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-096",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Highway 17 — pont",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-097",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Sandtraps — plage",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-098",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Sandtraps — phare",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-099",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Nova Prospekt — cellules",
+      "link": {
+        "target": "STG_15_HL2_NOVA",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-100",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Entanglement — téléporteur",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-101",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Anticitizen One — rues",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-102",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Follow Freeman — Nexus",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-103",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Our Benefactors — transport",
+      "link": {
+        "target": "STG_16_HL2_CITADEL",
+        "related_targets": [
+          "STG_16_HL2_CITADEL"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-104",
+      "source": "Half-Life 2",
+      "category": "stage",
+      "name": "Dark Energy — réacteur",
+      "link": {
+        "target": "STG_16_HL2_CITADEL",
+        "related_targets": [
+          "STG_16_HL2_CITADEL"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-105",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Airboat sans arme",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-106",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Airboat armé",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-107",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Scout Car buggy",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-108",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Train de Cité 17",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-109",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Razor Train",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-110",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Combine prison pod",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
+    },
+    {
+      "id": "AUD-111",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Combine sentry turret",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
+    },
+    {
+      "id": "AUD-112",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Ceiling turret",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
+    },
+    {
+      "id": "AUD-113",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Thumper",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
+    },
+    {
+      "id": "AUD-114",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Combine camera",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "machine"
+    },
+    {
+      "id": "AUD-115",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Mortar Synth",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "released_noncombat_identity",
+      "physical_presence": "unknown",
+      "proposed_category": "synth",
+      "reference_url": "https://combineoverwiki.net/wiki/Mortar_Synth",
+      "reference_note": "Apparition non combattue dans la Citadelle ; combat original à distinguer du prototype"
+    },
+    {
+      "id": "AUD-116",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Crab Synth",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "released_noncombat_identity",
+      "physical_presence": "unknown",
+      "proposed_category": "synth",
+      "reference_url": "https://combineoverwiki.net/wiki/Crab_Synth",
+      "reference_note": "Apparition non combattue dans la Citadelle ; combat original à distinguer du prototype"
+    },
+    {
+      "id": "AUD-117",
+      "source": "Half-Life 2",
+      "category": "vehicle",
+      "name": "Headcrab canister",
+      "link": {
+        "target": "proj_headcrab_canister_hl2",
+        "note": "Même objet ; vérifier modèle et usage décor"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-118",
+      "source": "Episode One",
+      "category": "stage",
+      "name": "Undue Alarm",
+      "link": {
+        "target": "STG_17_EP1_CORE",
+        "related_targets": [
+          "STG_17_EP1_CORE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-119",
+      "source": "Episode One",
+      "category": "stage",
+      "name": "Direct Intervention — cœur",
+      "link": {
+        "target": "STG_17_EP1_CORE",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-120",
+      "source": "Episode One",
+      "category": "stage",
+      "name": "Lowlife — parking",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-121",
+      "source": "Episode One",
+      "category": "stage",
+      "name": "Urban Flight",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-122",
+      "source": "Episode One",
+      "category": "stage",
+      "name": "Exit 17 — gare",
+      "link": {
+        "target": "STG_18_EP1_EVAC",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-123",
+      "source": "Episode Two",
+      "category": "stage",
+      "name": "To the White Forest — pont",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-124",
+      "source": "Episode Two",
+      "category": "stage",
+      "name": "This Vortal Coil — défense",
+      "link": {
+        "target": "STG_19_EP2_ANTLION",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-125",
+      "source": "Episode Two",
+      "category": "stage",
+      "name": "Freeman Pontifex — pont",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-126",
+      "source": "Episode Two",
+      "category": "stage",
+      "name": "Riding Shotgun — ferme",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-127",
+      "source": "Episode Two",
+      "category": "stage",
+      "name": "Under the Radar — auberge",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-128",
+      "source": "Episode Two",
+      "category": "stage",
+      "name": "Our Mutual Fiend — silo",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-129",
+      "source": "Episode Two",
+      "category": "stage",
+      "name": "T-Minus One — hangar",
+      "link": {
+        "target": "STG_20_EP2_WHITEFOREST",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-130",
+      "source": "Episode Two",
+      "category": "vehicle",
+      "name": "Muscle Car",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-131",
+      "source": "Episode Two",
+      "category": "vehicle",
+      "name": "Magnusson Device dispenser",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
+    },
+    {
+      "id": "AUD-132",
+      "source": "Episode Two",
+      "category": "vehicle",
+      "name": "White Forest rocket",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
+    },
+    {
+      "id": "AUD-133",
+      "source": "Episode Two",
+      "category": "vehicle",
+      "name": "Combine Advisor pod",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
+    },
+    {
+      "id": "AUD-134",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Zombie HLA",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Classic Zombie",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-135",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Fast headcrab HLA — vérifier existence",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "archive_unused",
+      "physical_presence": "unknown",
+      "production_gate": "archive_only",
+      "reference_note": "Fast Headcrab inutilisé, pas ennemi de campagne",
+      "reference_url": "https://combineoverwiki.net/wiki/Fast_Headcrab",
+      "proposed_category": "archive"
+    },
+    {
+      "id": "AUD-136",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Headcrab HLA standard",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Classic Headcrab",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-137",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Poison Headcrab HLA",
+      "link": {
+        "target": "poison_zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Poison Headcrab",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-138",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Vortigaunt HLA",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Vortigaunt",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-139",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Antlion HLA",
+      "link": {
+        "target": "antlion_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "reference_note": "Antlion Soldier",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-140",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Antlion blindé HLA",
+      "link": {
+        "target": "antlion_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "needs_distinction",
+      "physical_presence": "unknown",
+      "reference_note": "Comparer Antlion Soldier et Antlion Spitter ; blindé non confirmé comme classe distincte",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-141",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Combine prison guard — vérifier variante",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "needs_distinction",
+      "physical_presence": "unknown",
+      "production_gate": "blocked_pending_identity_evidence",
+      "reference_note": "Prison guard non confirmé comme classe distincte",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-142",
+      "source": "Half-Life Alyx",
+      "category": "character",
+      "name": "Combine Hazmat — vérifier appellation",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "production_gate": "model_reference_required",
+      "reference_note": "Combine Hazmat Worker",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-143",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Entanglement — atelier",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-144",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "The Quarantine Zone — métro",
+      "link": {
+        "target": "STG_22_HLA_QUARANTINE",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-145",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Is Or Will Be — station",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-146",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Superweapon — chantier",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-147",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "The Northern Star — sous-sol",
+      "link": {
+        "target": "STG_EXT_HLA_NORTHERN_STAR",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-148",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Arms Race",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-149",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Jeff — entrepôt",
+      "link": {
+        "target": "STG_23_HLA_DISTILLERY",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-150",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Captivity — zoo",
+      "link": {
+        "target": "STG_EXT_HLA_ZOO",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-151",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Revelations",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-152",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Breaking and Entering",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-153",
+      "source": "Half-Life Alyx",
+      "category": "stage",
+      "name": "Point Extraction — Vault extérieur",
+      "link": {
+        "target": "STG_24_HLA_VAULT",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-154",
+      "source": "Half-Life Alyx",
+      "category": "vehicle",
+      "name": "Combine train",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-155",
+      "source": "Half-Life Alyx",
+      "category": "vehicle",
+      "name": "Combine construction machinery",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
+    },
+    {
+      "id": "AUD-156",
+      "source": "Half-Life Alyx",
+      "category": "vehicle",
+      "name": "Combine shield",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "equipment"
+    },
+    {
+      "id": "AUD-157",
+      "source": "Half-Life Alyx",
+      "category": "vehicle",
+      "name": "Combine wall turret",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "released_identity",
+      "physical_presence": "unknown",
+      "proposed_category": "machine",
+      "reference_note": "Combine Sentry Gun ; montage mural à vérifier",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life%3A_Alyx"
+    },
+    {
+      "id": "AUD-158",
+      "source": "Half-Life Alyx",
+      "category": "vehicle",
+      "name": "Vault — structure extérieure",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "structure"
+    },
+    {
+      "id": "AUD-159",
+      "source": "Portal",
+      "category": "character",
+      "name": "Companion Cube",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
+    },
+    {
+      "id": "AUD-160",
+      "source": "Portal",
+      "category": "character",
+      "name": "Weighted Storage Cube",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
+    },
+    {
+      "id": "AUD-161",
+      "source": "Portal",
+      "category": "character",
+      "name": "GLaDOS — cœurs séparés",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-162",
+      "source": "Portal",
+      "category": "character",
+      "name": "Morality Core",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-163",
+      "source": "Portal",
+      "category": "character",
+      "name": "Curiosity Core",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-164",
+      "source": "Portal",
+      "category": "character",
+      "name": "Intelligence Core",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-165",
+      "source": "Portal",
+      "category": "character",
+      "name": "Anger Core",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-166",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 00",
+      "link": {
+        "target": "STG_EXT_PORTAL1_RELAXATION",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-167",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 01",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-168",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 02",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-169",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 03",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-170",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 04",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-171",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 05",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-172",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 06",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-173",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 07",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-174",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 08",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-175",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 09",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-176",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 10",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-177",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 11",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-178",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 12",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-179",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 13",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-180",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 14",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-181",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 15",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-182",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambres 16",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-183",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambre 18",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-184",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Chambre 19",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-185",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Salle de GLaDOS",
+      "link": {
+        "target": "glados_portal1",
+        "related_targets": [
+          "glados_portal1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-186",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Parking final",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-187",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Escape — conduits",
+      "link": {
+        "target": "STG_EXT_PORTAL1_MAINTENANCE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-188",
+      "source": "Portal",
+      "category": "stage",
+      "name": "Escape — bureaux",
+      "link": {
+        "target": "STG_EXT_PORTAL1_MAINTENANCE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-189",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Cave Johnson — portrait",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "portrait"
+    },
+    {
+      "id": "AUD-190",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Caroline — portrait",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "portrait"
+    },
+    {
+      "id": "AUD-191",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Oracle Turret",
+      "link": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-192",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Defective Turret — corps distinct",
+      "link": {
+        "target": "defective_turret_portal2",
+        "note": "Alias de sujet ; pas de nouvelle cible sans différence"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-193",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Turret Opera — variantes",
+      "link": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-194",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Animal King Turret",
+      "link": {
+        "target": "sentry_turret_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-195",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "PotatOS",
+      "link": {
+        "target": "glados_portal1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-196",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Weighted Companion Cube",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
+    },
+    {
+      "id": "AUD-197",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Edgeless Safety Cube",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
+    },
+    {
+      "id": "AUD-198",
+      "source": "Portal 2",
+      "category": "character",
+      "name": "Discouragement Redirection Cube",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
+    },
+    {
+      "id": "AUD-199",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Courtesy Call",
+      "link": {
+        "target": "STG_EXT_PORTAL2_RELAXATION",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-200",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Cold Boot",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-201",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Return",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-202",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Surprise",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-203",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Escape",
+      "link": {
+        "target": "STG_EXT_PORTAL2_TURRET_FACTORY",
+        "related_targets": [
+          "STG_EXT_PORTAL2_TURRET_FACTORY"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-204",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Fall",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "related_targets": [
+          "STG_EXT_PORTAL2_OLD_APERTURE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-205",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Reunion",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "related_targets": [
+          "STG_EXT_PORTAL2_OLD_APERTURE"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-206",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Itch",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-207",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "The Part Where He Kills You",
+      "link": {
+        "target": "wheatley_portal2",
+        "related_targets": [
+          "wheatley_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Portal_2_storyline",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-208",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "Ancien Aperture 1950",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-209",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "Ancien Aperture 1970",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-210",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "Ancien Aperture 1980",
+      "link": {
+        "target": "STG_EXT_PORTAL2_OLD_APERTURE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-211",
+      "source": "Portal 2",
+      "category": "stage",
+      "name": "Moon — surface",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-212",
+      "source": "Portal 2 Coop",
+      "category": "stage",
+      "name": "Team Building",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-213",
+      "source": "Portal 2 Coop",
+      "category": "stage",
+      "name": "Mass and Velocity",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-214",
+      "source": "Portal 2 Coop",
+      "category": "stage",
+      "name": "Hard-Light Surfaces",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-215",
+      "source": "Portal 2 Coop",
+      "category": "stage",
+      "name": "Excursion Funnels",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-216",
+      "source": "Portal 2 Coop",
+      "category": "stage",
+      "name": "Mobility Gels",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-217",
+      "source": "Portal 2 Coop",
+      "category": "stage",
+      "name": "Calibration Course",
+      "link": {
+        "target": "STG_EXT_PORTAL2_COOP_HUB",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "documented_campaign_section",
+      "physical_presence": "unknown",
+      "reference_url": "https://www.combineoverwiki.net/wiki/Cooperative_Testing_Courses",
+      "reference_note": "Chapitre ou parcours documenté ; découpage BSP et arène de combat à déterminer, pas de présence PNG déduite"
+    },
+    {
+      "id": "AUD-218",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 01",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-219",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 02",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-220",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 03",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-221",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 04",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-222",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 05",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-223",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 06",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-224",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 07",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-225",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 08",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-226",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 09",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-227",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 10",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-228",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 11",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-229",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 12",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-230",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 13",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-231",
+      "source": "Portal Still Alive",
+      "category": "stage",
+      "name": "Chambres bonus 14",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-232",
+      "source": "Aperture Desk Job",
+      "category": "stage",
+      "name": "Chaîne de montage",
+      "link": {
+        "target": "STG_EXT_DESKJOB_FACTORY",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-233",
+      "source": "Aperture Desk Job",
+      "category": "stage",
+      "name": "Stand de tir",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-234",
+      "source": "Aperture Desk Job",
+      "category": "stage",
+      "name": "Salle de réunion",
+      "link": {
+        "target": "STG_EXT_DESKJOB_OFFICE",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-235",
+      "source": "Aperture Desk Job",
+      "category": "stage",
+      "name": "Sous-sol",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-236",
+      "source": "Aperture Desk Job",
+      "category": "stage",
+      "name": "Final musical",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-237",
+      "source": "Aperture Desk Job",
+      "category": "vehicle",
+      "name": "Toilettes armées — prototype",
+      "link": {
+        "target": "appliance_turret_deskjob",
+        "related_targets": [
+          "appliance_turret_deskjob"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-238",
+      "source": "Aperture Desk Job",
+      "category": "vehicle",
+      "name": "Chaise de bureau",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "prop"
+    },
+    {
+      "id": "AUD-239",
+      "source": "Aperture Desk Job",
+      "category": "vehicle",
+      "name": "Convoyeur industriel",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "environment_machine"
+    },
+    {
+      "id": "AUD-240",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Impact de balle métal",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-241",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Impact de balle béton",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-242",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Impact de balle organique",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-243",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Douille GoldSrc",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-244",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Douille Source",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-245",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Douille Source 2",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-246",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Explosion grenade HL1",
+      "link": {
+        "target": "proj_hand_grenade_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-247",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Explosion grenade HL2",
+      "link": {
+        "target": "proj_hand_grenade_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-248",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Explosion grenade HLA",
+      "link": {
+        "target": "proj_combine_grenade_hla",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-249",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Impact roquette HL1",
+      "link": {
+        "target": "proj_rpg_rocket_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-250",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Impact roquette HL2",
+      "link": {
+        "target": "proj_rpg_rocket_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-251",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Décharge électrique Rollermine",
+      "link": {
+        "target": "rollermine_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-252",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Décharge Stalker",
+      "link": {
+        "target": "stalker_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-253",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Attaque acide Antlion HLA",
+      "link": {
+        "target": "proj_antlion_spit_hla",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-254",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Explosion bombe Wheatley",
+      "link": {
+        "target": "proj_aperture_bomb_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-255",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Impact laser Aperture",
+      "link": {
+        "target": "fx_thermal_beam_portal2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-256",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Dissolution Emancipation Grill",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-257",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Ouverture portail",
+      "link": {
+        "target": "fx_portal_blue_portal1",
+        "related_targets": [
+          "fx_portal_blue_portal1",
+          "fx_portal_orange_portal1",
+          "fx_portals_solo_portal2",
+          "fx_portals_coop_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-258",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Fermeture portail",
+      "link": {
+        "target": "fx_portal_blue_portal1",
+        "related_targets": [
+          "fx_portal_blue_portal1",
+          "fx_portal_orange_portal1",
+          "fx_portals_solo_portal2",
+          "fx_portals_coop_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-259",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Gel — éclaboussure",
+      "link": {
+        "target": "proj_repulsion_gel_portal2",
+        "related_targets": [
+          "proj_repulsion_gel_portal2",
+          "proj_propulsion_gel_portal2",
+          "proj_conversion_gel_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-260",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Gel — surface persistante",
+      "link": {
+        "target": "proj_repulsion_gel_portal2",
+        "related_targets": [
+          "proj_repulsion_gel_portal2",
+          "proj_propulsion_gel_portal2",
+          "proj_conversion_gel_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-261",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Décharge Advisor — télékinésie",
+      "link": {
+        "target": "advisor_extraction_ep2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-262",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Impact Magnusson",
+      "link": {
+        "target": "proj_magnusson_device_ep2",
+        "note": "État impact enfant"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-263",
+      "source": "Half-Life / Portal",
+      "category": "projectile",
+      "name": "Explosion capsule headcrab",
+      "link": {
+        "target": "proj_headcrab_canister_hl2",
+        "note": "État FX enfant, pas nouvelle famille"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "AUD-264",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Air Exchange",
+      "link": {
+        "target": "archive_air_exchange_hl2",
+        "note": "Alias confirmé"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-265",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Industrial 17",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-266",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Canals early",
+      "link": {
+        "target": "STG_12_HL2_CANALS",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-267",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Borealis — intérieur",
+      "link": {
+        "target": "archive_borealis_hl2_cut",
+        "note": "Sous-lieu, pas alias strict"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-268",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Depot — prison",
+      "link": {
+        "target": "archive_depot_early_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-269",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "City 17 — concepts américains",
+      "link": {
+        "target": "archive_citadel_early_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-270",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Citizens — combinaison respiratoire",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-271",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Child workers — concept",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-272",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Combine soldier early",
+      "link": {
+        "target": "archive_alien_combine_soldier_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-273",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Combine sniper early",
+      "link": {
+        "target": "archive_sniper_rifle_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-274",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Mortar Synth — concept distinct",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-275",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Crab Synth — concept distinct",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-276",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Combine APC early",
+      "link": {
+        "target": "apc_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-277",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Airboat early",
+      "link": {
+        "target": "archive_jetski_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-278",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Digger",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-279",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Combine dropship early",
+      "link": {
+        "target": "dropship_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-280",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "OICW",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-281",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "AK-47 prototype",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-282",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "MP5K prototype",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-283",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Combine sniper rifle — variantes",
+      "link": {
+        "target": "archive_sniper_rifle_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-284",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Flamethrower prototype — attribution à vérifier",
+      "link": {
+        "target": "archive_immolator_hl2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-285",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Physgun prototype",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-286",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Binoculars prototype",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-287",
+      "source": "HL2 Beta / archives",
+      "category": "archive",
+      "name": "Gravity Gun early",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-288",
+      "source": "Episode Three / archives",
+      "category": "archive",
+      "name": "Borealis — concept Episode Three",
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-289",
+      "source": "Episode Three / archives",
+      "category": "archive",
+      "name": "Alyx arctique — concept",
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-290",
+      "source": "Episode Three / archives",
+      "category": "archive",
+      "name": "Combine arctique — concept",
+      "link": {
+        "target": "archive_arctic_ep3",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-291",
+      "source": "Episode Three / archives",
+      "category": "archive",
+      "name": "Ice Gun — variantes",
+      "link": {
+        "target": "archive_icegun_ep3",
+        "note": "Variantes enfant à documenter"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-292",
+      "source": "Episode Three / archives",
+      "category": "archive",
+      "name": "Blob — variantes",
+      "link": {
+        "target": "archive_blob_ep3",
+        "note": "Variantes enfant à documenter"
+      },
+      "status": "related_existing_target",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-293",
+      "source": "Portal / archives",
+      "category": "archive",
+      "name": "Portal — chambres de démonstration",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-294",
+      "source": "Portal / archives",
+      "category": "archive",
+      "name": "Portal 2 E3 — chambres",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-295",
+      "source": "Portal / archives",
+      "category": "archive",
+      "name": "F-Stop — environnement de test",
+      "link": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-296",
+      "source": "Portal / archives",
+      "category": "archive",
+      "name": "F-Stop — objets redimensionnés",
+      "link": {
+        "target": "archive_fstop_camera",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-297",
+      "source": "Portal / archives",
+      "category": "archive",
+      "name": "Portal 2 — ancien GLaDOS",
+      "link": {
+        "target": "archive_betty_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "AUD-298",
+      "source": "Portal / archives",
+      "category": "archive",
+      "name": "Portal 2 — ancienne Chell",
+      "link": {
+        "target": "archive_mel_portal2",
+        "note": "Comparaison de développement ou contexte seulement ; aucune équivalence de modèle affirmée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "runtime_enabled": false,
+      "production_gate": "primary_revision_required"
+    },
+    {
+      "id": "EXT-001",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "boot_camp",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-042"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-002",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "bounce",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-003",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "crossfire",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-070"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-004",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "datacore",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-005",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "frenzy",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-006",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "gasworks",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-007",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "lambda_bunker",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-008",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "rapidcore",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-009",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "snark_pit",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-010",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "stalkyard",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-011",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "subtransit",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-012",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "undertow",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-013",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "outcry",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "not_listed_needs_evidence",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Outcry absent de la liste consultée ; ne pas conclure à une carte officielle."
+    },
+    {
+      "id": "EXT-014",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "rocket_frenzy",
+      "link": {
+        "target": "STG_EXT_HLDM_ROCKET_FRENZY",
+        "note": "Doublon de EXT-019 ; édition HL25"
+      },
+      "status": "related_existing_target",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-019"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-015",
+      "source": "HL Deathmatch",
+      "category": "stage",
+      "name": "pool_party",
+      "link": {
+        "target": "STG_EXT_HLDM_POOL_PARTY",
+        "note": "Doublon de EXT-017 ; édition HL25"
+      },
+      "status": "related_existing_target",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-017"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-016",
+      "source": "HL25",
+      "category": "stage",
+      "name": "contamination",
+      "link": {
+        "target": "STG_EXT_HLDM_CONTAMINATION",
+        "note": "Alias confirmé"
+      },
+      "status": "related_existing_target",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-017",
+      "source": "HL25",
+      "category": "stage",
+      "name": "pool_party",
+      "link": {
+        "target": "STG_EXT_HLDM_POOL_PARTY",
+        "note": "Alias confirmé"
+      },
+      "status": "related_existing_target",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-015"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-018",
+      "source": "HL25",
+      "category": "stage",
+      "name": "disposal",
+      "link": {
+        "target": "STG_EXT_HLDM_DISPOSAL",
+        "note": "Alias confirmé"
+      },
+      "status": "related_existing_target",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-019",
+      "source": "HL25",
+      "category": "stage",
+      "name": "rocket_frenzy",
+      "link": {
+        "target": "STG_EXT_HLDM_ROCKET_FRENZY",
+        "note": "Alias confirmé"
+      },
+      "status": "related_existing_target",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-014"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      },
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_Deathmatch",
+      "reference_note": "Carte répertoriée ; BSP et version à vérifier."
+    },
+    {
+      "id": "EXT-020",
+      "source": "HL2 Deathmatch",
+      "category": "stage",
+      "name": "dm_lockdown",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
+    },
+    {
+      "id": "EXT-021",
+      "source": "HL2 Deathmatch",
+      "category": "stage",
+      "name": "dm_overwatch",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
+    },
+    {
+      "id": "EXT-022",
+      "source": "HL2 Deathmatch",
+      "category": "stage",
+      "name": "dm_powerhouse",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
+    },
+    {
+      "id": "EXT-023",
+      "source": "HL2 Deathmatch",
+      "category": "stage",
+      "name": "dm_resistance",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
+    },
+    {
+      "id": "EXT-024",
+      "source": "HL2 Deathmatch",
+      "category": "stage",
+      "name": "dm_runoff",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
+    },
+    {
+      "id": "EXT-025",
+      "source": "HL2 Deathmatch",
+      "category": "stage",
+      "name": "dm_steamlab",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
+    },
+    {
+      "id": "EXT-026",
+      "source": "HL2 Deathmatch",
+      "category": "stage",
+      "name": "dm_underpass",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "documented_multiplayer_map",
+      "physical_presence": "unknown",
+      "reference_url": "https://combineoverwiki.net/wiki/Half-Life_2%3A_Deathmatch",
+      "reference_note": "Carte officielle listée, BSP non relu"
+    },
+    {
+      "id": "EXT-027",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "barney",
+      "link": {
+        "target": "barney_blueshift",
+        "related_targets": [
+          "barney_blueshift"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-055"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-028",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "gina",
+      "link": {
+        "target": "gina_decay",
+        "related_targets": [
+          "gina_decay"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-029",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "gordon",
+      "link": {
+        "target": "gordon_hl1",
+        "related_targets": [
+          "gordon_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-030",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "helmet",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-031",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "hgrunt",
+      "link": {
+        "target": "hecu_hl1",
+        "related_targets": [
+          "hecu_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-032",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "recon",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-033",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "robo",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-034",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "scientist",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-035",
+      "source": "HL Deathmatch",
+      "category": "character",
+      "name": "zombie",
+      "link": {
+        "target": "zombie_hl2",
+        "related_targets": [
+          "zombie_hl2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-067",
+          "EXT-143"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-036",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Gordon HEV HD",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-037",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Barney HD",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-038",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Scientifique Glasses HD",
+      "link": {
+        "target": "costume_scientist_glasses_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-039",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Scientifique Einstein HD",
+      "link": {
+        "target": "costume_scientist_einstein_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-040",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Scientifique Luther HD",
+      "link": {
+        "target": "costume_scientist_luther_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-041",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Scientifique Slick HD",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-042",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "HECU HD",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-043",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Black Ops HD",
+      "link": {
+        "target": "black_ops_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-044",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Alien Grunt HD",
+      "link": {
+        "target": "alien_grunt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-045",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Vortigaunt HD",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-046",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Headcrab HD",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-047",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Zombie HD",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-048",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Bullsquid HD",
+      "link": {
+        "target": "bullsquid_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-049",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Houndeye HD",
+      "link": {
+        "target": "houndeye_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-050",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Gina PS2",
+      "link": {
+        "target": "gina_decay",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-051",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Colette PS2",
+      "link": {
+        "target": "colette_decay",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-052",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Gordon PS2",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-053",
+      "source": "HD pack / console",
+      "category": "character",
+      "name": "Barney PS2",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-054",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Gordon HEV",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-137"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-055",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Barney",
+      "link": {
+        "target": "barney_blueshift",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-027"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-056",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Scientifique homme",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-057",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Scientifique femme",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-058",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Eli",
+      "link": {
+        "target": "eli_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-059",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Kleiner",
+      "link": {
+        "target": "kleiner_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-060",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "G-Man",
+      "link": {
+        "target": "gman_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-061",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "HECU",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-140"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-062",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Black Ops",
+      "link": {
+        "target": "black_ops_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-063",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Vortigaunt",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-141"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-064",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Alien Grunt",
+      "link": {
+        "target": "alien_grunt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-065",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Alien Controller",
+      "link": {
+        "target": "alien_controller_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-066",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Headcrab",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-142"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-067",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Zombie",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-035",
+          "EXT-143"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-068",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Bullsquid",
+      "link": {
+        "target": "bullsquid_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-069",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Houndeye",
+      "link": {
+        "target": "houndeye_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-070",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Barnacle",
+      "link": {
+        "target": "barnacle_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-071",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Ichthyosaur",
+      "link": {
+        "target": "ichthyosaur_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-072",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Snark",
+      "link": {
+        "target": "snark_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-115"
+        ],
+        "decision": "Même source : distinguer catégorie"
+      }
+    },
+    {
+      "id": "EXT-073",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Leech",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-005"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-074",
+      "source": "Black Mesa",
+      "category": "character",
+      "name": "Xen healing plant",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "interactive_flora"
+    },
+    {
+      "id": "EXT-075",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "Gargantua",
+      "link": {
+        "target": "gargantua_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-144"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-076",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "Gonarch",
+      "link": {
+        "target": "gonarch_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-145"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-077",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "Nihilanth",
+      "link": {
+        "target": "nihilanth_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-100",
+          "EXT-146"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-078",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "Tentacle",
+      "link": {
+        "target": "tentacles_blastpit_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-079",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "Apache",
+      "link": {
+        "target": "apache_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-080",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "Osprey",
+      "link": {
+        "target": "osprey_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-081",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "Tank",
+      "link": {
+        "target": "abrams_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-082",
+      "source": "Black Mesa",
+      "category": "boss",
+      "name": "APC",
+      "link": {
+        "target": "bradley_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-083",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Black Mesa Inbound",
+      "link": {
+        "target": "STG_01_HL1_TRAM",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-084",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Anomalous Materials",
+      "link": {
+        "target": "STG_02_HL1_TEST_CHAMBER",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-013"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-085",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Unforeseen Consequences",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-014"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-086",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Office Complex",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-015"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-087",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "We've Got Hostiles",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-016"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-088",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Blast Pit",
+      "link": {
+        "target": "STG_03_HL1_BLAST_PIT",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-089",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Power Up",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-017"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-090",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "On A Rail",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-018"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-091",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Apprehension",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-019"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-092",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Residue Processing",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-020"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-093",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Questionable Ethics",
+      "link": {
+        "target": "STG_EXT_HL1_QUESTIONABLE_ETHICS",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-094",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Surface Tension",
+      "link": {
+        "target": "STG_EXT_HL1_SURFACE_DAM",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-095",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Forget About Freeman",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-022"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-096",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Lambda Core",
+      "link": {
+        "target": "STG_04_HL1_LAMBDA",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-097",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Xen",
+      "link": {
+        "target": "STG_05_HL1_XEN",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-098",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Gonarch's Lair",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "AUD-024"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-099",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Interloper",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-100",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Nihilanth",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-077",
+          "EXT-146"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-101",
+      "source": "Black Mesa",
+      "category": "stage",
+      "name": "Endgame",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-102",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Hivehand hornet",
+      "link": {
+        "target": "proj_hornet_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-103",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Bullsquid acid",
+      "link": {
+        "target": "proj_bullsquid_spit_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-104",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Houndeye shockwave",
+      "link": {
+        "target": "fx_houndeye_sonic_ring_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-105",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Vortigaunt lightning",
+      "link": {
+        "target": "fx_vortigaunt_zap_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-106",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Alien Controller orb",
+      "link": {
+        "target": "proj_controller_orb_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-107",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Nihilanth orb",
+      "link": {
+        "target": "proj_nihilanth_energy_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-108",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Gonarch mortar",
+      "link": {
+        "target": "proj_gonarch_mortar_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-109",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Gargantua flame",
+      "link": {
+        "target": "fx_gargantua_flame_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-110",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Tau beam",
+      "link": {
+        "target": "fx_gauss_beam_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-111",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Gluon beam",
+      "link": {
+        "target": "fx_gluon_beam_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-112",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "RPG rocket",
+      "link": {
+        "target": "proj_rpg_rocket_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-113",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Crossbow bolt",
+      "link": {
+        "target": "proj_crossbow_bolt_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-114",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Grenade",
+      "link": {
+        "target": "proj_hand_grenade_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-115",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Snark",
+      "link": {
+        "target": "proj_snark_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-072"
+        ],
+        "decision": "Même source : distinguer catégorie"
+      }
+    },
+    {
+      "id": "EXT-116",
+      "source": "Black Mesa",
+      "category": "projectile",
+      "name": "Tripmine beam",
+      "link": {
+        "target": "fx_tripmine_laser_hl1",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-117",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Postcards",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-118",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Slingshot",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-119",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Longbow",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-120",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Xortex",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-121",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Human Medical Scan",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-122",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Solar System",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-123",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Robot Repair",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-124",
+      "source": "The Lab",
+      "category": "stage",
+      "name": "Secret Shop",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-125",
+      "source": "The Lab",
+      "category": "character",
+      "name": "Robot Repair ATLAS",
+      "link": {
+        "target": "atlas_portal2",
+        "related_targets": [
+          "atlas_portal2"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-126",
+      "source": "The Lab",
+      "category": "character",
+      "name": "Personality cores — Slingshot",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-127",
+      "source": "The Lab",
+      "category": "character",
+      "name": "Stick figure archers",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-128",
+      "source": "The Lab",
+      "category": "character",
+      "name": "Robot dog",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-129",
+      "source": "The Lab",
+      "category": "character",
+      "name": "Shopkeeper — vérifier identité",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "production_gate": "blocked_pending_identity_evidence"
+    },
+    {
+      "id": "EXT-130",
+      "source": "The Lab",
+      "category": "projectile",
+      "name": "Longbow arrow",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-131",
+      "source": "The Lab",
+      "category": "projectile",
+      "name": "Slingshot core",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-132",
+      "source": "The Lab",
+      "category": "projectile",
+      "name": "Xortex player shot",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-133",
+      "source": "The Lab",
+      "category": "projectile",
+      "name": "Xortex enemy shot",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-134",
+      "source": "Aperture Hand Lab",
+      "category": "character",
+      "name": "Robot de démonstration — variantes à identifier",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-135",
+      "source": "Aperture Hand Lab",
+      "category": "stage",
+      "name": "Salle de démonstration",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-136",
+      "source": "Aperture Hand Lab",
+      "category": "stage",
+      "name": "Zone de tests gestuels",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-137",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Gordon HEV",
+      "link": {
+        "target": "gordon_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-054"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-138",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Scientifiques",
+      "link": {
+        "target": "scientist_slick_hl1",
+        "related_targets": [
+          "scientist_slick_hl1"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-139",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Gardes",
+      "link": {
+        "target": "barney_blueshift",
+        "related_targets": [
+          "barney_blueshift"
+        ],
+        "note": "Dépendance ou comparaison proposée ; ne confirme pas la présence du sujet"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown"
+    },
+    {
+      "id": "EXT-140",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "HECU",
+      "link": {
+        "target": "hecu_hl1",
+        "note": "Référence comparative ou zone apparentée ; édition distincte, présence non héritée"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-061"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-141",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Vortigaunt",
+      "link": {
+        "target": "vortigaunt_hl2",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-063"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-142",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Headcrab",
+      "link": {
+        "target": "headcrab_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-066"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-143",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Zombie",
+      "link": {
+        "target": "zombie_hl2",
+        "note": "Référence comparative, famille ou dépendance possible ; ne prouve ni identité ni présence du candidat"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-035",
+          "EXT-067"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-144",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Gargantua",
+      "link": {
+        "target": "gargantua_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-075"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-145",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Gonarch",
+      "link": {
+        "target": "gonarch_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-076"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-146",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Nihilanth",
+      "link": {
+        "target": "nihilanth_hl1",
+        "note": "Parent ou référence comparative possible, pas alias confirmé ; vérifier version et sous-lieu"
+      },
+      "status": "possible_parent",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "name_collision": {
+        "other_ids": [
+          "EXT-077",
+          "EXT-100"
+        ],
+        "decision": "Sources distinctes : ne pas fusionner automatiquement"
+      }
+    },
+    {
+      "id": "EXT-147",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Eau Source",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "environment_fx"
+    },
+    {
+      "id": "EXT-148",
+      "source": "Half-Life Source",
+      "category": "variant",
+      "name": "Effets physiques Source",
+      "link": null,
+      "status": "unverified",
+      "reference_status": "to_verify",
+      "physical_presence": "unknown",
+      "proposed_category": "physics_fx"
+    }
+  ],
+  "exact_name_collisions": [
+    [
+      {
+        "id": "AUD-005",
+        "source": "Half-Life 1998",
+        "name": "Leech"
+      },
+      {
+        "id": "EXT-073",
+        "source": "Black Mesa",
+        "name": "Leech"
+      }
+    ],
+    [
+      {
+        "id": "AUD-013",
+        "source": "Half-Life 1998",
+        "name": "Anomalous Materials"
+      },
+      {
+        "id": "EXT-084",
+        "source": "Black Mesa",
+        "name": "Anomalous Materials"
+      }
+    ],
+    [
+      {
+        "id": "AUD-014",
+        "source": "Half-Life 1998",
+        "name": "Unforeseen Consequences"
+      },
+      {
+        "id": "EXT-085",
+        "source": "Black Mesa",
+        "name": "Unforeseen Consequences"
+      }
+    ],
+    [
+      {
+        "id": "AUD-015",
+        "source": "Half-Life 1998",
+        "name": "Office Complex"
+      },
+      {
+        "id": "EXT-086",
+        "source": "Black Mesa",
+        "name": "Office Complex"
+      }
+    ],
+    [
+      {
+        "id": "AUD-016",
+        "source": "Half-Life 1998",
+        "name": "We've Got Hostiles"
+      },
+      {
+        "id": "EXT-087",
+        "source": "Black Mesa",
+        "name": "We've Got Hostiles"
+      }
+    ],
+    [
+      {
+        "id": "AUD-017",
+        "source": "Half-Life 1998",
+        "name": "Power Up"
+      },
+      {
+        "id": "EXT-089",
+        "source": "Black Mesa",
+        "name": "Power Up"
+      }
+    ],
+    [
+      {
+        "id": "AUD-018",
+        "source": "Half-Life 1998",
+        "name": "On A Rail"
+      },
+      {
+        "id": "EXT-090",
+        "source": "Black Mesa",
+        "name": "On A Rail"
+      }
+    ],
+    [
+      {
+        "id": "AUD-019",
+        "source": "Half-Life 1998",
+        "name": "Apprehension"
+      },
+      {
+        "id": "EXT-091",
+        "source": "Black Mesa",
+        "name": "Apprehension"
+      }
+    ],
+    [
+      {
+        "id": "AUD-020",
+        "source": "Half-Life 1998",
+        "name": "Residue Processing"
+      },
+      {
+        "id": "EXT-092",
+        "source": "Black Mesa",
+        "name": "Residue Processing"
+      }
+    ],
+    [
+      {
+        "id": "AUD-022",
+        "source": "Half-Life 1998",
+        "name": "Forget About Freeman"
+      },
+      {
+        "id": "EXT-095",
+        "source": "Black Mesa",
+        "name": "Forget About Freeman"
+      }
+    ],
+    [
+      {
+        "id": "AUD-024",
+        "source": "Half-Life 1998",
+        "name": "Gonarch's Lair"
+      },
+      {
+        "id": "EXT-098",
+        "source": "Black Mesa",
+        "name": "Gonarch's Lair"
+      }
+    ],
+    [
+      {
+        "id": "AUD-042",
+        "source": "Opposing Force",
+        "name": "Boot Camp"
+      },
+      {
+        "id": "EXT-001",
+        "source": "HL Deathmatch",
+        "name": "boot_camp"
+      }
+    ],
+    [
+      {
+        "id": "AUD-070",
+        "source": "Decay",
+        "name": "Crossfire"
+      },
+      {
+        "id": "EXT-003",
+        "source": "HL Deathmatch",
+        "name": "crossfire"
+      }
+    ],
+    [
+      {
+        "id": "EXT-014",
+        "source": "HL Deathmatch",
+        "name": "rocket_frenzy"
+      },
+      {
+        "id": "EXT-019",
+        "source": "HL25",
+        "name": "rocket_frenzy"
+      }
+    ],
+    [
+      {
+        "id": "EXT-015",
+        "source": "HL Deathmatch",
+        "name": "pool_party"
+      },
+      {
+        "id": "EXT-017",
+        "source": "HL25",
+        "name": "pool_party"
+      }
+    ],
+    [
+      {
+        "id": "EXT-027",
+        "source": "HL Deathmatch",
+        "name": "barney"
+      },
+      {
+        "id": "EXT-055",
+        "source": "Black Mesa",
+        "name": "Barney"
+      }
+    ],
+    [
+      {
+        "id": "EXT-035",
+        "source": "HL Deathmatch",
+        "name": "zombie"
+      },
+      {
+        "id": "EXT-067",
+        "source": "Black Mesa",
+        "name": "Zombie"
+      },
+      {
+        "id": "EXT-143",
+        "source": "Half-Life Source",
+        "name": "Zombie"
+      }
+    ],
+    [
+      {
+        "id": "EXT-054",
+        "source": "Black Mesa",
+        "name": "Gordon HEV"
+      },
+      {
+        "id": "EXT-137",
+        "source": "Half-Life Source",
+        "name": "Gordon HEV"
+      }
+    ],
+    [
+      {
+        "id": "EXT-061",
+        "source": "Black Mesa",
+        "name": "HECU"
+      },
+      {
+        "id": "EXT-140",
+        "source": "Half-Life Source",
+        "name": "HECU"
+      }
+    ],
+    [
+      {
+        "id": "EXT-063",
+        "source": "Black Mesa",
+        "name": "Vortigaunt"
+      },
+      {
+        "id": "EXT-141",
+        "source": "Half-Life Source",
+        "name": "Vortigaunt"
+      }
+    ],
+    [
+      {
+        "id": "EXT-066",
+        "source": "Black Mesa",
+        "name": "Headcrab"
+      },
+      {
+        "id": "EXT-142",
+        "source": "Half-Life Source",
+        "name": "Headcrab"
+      }
+    ],
+    [
+      {
+        "id": "EXT-072",
+        "source": "Black Mesa",
+        "name": "Snark"
+      },
+      {
+        "id": "EXT-115",
+        "source": "Black Mesa",
+        "name": "Snark"
+      }
+    ],
+    [
+      {
+        "id": "EXT-075",
+        "source": "Black Mesa",
+        "name": "Gargantua"
+      },
+      {
+        "id": "EXT-144",
+        "source": "Half-Life Source",
+        "name": "Gargantua"
+      }
+    ],
+    [
+      {
+        "id": "EXT-076",
+        "source": "Black Mesa",
+        "name": "Gonarch"
+      },
+      {
+        "id": "EXT-145",
+        "source": "Half-Life Source",
+        "name": "Gonarch"
+      }
+    ],
+    [
+      {
+        "id": "EXT-077",
+        "source": "Black Mesa",
+        "name": "Nihilanth"
+      },
+      {
+        "id": "EXT-100",
+        "source": "Black Mesa",
+        "name": "Nihilanth"
+      },
+      {
+        "id": "EXT-146",
+        "source": "Half-Life Source",
+        "name": "Nihilanth"
+      }
+    ]
+  ],
+  "summary": {
+    "total": 446,
+    "related": 16,
+    "possible_parent": 195,
+    "unverified": 235,
+    "collision_groups": 25,
+    "proposed_category_corrections": 29
+  }
+}
